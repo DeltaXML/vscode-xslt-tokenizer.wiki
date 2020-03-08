@@ -1,10 +1,26 @@
 # VSCode Theme Samples
 
-The following screenshots are tests checking effectiveness of XSLT/XPath syntax highlighting with a selection of the VSCode Theme extensions available.
+This paga contains VSCode Editor screenshots checking the effectiveness of XSLT/XPath syntax highlighting. Using this extension with a selection of the VSCode Theme extensions available.
+
+The recommendations here are based on getting good color separation for adjacent tokens. Please note though that color perception is a very subjective thing and opinions will vary!
+
+## Recommended Light Themes:
+- Quiet Light
+- Solarized Light
+- Night Own Light
+- Winter is Coming Light
+
+## Recommended Dark Themes:
+- Dark+
+- Monokai Dimmed
+- Community Material Theme
+- Material Theme
+- Noctis
+- One Dark Pro
+- Palenight
+- Night Owl
 
 ## Light Themes- Part 1 ##
-
-![Screenshot](vscode-themes/vs09.15.26.png)
 
 ![Screenshot](vscode-themes/vs09.16.04.png)
 
