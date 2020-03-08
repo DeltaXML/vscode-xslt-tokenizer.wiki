@@ -7,7 +7,7 @@ The recommendations here are based on getting good color separation for adjacent
 ## Recommended Light Themes:
 - Quiet Light
 - Solarized Light
-- Night Own Light
+- Night Owl Light
 - Winter is Coming Light
 
 ## Recommended Dark Themes:
@@ -145,7 +145,7 @@ Palenight Theme
 ![Screenshot](vscode-themes/vs10.07.06.png)
 Winter is Coming (Dark Blue)
 ![Screenshot](vscode-themes/vs10.08.42.png)
-Winter is Combin (Dark Black)
+Winter is Combing (Dark Black)
 ![Screenshot](vscode-themes/vs10.09.00.png)
 Fire Quantum Dark
 ![Screenshot](vscode-themes/vs10.12.38.png)
