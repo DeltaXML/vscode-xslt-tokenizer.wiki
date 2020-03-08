@@ -1,5 +1,7 @@
 # VSCode Theme Samples
 
+The following screenshots are tests checking effectiveness of XSLT/XPath syntax highlighting with a selection of the VSCode Theme extensions available.
+
 ## light themes - part 1 ##
 
 ![Screenshot](vscode-themes/vs09.15.26.png)
