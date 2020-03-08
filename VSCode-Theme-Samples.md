@@ -9,6 +9,7 @@ The recommendations here are based on getting good color separation for adjacent
 - Solarized Light
 - Night Owl Light
 - Winter is Coming Light
+- Horizon Bright
 
 ## Recommended Dark Themes:
 - Dark+
