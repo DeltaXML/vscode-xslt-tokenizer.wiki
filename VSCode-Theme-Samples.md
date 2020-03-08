@@ -2,7 +2,7 @@
 
 The following screenshots are tests checking effectiveness of XSLT/XPath syntax highlighting with a selection of the VSCode Theme extensions available.
 
-## light themes - part 1 ##
+## Light themes - Part 1 ##
 
 ![Screenshot](vscode-themes/vs09.15.26.png)
 
@@ -15,7 +15,7 @@ The following screenshots are tests checking effectiveness of XSLT/XPath syntax 
 ![Screenshot](vscode-themes/vs09.30.07.png)
 
 ---
-## light themes - part 2 ##
+## Light themes - Part 2 ##
 
 ![Screenshot](vscode-themes/vs09.30.45.png)
 
@@ -28,7 +28,7 @@ The following screenshots are tests checking effectiveness of XSLT/XPath syntax 
 ![Screenshot](vscode-themes/vs09.32.14.png)
 
 ---
-## light themes - part 3 ##
+## Light themes - Part 3 ##
 
 ![Screenshot](vscode-themes/vs09.34.57.png)
 
@@ -41,7 +41,7 @@ The following screenshots are tests checking effectiveness of XSLT/XPath syntax 
 ![Screenshot](vscode-themes/vs10.08.27.png)
 
 
-## dark themes  - part 1 ##
+## Dark Themes - Part 1 ##
 
 ![Screenshot](vscode-themes/vs09.35.55.png)
 
@@ -54,7 +54,7 @@ The following screenshots are tests checking effectiveness of XSLT/XPath syntax 
 ![Screenshot](vscode-themes/vs09.23.10.png)
 
 ---
-## dark themes  - part 2 ##
+## Dark Themes - Part 2 ##
 
 ![Screenshot](vscode-themes/vs09.23.28.png)
 
@@ -67,7 +67,7 @@ The following screenshots are tests checking effectiveness of XSLT/XPath syntax 
 ![Screenshot](vscode-themes/vs09.25.08.png)
 
 ---
-## dark themes  - part 3 ##
+## Dark Themes - Part 3 ##
 
 ![Screenshot](vscode-themes/vs09.36.09.png)
 
@@ -80,7 +80,7 @@ The following screenshots are tests checking effectiveness of XSLT/XPath syntax 
 ![Screenshot](vscode-themes/vs09.47.06.png)
 
 ---
-## dark themes  - part 4 ##
+## Dark Themes - Part 4 ##
 
 ![Screenshot](vscode-themes/vs09.51.12.png)
 
@@ -93,7 +93,7 @@ The following screenshots are tests checking effectiveness of XSLT/XPath syntax 
 ![Screenshot](vscode-themes/vs10.02.14.png)
 
 ---
-## dark themes  - part 5 ##
+## Dark Themes - Part 5 ##
 
 ![Screenshot](vscode-themes/vs10.03.30.png)
 
@@ -106,7 +106,7 @@ The following screenshots are tests checking effectiveness of XSLT/XPath syntax 
 ![Screenshot](vscode-themes/vs10.05.08.png)
 
 ---
-## dark themes  - part 6 ##
+## Dark Themes - Part 6 ##
 
 ![Screenshot](vscode-themes/vs10.05.23.png)
 
@@ -119,7 +119,7 @@ The following screenshots are tests checking effectiveness of XSLT/XPath syntax 
 ![Screenshot](vscode-themes/vs10.06.39.png)
 
 ---
-## dark themes  - part 7 ##
+## Dark Themes - Part 7 ##
 
 ![Screenshot](vscode-themes/vs10.07.06.png)
 
