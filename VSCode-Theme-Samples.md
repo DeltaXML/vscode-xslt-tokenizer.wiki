@@ -1,6 +1,6 @@
 # VSCode Theme Samples
 
-This paga contains VSCode Editor screenshots checking the effectiveness of XSLT/XPath syntax highlighting. Using this extension with a selection of the VSCode Theme extensions available.
+This page contains VSCode Editor screenshots checking the effectiveness of XSLT/XPath syntax highlighting. Using this extension with a selection of the VSCode Theme extensions available.
 
 The recommendations here are based on getting good color separation for adjacent tokens. Please note though that color perception is a very subjective thing and opinions will vary!
 
