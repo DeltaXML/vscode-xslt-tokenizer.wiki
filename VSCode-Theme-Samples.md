@@ -146,7 +146,7 @@ Palenight Theme
 ![Screenshot](vscode-themes/vs10.07.06.png)
 Winter is Coming (Dark Blue)
 ![Screenshot](vscode-themes/vs10.08.42.png)
-Winter is Combing (Dark Black)
+Winter is Coming (Dark Black)
 ![Screenshot](vscode-themes/vs10.09.00.png)
 Fire Quantum Dark
 ![Screenshot](vscode-themes/vs10.12.38.png)
