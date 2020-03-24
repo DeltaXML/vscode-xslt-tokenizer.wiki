@@ -1,6 +1,8 @@
 Main Proposed Features
 
-* Non-Opinionated
+* Format document
+* Format selection
+* Format on type (new-line only)
 * Line-breaks not affected
 * Element nesting indentation
 * Observe xml:space scope
@@ -11,5 +13,6 @@ Main Proposed Features
 * XPath Indentation for nested expressions
 * If, Else, Else If
 * For, Let, Some, Every,
+* Indent code blocks in parenthesis, curly-braces or square-braces
 * Map Constructor Alignment
 * Array constructor Alignment
