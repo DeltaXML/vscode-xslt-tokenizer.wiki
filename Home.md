@@ -1,8 +1,8 @@
-Welcome to the XPath Embedded Languages wiki!
+# XPath Embedded
 
-*XPath Embedded Languages* is a VSCode Extension that provides syntax highlighting for languages that use embeded XPath (upto 3.1) expressions.
+A VSCode Extension providing formatting and syntax highlighting for languages that use embedded XPath (upto 3.1) expressions.
 
-Examples of languages with embedded XPath
+
 
 
 [VSCode Theme Samples](VSCode-Theme-Samples)
