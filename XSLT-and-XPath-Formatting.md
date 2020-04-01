@@ -5,7 +5,7 @@ Main Formatting Characteristics
     * Format selection
     * Format on type (new-line only)
 * Formatting Rules
-    * Line-breaks not affected
+    * Line-breaks not added/removed
     * Element nesting indentation
     * Observe xml:space scope
     * Preserve xsl:text space
