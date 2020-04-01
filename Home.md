@@ -16,6 +16,7 @@ XPath-Embedded is a VSCode Extension that formats and syntax highlighs languages
 - Schematron
 - XML Schema
 - XSpec
+- DCP/DXP (DeltaXML Comparator Configuration)
 
 ## More Wiki Pages:
 
