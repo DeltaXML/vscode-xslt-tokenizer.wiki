@@ -1,4 +1,4 @@
-Main Formatting Characteristics
+## Main Formatting Characteristics
 
 * VSCode Formatting
     * Format document

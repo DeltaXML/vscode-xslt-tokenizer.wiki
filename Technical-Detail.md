@@ -1,4 +1,4 @@
-## How to run
+## How to run using Proposed API and VSCode-Insiders
 
 VSIX Only (until propsed API is in stable VSCode release), the VSCode Insiders release is required. MacOS Example:
 
@@ -18,12 +18,11 @@ From terminal in project directory (when using for the first time):
  npm test
  ```
 
-
 ## State of development
 
 - The XSLT and XPath lexers now conform to the XSLT 3.0 and XPath 3.1 specifications to create appropiate semtantic token types. The types used are mapped to TM Grammar Scopes in the configuration in *package.json*.
 
-### XSLT 4.0 (Proposed) Support
+### XSLT 3.0 (Next Generation) Support
 See:
 
 - [A Proposal for XSLT 4.0](http://www.saxonica.com/papers/xmlprague-2020mhk.pdf)
@@ -37,17 +36,14 @@ for member $m in [(3,5,6), (8,12)] return sum($m)
 ```
 
 
-### Textmate Scopes 
-The TM Scopes used by this project are sufficient for the popular general-purpose syntax highlighting themes to provide effective syntax highlighting. These scopes will be refined later to provide more granularity to allow color themes to provide language-specfic highlighting.
+## Textmate Scopes 
+The TM Scopes used by this project are sufficient for the popular generic-language syntax highlighting themes to provide reasonably effective syntax highlighting.
 
-### Formatting
-- XSLT
-  - Attribute Name Alignment
-  - Attribute Value Alignment
-  - Node Nesting
--XPath
-  - Follows Expression Tree Nesting
+See: [VSCode Theme Samples](VSCode-Theme-Samples)
 
+These scopes will be refined later to provide more granularity to allow color themes to provide language-specfic highlighting.
+
+Current mapping of Semantic Token Types to Textmate Scopes is defined in ```package.json```.
 
 ## XSLT 3.0 and XPath 3.1 lexer summary
 - Hand-crafted lexer
@@ -56,6 +52,9 @@ The TM Scopes used by this project are sufficient for the popular general-purpos
 - Single pass with 1-character lookahead
 - Disambiguates token based on previous/next token
 - No Abstract Syntax Tree.
+
+## Formatting Rules
+See: [XSLT and XPath Formatting](XSLT-and-XPath-Formatting)
 
 ### Diagnostics / Testing
 - A set of high-level tests for XPath 3.1 expressions
@@ -68,7 +67,7 @@ The TM Scopes used by this project are sufficient for the popular general-purpos
 	
 ## Implementation Details
 
-*XPath Embedded* uses the (proposed) [Semantic Tokens API](https://github.com/microsoft/vscode/wiki/Semantic-Highlighting-Overview). This API provides for tokens in two categories:
+*XPath0Embedded* uses the (proposed) [Semantic Tokens API](https://github.com/microsoft/vscode/wiki/Semantic-Highlighting-Overview). This API provides for tokens in two categories:
 - Token Types - e.g. *keyword*, *variable*
 - Token Modifiers - e.g. *documentation*, *static* 
 
