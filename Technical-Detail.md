@@ -67,7 +67,7 @@ See: [XSLT and XPath Formatting](XSLT-and-XPath-Formatting)
 	
 ## Implementation Details
 
-*XPath0Embedded* uses the (proposed) [Semantic Tokens API](https://github.com/microsoft/vscode/wiki/Semantic-Highlighting-Overview). This API provides for tokens in two categories:
+*XPath-Embedded* uses the (proposed) [Semantic Tokens API](https://github.com/microsoft/vscode/wiki/Semantic-Highlighting-Overview). This API provides for tokens in two categories:
 - Token Types - e.g. *keyword*, *variable*
 - Token Modifiers - e.g. *documentation*, *static* 
 
