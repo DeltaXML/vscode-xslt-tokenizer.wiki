@@ -7,7 +7,7 @@ VSIX Only (until propsed API is in stable VSCode release), the VSCode Insiders r
 
 ```
 
-See: [bash script](resources/launch-scripts/code-insiders-xe)
+See: ```resources/launch-scripts/code-insiders-xe```
 
 ## How to run XPath Lexer tests
 
