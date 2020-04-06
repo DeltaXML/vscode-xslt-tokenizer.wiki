@@ -1,5 +1,5 @@
 
-XSLT files opened within a VSCode Workspace can be compiled and run using the Saxon XSLT processor for Java. 
+XSLT files located within a VSCode Workspace can be compiled and run using the Saxon XSLT processor for Java. 
 
 ## Problems Panel
 
