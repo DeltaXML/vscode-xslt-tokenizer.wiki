@@ -1,7 +1,7 @@
 
 XSLT files opened within a VSCode Workspace can be compiled and run using the Saxon XSLT processor for Java. 
 
-Any compile-time or run-time errors/warnings are shown in the VSCode Problems panel.
+Any compile-time or run-time errors/warnings are shown in the VSCode Problems panel (Saxon 10.0 or later). Select an item in the Problems panel, to see the problem highlighted in the XSLT.
 
 Saxon 9.9 or later must be installed on the local machine. By default, the location of the Saxon Jar should be set in User Settings for the XPath Embedded extension. This location can however be overriden by modifying the tasks.json file.
 
