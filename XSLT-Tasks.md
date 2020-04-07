@@ -75,6 +75,10 @@ https://code.visualstudio.com/docs/editor/variables-reference) like ${workspaceF
 
 ## Saxon Configuration
 
-Saxon 9.9 or later must be installed on the local machine. By default, the location of the Saxon Jar should be set in User Settings for the XPath Embedded extension. This location can however be overriden by modifying the tasks.json file (see below).
+Saxon 9.9 or later must be installed on the local machine. By default, the location of the **Saxon Jar** should be set in User Settings for the XPath Embedded extension. 
+
+Alternatively, the **saxonJar** property in tasks.json can be modified to use a value other than that set in User Settings.
+
+*Setting the Saxon Jar location in VSCode User Settings:*
 
 ![SaxonJar Configuration](images/saxonJarConfig.png)
