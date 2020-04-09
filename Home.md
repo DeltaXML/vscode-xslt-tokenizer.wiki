@@ -1,8 +1,8 @@
 Welcome to the **XPath-Embedded** wiki!
 
-XPath-Embedded is a VSCode Extension that [formats](XSLT-and-XPath-Formatting) and syntax highlights languages using embedded XPath (3.1) expressions.
+XPath-Embedded is a VSCode Extension (v1.44 or later) that [formats](XSLT-and-XPath-Formatting) and syntax highlights languages using embedded XPath (3.1) expressions.
 
-The extension also has a custom [TaskProvider](XSLT-Tasks) for compiling and running XSLT from VSCode.
+The extension also has a custom [TaskProvider](XSLT-Tasks) for compiling and running XSLT from VSCode. This requires an installation of the Saxon XSLT Processor (Java) from [Saxonica](http://saxonica.com).
 
 ## Currently Supported 'Host' Languages:
 - XSLT 3.0
