@@ -2,6 +2,11 @@ Welcome to the **XPath-Embedded** wiki!
 
 XPath-Embedded is a VSCode Extension (v1.44 or later) that [formats](XSLT-and-XPath-Formatting) and syntax highlights languages using embedded XPath (3.1) expressions.
 
+## To Install the Extension in VSCode
+- Download the .vsix file included in the *assets* list on the [Releases Page](https://github.com/DeltaXML/vscode-xslt-tokenizer/releases)
+- See the VSCode documentation [Install From VSIX](https://code.visualstudio.com/docs/editor/extension-gallery#_install-from-a-vsix)
+
+## Integration with Saxon XSLT Processor
 The extension also has a custom [TaskProvider](XSLT-Tasks) for compiling and running XSLT from VSCode. This requires an installation of the Saxon XSLT Processor (Java) from [Saxonica](http://saxonica.com).
 
 ## Currently Supported 'Host' Languages:
