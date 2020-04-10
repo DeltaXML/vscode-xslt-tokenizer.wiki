@@ -1,14 +1,3 @@
-## How to run using Proposed API and VSCode-Insiders
-
-VSIX Only (until propsed API is in stable VSCode release), the VSCode Insiders release is required. MacOS Example:
-
-```
-"/Applications/Visual Studio Code - Insiders.app/Contents/Resources/app/bin/code" --enable-proposed-api deltaxml.xpath-embedded &
-
-```
-
-See: ```resources/launch-scripts/code-insiders-xe```
-
 ## How to run XPath Lexer tests
 
 From terminal in project directory (when using for the first time):
