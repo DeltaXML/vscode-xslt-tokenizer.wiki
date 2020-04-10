@@ -7,7 +7,7 @@ XPath-Embedded is a VSCode Extension (v1.44 or later) that [formats](XSLT-and-XP
 - See the VSCode documentation [Install From VSIX](https://code.visualstudio.com/docs/editor/extension-gallery#_install-from-a-vsix)
 
 ## Integration with Saxon XSLT Processor
-The extension also has a custom [TaskProvider](XSLT-Tasks) for compiling and running XSLT from VSCode. This requires an installation of the Saxon XSLT Processor (Java) from [Saxonica](http://saxonica.com).
+The extension provides [XSLT Tasks](XSLT-Tasks) for compiling and running XSLT from VSCode. This requires an installed Saxon XSLT Processor (Java) from [Saxonica](http://saxonica.com).
 
 ## Currently Supported 'Host' Languages:
 - XSLT 3.0
