@@ -4,7 +4,9 @@ XSLT files located within a VSCode Workspace can be compiled and run using the S
 
 ## Managing XSLT Tasks in VSCode
 
-In VScode, press ```Shift-CMD-P``` then enter 'tasks:' to see Task Commands:
+- Ensure you have a _Folder_ or _Workspace Folder_ open in VSCode
+
+- In VScode, press ```Shift-CMD-P``` then enter 'tasks:' to see Task Commands:
 
 ![screenshot](images/tasksCommands.png)
 
