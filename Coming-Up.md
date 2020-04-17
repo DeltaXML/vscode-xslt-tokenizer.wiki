@@ -2,7 +2,7 @@ This page outlines the changes in line for the next release of XPath Embedded.
 
 ***
 
-#Features
+# Features
 
 - Formatting
   - Generic XML now also formatted
@@ -23,6 +23,6 @@ This page outlines the changes in line for the next release of XPath Embedded.
   - XMLNS declarations have new token type
   - Anonymous functions have dedicated token type
 
-#Resolved issues
+# Resolved issues
 
 - Syntax highlighting for attributes with {{ was corrupt
