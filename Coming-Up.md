@@ -1,0 +1,22 @@
+This page outlines the changes in line for the next release of XPath Embedded.
+
+***
+
+#Features
+- Diagnostics
+  - Unused variables and parameters highlighted
+    - XSLT
+      - Variables
+      - Global Parameters
+      - Function Parameters
+    - XPath
+      - Let, For, Some and Every Expression variable declarations
+      - Anonymous function parameters
+  - Warnings for unresolved references to variables
+- Syntax Highlighting
+  - XMLNS declarations have new token type
+  - Anonymous functions have dedicated token type
+
+#Resolved issues
+
+- Syntax highlighting for attributes with {{ was corrupt
