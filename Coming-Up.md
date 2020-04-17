@@ -19,6 +19,8 @@ This page outlines the changes in line for the next release of XPath Embedded.
   - Warnings for unresolved references to variables
 - Code Snippets
   - Boiler-plate code for common XSLT instructions/structures
+- Task Provider
+  - New presets for resolving problem item locations
 - Syntax Highlighting
   - XMLNS declarations have new token type
   - Anonymous functions have dedicated token type
