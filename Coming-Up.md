@@ -3,6 +3,10 @@ This page outlines the changes in line for the next release of XPath Embedded.
 ***
 
 #Features
+
+- Formatting
+  - Generic XML now also formatted
+  - Where there is no formatting, new lines are added as well as indents
 - Diagnostics
   - Unused variables and parameters highlighted
     - XSLT
