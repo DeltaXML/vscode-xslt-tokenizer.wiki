@@ -8,7 +8,7 @@ This page outlines the changes in line for the next release of XPath Embedded.
     - XSLT
       - Variables
       - Global Parameters
-      - Function Parameters
+      - Function and Template Parameters
     - XPath
       - Let, For, Some and Every Expression variable declarations
       - Anonymous function parameters
