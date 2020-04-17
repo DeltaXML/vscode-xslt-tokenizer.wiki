@@ -31,3 +31,4 @@ The extension provides [XSLT Tasks](XSLT-Tasks) for compiling and running XSLT f
 - [XSLT and XPath Formatting](XSLT-and-XPath-Formatting)
 - [Technical Details](Technical-Detail)
 - [XSLT Tasks](XSLT-Tasks)
+- [Coming Up](Coming-Up)
