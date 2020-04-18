@@ -17,6 +17,8 @@ This page outlines the changes in line for the next release of XPath Embedded.
       - Let, For, Some and Every Expression variable declarations
       - Anonymous function parameters
   - Warnings for unresolved references to variables
+  - XPath bracket-matching errors reported
+  - XPath if/else matching errors reported
 - Code Snippets
   - Boiler-plate code for common XSLT instructions/structures
 - Task Provider
