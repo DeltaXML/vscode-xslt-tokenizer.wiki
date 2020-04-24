@@ -34,8 +34,16 @@ This page outlines the changes in line for the next release of XPath Embedded.
     - XSLT Function names
     - XSLT Variable and Parameter names
 
-    
-
 # Resolved issues
 
 - Syntax highlighting for attributes with {{ was corrupt
+
+# Screenshots demonstracting a few features
+
+*Outline View*
+
+![screenshot](images/outline-view.png)
+
+*Symbol Lookup*
+
+![screenshot](images/symbol-lookup.png)
