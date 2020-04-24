@@ -21,11 +21,20 @@ This page outlines the changes in line for the next release of XPath Embedded.
   - XPath if/else matching errors reported
 - Code Snippets
   - Boiler-plate code for common XSLT instructions/structures
-- Task Provider
+- Saxon XSLT Task Provider
   - New presets for resolving problem item locations
 - Syntax Highlighting
   - XMLNS declarations have new token type
   - Anonymous functions have dedicated token type
+- Outline View
+  - XSLT elements tree-view shown in the VSCode Outline view
+  - 'BreadCrumb' view showing context of current XSLT element selection
+- Symbol Features
+  - XSLT can be navigated using symbol-name lookup
+    - XSLT Function names
+    - XSLT Variable and Parameter names
+
+    
 
 # Resolved issues
 
