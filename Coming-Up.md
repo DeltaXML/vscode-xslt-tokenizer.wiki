@@ -7,6 +7,8 @@ This page outlines the changes in line for the next release of XPath Embedded.
 - Formatting
   - Generic XML now also formatted
   - Where there is no formatting, new lines are added as well as indents
+- XML Well-Formedness Checking
+  - See issue: [#6](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/6)
 - Diagnostics
   - Unused variables and parameters highlighted
     - XSLT
