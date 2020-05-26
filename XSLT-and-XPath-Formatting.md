@@ -5,7 +5,8 @@
     * Format selection
     * Format on type (new-line only)
 * Formatting Rules
-    * Line-breaks not added/removed
+    * Line-breaks added if none present
+    * Mixed content white space preserved
     * Element nesting indentation
     * Observe xml:space scope
     * Preserve xsl:text space
