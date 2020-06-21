@@ -14,7 +14,7 @@
 - XSLT/XPath Symbol-lookup
 - GoTo/Peek Definition
 - XML Well-Formedness Checking
-- XSLT Static Code Checking (wip)
+- XSLT Static Code Checking
 - XPath Static Code Checking
 - Mark unused variables
 - Close-tag auto-completion with tag-name
