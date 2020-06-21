@@ -1,5 +1,7 @@
 
-XSLT files located within a VSCode Workspace can be compiled and run using the Saxon XSLT processor for Java from [Saxonica](http://saxonica.com)
+The XSLT/XPATH extension allows XSLT files located within a VSCode Workspace Folderto be compiled and run using the Saxon XSLT processor for Java from [Saxonica](http://saxonica.com). 
+
+A custom VSCode XSLT Task Provider allows for the management of a set of tasks used to define XSLT transform configurations. Each configuration is used to control the environment is which an XSLT transform runs. For example 
 
 
 ## Managing XSLT Tasks in VSCode
