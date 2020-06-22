@@ -13,5 +13,4 @@ The extension provides [XSLT Tasks](XSLT-Tasks) for compiling and running XSLT f
 
 - [VSCode Theme Samples](VSCode-Theme-Samples)
 - [XSLT and XPath Formatting](XSLT-and-XPath-Formatting)
-- [Technical Details](Technical-Detail)
 - [XSLT Tasks](XSLT-Tasks)
