@@ -21,7 +21,7 @@ Select the 'tasks: Configure Task' command, a list of tasks will be shown:
 
 ![screenshot](images/configureTask.png)
 
-The existing tasks, plus a 'xslt: Saxon Transform (New) entry are listed, as shown above, select this last entry to create a new task.
+The existing tasks, plus two 'xslt(xslt-js): Saxon Transform (New) entries are listed, as shown above, select this last entry to create a new task.
 
 *If a new task is created the 'label' property should be edited to describe the specific task.*
 
