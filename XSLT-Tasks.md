@@ -98,7 +98,7 @@ A XSLT-JS task runs Saxon-JS using the Node command-line. For each task, the loc
 
 1. Create a new project folder if you don't already have one:
 
-```mkdir` <myproject>```
+```mkdir <myproject>```
 
 2. Open the project folder in VSCode and in the terminal view set the project folder to be the current directory:
 
