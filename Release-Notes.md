@@ -1,5 +1,7 @@
 # Release 0.1.2
 
+*June 28 2020*
+
 ## Features
 
 - XSLT Transforms can now be configured for and run by Saxon-JS 2.0 in Node. 
@@ -18,6 +20,8 @@
 
 # Release 0.1.1
 
+*June 26 2020*
+
 ## Features
 
 - Converting a start-tag (with a corresponding end-tag) to a self-closing tag by adding a '/' char results in the element contents up to and including the end tag being deleted. To keep the XML well-formed.
@@ -27,5 +31,7 @@
 - 'As-you-type' formatting was erratic within XPath expressions when adding a new-line. This issue has not been fixed.
 
 ## Release 0.1.0
+
+*June 21 2020*
 
 First release to Visual Studio Code Marketplace
