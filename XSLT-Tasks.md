@@ -19,7 +19,7 @@ When a task is run from VSCode, the Saxon XSLT processor is invoked via its comm
 
 Select the 'tasks: Configure Task' command, a list of tasks will be shown:
 
-![screenshot](images/configureTask.png)
+![screenshot](images/configureask.png)
 
 The existing tasks, plus a 'xslt: Saxon Transform (New) entry are listed, as shown above, select this last entry to create a new task.
 
