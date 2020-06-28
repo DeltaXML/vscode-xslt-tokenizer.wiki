@@ -101,4 +101,5 @@ A XSLT-JS task runs Saxon-JS using the Node command-line. For each task, the loc
 2. Open the project folder in VSCode and in the terminal view set the project folder to be the current directory:
 ```cd <myproject>```
 3. Use NPM to install Saxon-JS as a developer dependency
-```pm install --save-dev xslt3```
+
+```npm install --save-dev xslt3```
