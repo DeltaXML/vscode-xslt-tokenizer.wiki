@@ -84,7 +84,7 @@ https://code.visualstudio.com/docs/editor/variables-reference) like ${workspaceF
 
 ## Saxon Configuration for Java
 
-Saxon 9.9 or later must be installed on the local machine. By default, the location of the **Saxon Jar** should be set in User Settings for the XPath Embedded extension. 
+Saxon can be downloaded from the [Saxon Downloads](http://saxonica.com/download/java.xml). Saxon 9.9 or later must be installed on the local machine. By default, the location of the **Saxon Jar** should be set in User Settings for the XPath Embedded extension. 
 
 Alternatively, the **saxonJar** property in tasks.json can be modified to use a value other than that set in User Settings.
 
