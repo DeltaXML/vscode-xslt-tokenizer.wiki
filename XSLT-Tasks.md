@@ -82,7 +82,7 @@ https://code.visualstudio.com/docs/editor/variables-reference) like ${workspaceF
 }
 ```
 
-## Saxon Configuration
+## Saxon Configuration for Java
 
 Saxon 9.9 or later must be installed on the local machine. By default, the location of the **Saxon Jar** should be set in User Settings for the XPath Embedded extension. 
 
@@ -91,3 +91,14 @@ Alternatively, the **saxonJar** property in tasks.json can be modified to use a 
 *Setting the Saxon Jar location in VSCode User Settings:*
 
 ![SaxonJar Configuration](images/saxonJarConfig.png)
+
+## Saxon-JS Configuration for Node
+
+A XSLT-JS task runs Saxon-JS using the Node command-line. For each task, the location for node_modules defaults to the workspace folder. To install Saxon-JS so the default location is used:
+
+1. Create a new project folder if you don't already have one:
+`mkdir` <myproject>`
+2. Open the project folder in VSCode and in the terminal view set the project folder to be the current directory:
+`cd <myproject>`
+3. Use NPM to install Saxon-JS as a developer dependency
+`npm install --save-dev xslt3`
