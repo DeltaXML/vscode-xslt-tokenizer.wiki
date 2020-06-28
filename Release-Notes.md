@@ -1,2 +1,25 @@
-Parent page for release notes:
+# Release 0.1.2
 
+## Bugfixes
+
+- An uppercase 'Q' character in a variable name caused a tokenisation issue.
+- Undeclared namespace prefixes in node-name tests and attribute-name tests in XPath expressions were not being marked as invalid.
+- Pasting content after the first non-whitespace char on a line caused that line to be indented incorrectly
+- In XPath, the expression '?*' marked as the only part of the expression or at the end of an expression was marked as invalid.
+- Auto-completion: xmlns declaration for XPath map namespace was assigning the 'array' prefix
+- Self-closing a start tag with no attributes did not cause the orphaned end tag to be deleted.
+
+
+# Release 0.1.1
+
+## Bugfixes
+
+- 'As-you-type' formatting was erratic within XPath expressions when adding a new-line. This issue has not been fixed.
+
+## Features
+
+- Converting a start-tag (with a corresponding end-tag) to a self-closing tag by adding a '/' char results in the element contents up to and including the end tag being deleted. To keep the XML well-formed.
+
+## Release 0.1.0
+
+First release to Visual Studio Code Marketplace
