@@ -8,7 +8,7 @@
 
 ## Bugfixes
 
-- An uppercase 'Q' character in a variable name caused a tokenisation issue.
+- An uppercase 'Q' character in a variable name showed incorrect syntax highlight color and diagnostic error - was caused by a tokenisation issue.
 - Undeclared namespace prefixes in node-name tests and attribute-name tests in XPath expressions were not being marked as invalid.
 - Pasting content after the first non-whitespace char on a line caused that line to be indented incorrectly
 - In XPath, the expression '?*' marked as the only part of the expression or at the end of an expression was marked as invalid.
@@ -16,6 +16,7 @@
 - Self-closing a start tag with no attributes did not cause the orphaned end tag to be deleted.
 - XSLT Tasks: Specified parameters in task were duplicated in the command-line
 - XSLT Tasks: Specified parameters were not properly enclosed in " (quote) characters.
+- Diagnostic error was incorrectly shown for an XPath ending with `, .` or `, *` or `, /` 
 
 
 # Release 0.1.1
