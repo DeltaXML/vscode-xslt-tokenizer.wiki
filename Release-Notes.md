@@ -1,3 +1,18 @@
+# Release 0.1.3
+
+* Not yet released *
+
+## Features
+
+- Auto-completion added for literal-result elements/attributes
+- Auto-completion for XSLT elements with start/end tags now inserts cursor in new empty line between tags
+
+## Bugfixes
+
+- XPath variable declarations following string-literals in let-expressions were not checked/resolved
+- In XPath, `/` `*` and `.` chars following a `,` char were marked as errors
+- In XPath `?*` lookup operation was not tokenised properly - affected auto-completion/error reporting
+
 # Release 0.1.2
 
 *June 28 2020*
