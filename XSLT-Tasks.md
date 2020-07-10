@@ -1,5 +1,5 @@
 
-The XSLT/XPATH extension allows XSLT files located within a VSCode Workspace Folder to be compiled and run using on of the following XSLT processors from [Saxonica](http://saxonica.com). 
+The XSLT/XPATH extension allows XSLT files located within a VSCode Workspace Folder to be compiled and run using one of the following XSLT processors from [Saxonica](http://saxonica.com). 
 
 - Saxon (Java-Processor)
 - Saxon-JS 2.0 (JavaScript-Processor for Node/Browser)
