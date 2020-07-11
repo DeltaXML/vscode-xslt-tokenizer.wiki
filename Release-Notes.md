@@ -8,7 +8,7 @@
 - Auto-completion for XSLT elements with start/end tags now inserts cursor in new empty line between tags
 - Added support for DeltaXML's [Document Comparator Pipeline (DCP)](https://docs.deltaxml.com/xml-compare/latest/dcp-user-guide-9340381.html) format
 
-## Bugfixes
+## Bug Fixes
 
 - XPath variable declarations following string-literals in let-expressions were not checked/resolved
 - In XPath, `/` `*` and `.` chars following a `,` char were marked as errors
@@ -25,7 +25,7 @@
 
 - XSLT Transforms can now be configured for and run by Saxon-JS 2.0 in Node. 
 
-## Bugfixes
+## Bug Fixes
 
 - An uppercase 'Q' character in a variable name showed incorrect syntax highlight color and diagnostic error - was caused by a tokenisation issue.
 - Undeclared namespace prefixes in node-name tests and attribute-name tests in XPath expressions were not being marked as invalid.
@@ -46,7 +46,7 @@
 
 - Converting a start-tag (with a corresponding end-tag) to a self-closing tag by adding a '/' char results in the element contents up to and including the end tag being deleted. To keep the XML well-formed.
 
-## Bugfixes
+## Bug Fixes
 
 - 'As-you-type' formatting was erratic within XPath expressions when adding a new-line. This issue has not been fixed.
 
