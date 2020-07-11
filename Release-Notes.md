@@ -6,6 +6,7 @@
 
 - Auto-completion added for literal-result elements/attributes
 - Auto-completion for XSLT elements with start/end tags now inserts cursor in new empty line between tags
+- Added support for DeltaXML's [Document Comparator Pipeline (DCP)](https://docs.deltaxml.com/xml-compare/latest/dcp-user-guide-9340381.html) format
 
 ## Bugfixes
 
@@ -14,6 +15,7 @@
 - In XPath `?*` lookup operation was not tokenised properly - affected auto-completion/error reporting
 - In XPath `$element/@xml:*` the `xml` prefix was marked as an error
 - An XSLT non self-closed global variable declaration would be incorrectly marked as unused - when not followed by a self-closed element
+- Attempted to load file even when XSLT import/include hrefs referenced a directory
 
 # Release 0.1.2
 
