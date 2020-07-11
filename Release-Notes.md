@@ -12,6 +12,8 @@
 - XPath variable declarations following string-literals in let-expressions were not checked/resolved
 - In XPath, `/` `*` and `.` chars following a `,` char were marked as errors
 - In XPath `?*` lookup operation was not tokenised properly - affected auto-completion/error reporting
+- In XPath `$element/@xml:*` the `xml` prefix was marked as an error
+- An XSLT non self-closed global variable declaration would be incorrectly marked as unused - when not followed by a self-closed element
 
 # Release 0.1.2
 
