@@ -7,7 +7,7 @@
 - Auto-completion added for XSLT literal-result elements/attributes
 - Auto-completion for generic XML elements/attributes
 - Auto-completion for XSLT elements with start/end tags now inserts cursor in new empty line between tags
-- Added checks for XPath expressions with token preceding a string-literal
+- Added checks that token preceding an XPath string-literal, if any, is valid
 - Added support for DeltaXML's [Document Comparator Pipeline (DCP)](https://docs.deltaxml.com/xml-compare/latest/dcp-user-guide-9340381.html) format
 
 ## Bug Fixes
