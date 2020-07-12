@@ -4,10 +4,12 @@
 
 ## Features
 
+- Saxon-JS Integration for Visual Studio Code (Stable)
 - Auto-completion added for XSLT literal-result elements/attributes
 - Auto-completion for generic XML elements/attributes
 - Auto-completion for XSLT elements with start/end tags now inserts cursor in new empty line between tags
 - Added checks for token preceding an XPath string-literal, if any, is valid
+- Added check for incomplete XPath string-literal at end of expression
 - Added support for DeltaXML's [Document Comparator Pipeline (DCP)](https://docs.deltaxml.com/xml-compare/latest/dcp-user-guide-9340381.html) format
 
 ## Bug Fixes
