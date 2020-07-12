@@ -5,6 +5,7 @@
 ## Features
 
 - Saxon-JS Integration for Visual Studio Code (Stable)
+- New options for Saxon (Java) XSLT Tasks
 - Auto-completion added for XSLT literal-result elements/attributes
 - Auto-completion for generic XML elements/attributes
 - Auto-completion for XSLT elements with start/end tags now inserts cursor in new empty line between tags
