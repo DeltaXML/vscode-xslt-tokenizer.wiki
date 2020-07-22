@@ -1,3 +1,16 @@
+# Release 0.1.4
+
+*Not Yet Released*
+
+## Features
+
+- More extensive built-in checking of XPath syntax
+- User settings can enable/disable XSLT tasks
+
+## Bug Fixes
+
+
+
 # Release 0.1.3
 
 *July 12 2020*
