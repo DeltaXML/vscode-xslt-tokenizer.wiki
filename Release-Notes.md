@@ -7,10 +7,12 @@
 - More extensive built-in checking of XPath syntax within XSLT
 - User settings can enable/disable XSLT tasks
 - The XSLT TaskProviders `resolveTask` function is now implemented - to co-exist with other TaskProviders
+- Trigger auto-complete for xmlns declaration
 
 ## Bug Fixes
 
 - Incorrect tokenising of function names with 'Q' character
+- Report error if function name has no prefix
 - Some valid operator tokens at end of XPaths were reported as errors
 - Task providers did not handle trailing `,` inside tasks.json
 - Auto-completion item for xsl:param inside xsl:function incorrectly included a `select` attribute
