@@ -11,7 +11,7 @@
 ## Bug Fixes
 
 - Incorrect tokenising of function names with 'Q' character
-- Some valid operator tokens at end of XPaths were reports as errors
+- Some valid operator tokens at end of XPaths were reported as errors
 - Task providers did not handle trailing `,` inside tasks.json
 
 
