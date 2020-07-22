@@ -4,11 +4,15 @@
 
 ## Features
 
-- More extensive built-in checking of XPath syntax
+- More extensive built-in checking of XPath syntax within XSLT
 - User settings can enable/disable XSLT tasks
+- The XSLT TaskProviders `resolveTask` function is now implemented - to co-exist with other TaskProviders
 
 ## Bug Fixes
 
+- Incorrect tokenising of function names with 'Q' character
+- Some valid operator tokens at end of XPaths were reports as errors
+- Task providers did not handle trailing `,` inside tasks.json
 
 
 # Release 0.1.3
