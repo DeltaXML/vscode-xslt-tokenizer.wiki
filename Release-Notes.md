@@ -1,6 +1,6 @@
 # Release 0.1.4
 
-*Not Yet Released*
+*July 22 2020*
 
 ## Features
 
