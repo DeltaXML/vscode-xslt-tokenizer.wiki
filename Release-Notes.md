@@ -13,6 +13,7 @@
 - Incorrect tokenising of function names with 'Q' character
 - Some valid operator tokens at end of XPaths were reported as errors
 - Task providers did not handle trailing `,` inside tasks.json
+- Auto-completion item for xsl:param inside xsl:function incorrectly included a `select` attribute
 
 
 # Release 0.1.3
