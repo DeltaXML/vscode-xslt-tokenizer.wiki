@@ -12,7 +12,7 @@
 ## Bug Fixes
 
 - Incorrect tokenising of function names with 'Q' character
-- Report error if function name has no prefix
+- Error was not reported for user-defined function name with no prefix
 - Some valid operator tokens at end of XPaths were reported as errors
 - Task providers did not handle trailing `,` inside tasks.json
 - Auto-completion item for xsl:param inside xsl:function incorrectly included a `select` attribute
