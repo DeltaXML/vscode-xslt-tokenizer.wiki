@@ -113,7 +113,7 @@ A XSLT-JS task runs Saxon-JS using the Node command-line. For each task, the loc
 ### Disabling Tasks for Saxon XSLT-Java and XSLT-JS
 
 
-The Saxon XSLT-Java and XSLT-JS TaskProviders are enabled by default. These can be enabled/disable using the following settings properties:
+The Saxon XSLT-Java and XSLT-JS TaskProviders are enabled by default. These can be enabled/disabled using the following settings properties:
 
 ```
 "XSLT.tasks.java.enabled": true
