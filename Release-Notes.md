@@ -1,3 +1,12 @@
+# Release 0.1.5
+
+*August 4 2021*
+
+## Features
+
+- Resolves XSLT package names in xsl:use-package instructions
+- Extra XPath syntax checking
+
 # Release 0.1.4
 
 *July 22 2020*
