@@ -1,11 +1,16 @@
 # Release 0.1.5
 
-*August 4 2020*
+*August 5 2020*
 
 ## Features
 
 - Resolves XSLT package names in xsl:use-package instructions
 - Extra XPath syntax checking
+- Improved auto-completion
+
+## Bug Fixes
+
+- Duplicates in auto-complete items list
 
 # Release 0.1.4
 
