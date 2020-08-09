@@ -1,3 +1,18 @@
+# Release 0.1.6
+
+*August 9 2020*
+
+## Features
+
+- Improved XPath Diagnostics
+  - Show error when an XSLT attribute expecting XPathExpr is empty
+  - Improved error reporting for missing operators in XPathEXPr
+- For code-folding, added support for `region` and `endregion` processing instructions
+
+## Bug Fixes
+
+- Two-word XPath operators like 'instance of' were reported as errors
+
 # Release 0.1.5
 
 *August 6 2020*
