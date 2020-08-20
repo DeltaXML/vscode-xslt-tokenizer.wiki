@@ -1,5 +1,18 @@
 # Release 0.1.6
 
+*Not yet released*
+
+## Features
+
+- Syntax highlighting of entity references within XPath string-literals
+
+
+## Bug Fixes
+
+- XML Well-formedness: entity references within XPath string-literals were not checked
+
+# Release 0.1.6
+
 *August 9 2020*
 
 ## Features
