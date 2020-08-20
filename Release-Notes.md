@@ -4,7 +4,7 @@
 
 ## Features
 
-- Syntax highlighting of entity references within XPath string-literals
+- Entity references within XPath string-literals now have special syntax highlighting
 
 
 ## Bug Fixes
