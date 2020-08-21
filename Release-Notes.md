@@ -4,7 +4,7 @@
 
 ## Features
 
-- Entity references within XPath string-literals now have special syntax highlighting
+- XML entity references within XPath string-literals now have special syntax highlighting
 - Improved context-checking when triggering auto-completion 
 
 ## Bug Fixes
