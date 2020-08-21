@@ -1,11 +1,11 @@
-# Release 0.1.6
+# Release 0.1.7
 
 *Not yet released*
 
 ## Features
 
 - Entity references within XPath string-literals now have special syntax highlighting
-
+- Improved context-checking when triggering auto-completion 
 
 ## Bug Fixes
 
