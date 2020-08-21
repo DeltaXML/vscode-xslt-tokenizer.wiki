@@ -10,6 +10,7 @@
 ## Bug Fixes
 
 - XML Well-formedness: entity references within XPath string-literals were not checked
+- XML namespace prefixes for variable names were not check, for example, `err` in `$err:code`
 
 # Release 0.1.6
 
