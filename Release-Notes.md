@@ -5,12 +5,14 @@
 ## Features
 
 - XML entity references within XPath string-literals now have special syntax highlighting
-- Improved context-checking when triggering auto-completion 
+- Improved context-checking when triggering auto-completion
+- Now supports auto-completion for mode in xsl:apply-templates
 
 ## Bug Fixes
 
 - XML Well-formedness: entity references within XPath string-literals were not checked
-- XML namespace prefixes for variable names were not check, for example, `err` in `$err:code`
+- XML namespace prefixes for variable names were not checked, for example, `err` in `$err:code`
+- Auto-completion data for mode names included 'stale' data from previous edits
 
 # Release 0.1.6
 
