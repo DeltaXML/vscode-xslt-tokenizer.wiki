@@ -7,6 +7,8 @@
 - XML entity references within XPath string-literals now have special syntax highlighting
 - Improved context-checking when triggering auto-completion
 - Now supports auto-completion for mode in xsl:apply-templates
+- Now supports auto-completion for xsl:with-param names within xsl:next-iteration
+- Now checks xsl:with-param names within xsl:next-iteration
 
 ## Bug Fixes
 
