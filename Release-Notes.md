@@ -1,3 +1,11 @@
+# Release 0.1.8
+
+*August 27 2020*
+
+## Bug Fixes
+- Issue [#27](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/27): TypeScript build issue affecting linux users - compiled version of xsltSchema.ts had incorrect case
+- Issue [#27](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/27): getTextForToken causes unhandled error if token.startCharacter < 0
+
 # Release 0.1.7
 
 *August 23 2020*
