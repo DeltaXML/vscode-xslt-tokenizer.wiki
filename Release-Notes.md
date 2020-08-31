@@ -1,3 +1,11 @@
+# Release 0.1.9
+
+*Not yet released*
+
+## Bug Fixes
+
+- Issue [#27](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/27): Token error was reported when XML file was empty
+
 # Release 0.1.8
 
 *August 27 2020*
