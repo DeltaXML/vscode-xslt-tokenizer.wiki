@@ -8,6 +8,7 @@
 - Auto-completion items: within `xsl:iterate` instruction, the `xsl:next-iteration` instruction is now shown
 - Auto-completion items: only `xsl:param` names for `xsl:iterate` now shown within `name` value of `xsl:with-param` inside a `xsl:next-iteration`
 - On accepting the `xsl:next-iteration` auto-completion item, the snippet inserted includes an `xsl:param` instruction
+- XML angle-brackets now have alternate `punctuation.definition.tag.xi` scope to support themes like **One Dark Pro**
 
 # Release 0.1.8
 
