@@ -10,6 +10,9 @@
 - On accepting the `xsl:next-iteration` auto-completion item, the snippet inserted includes an `xsl:param` instruction
 - XML angle-brackets now have alternate `punctuation.definition.tag.xi` scope to support themes like **One Dark Pro**
 
+## Features
+- Problem reporting for invalid XSLT instructions
+
 # Release 0.1.8
 
 *August 27 2020*
