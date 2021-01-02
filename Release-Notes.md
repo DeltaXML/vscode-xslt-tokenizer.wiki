@@ -11,7 +11,8 @@
 - XML angle-brackets now have alternate `punctuation.definition.tag.xi` scope to support themes like **One Dark Pro**
 
 ## Features
-- Problem reporting for invalid XSLT instructions
+- Problem reporting for invalid XSLT instruction names - given the parent instruction
+- Problem reporting for invalid XSLT attribute names on XSLT elements
 
 # Release 0.1.8
 
