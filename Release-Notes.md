@@ -7,8 +7,9 @@
 - Issue [#27](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/27): Token error was reported when XML file was empty
 - Auto-completion items: within `xsl:iterate` instruction, the `xsl:next-iteration` instruction is now shown
 - Auto-completion items: only `xsl:param` names for `xsl:iterate` now shown within `name` value of `xsl:with-param` inside a `xsl:next-iteration`
-- On accepting the `xsl:next-iteration` auto-completion item, the snippet inserted includes an `xsl:param` instruction
+- On accepting the `xsl:next-iteration` auto-completion item, the snippet inserted now includes an `xsl:param` instruction
 - XML angle-brackets now have alternate `punctuation.definition.tag.xi` scope to support themes like **One Dark Pro**
+- The auto tag-close feature for `<p></` triggered auto-complete suggestions following the insertion of `p>`
 
 ## Features
 - Problem reporting for invalid XSLT instruction names - given the parent instruction
