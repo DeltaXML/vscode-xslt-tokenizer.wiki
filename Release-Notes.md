@@ -9,7 +9,7 @@
 - Auto-completion items: only `xsl:param` names for `xsl:iterate` now shown within `name` value of `xsl:with-param` inside a `xsl:next-iteration`
 - On accepting the `xsl:next-iteration` auto-completion item, the snippet inserted now includes an `xsl:param` instruction
 - XML angle-brackets now have alternate `punctuation.definition.tag.xi` scope to support themes like **One Dark Pro**
-- The auto tag-close feature for `<p></` triggered auto-complete suggestions following the insertion of `p>`
+- Triggering of auto-complete suggestions is not inhibited when following an auto tag-close
 
 ## Features
 - Problem reporting for invalid XSLT instruction names - given the parent instruction
