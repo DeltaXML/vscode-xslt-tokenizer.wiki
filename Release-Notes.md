@@ -6,8 +6,6 @@
 - New auto-completion for 'xsl:message' to output formatted list of in-scope variable names/values
 - Minor enhancements to token definitions - improves syntax-highlighting for some colour themes
 
-*January 4 20*
-
 # Release 0.1.9
 
 *January 4 2020*
