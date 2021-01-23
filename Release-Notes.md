@@ -1,9 +1,18 @@
+# Release 0.2.0
+
+*January 23 2020*
+
+## Features
+- New auto-completion for 'xsl:message' to output formatted list of in-scope variable names/values
+- Minor enhancements to token definitions - improves syntax-highlighting for some colour themes
+
+*January 4 20*
+
 # Release 0.1.9
 
-*Not yet released*
+*January 4 2020*
 
 ## Bug Fixes
-
 - Issue [#27](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/27): Token error was reported when XML file was empty
 - Auto-completion items: within `xsl:iterate` instruction, the `xsl:next-iteration` instruction is now shown
 - Auto-completion items: only `xsl:param` names for `xsl:iterate` now shown within `name` value of `xsl:with-param` inside a `xsl:next-iteration`
