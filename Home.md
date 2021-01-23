@@ -1,7 +1,9 @@
 Welcome to the wiki for the XSLT/XPath Visual Code Extension!
 
 ## Integration with Saxon XSLT Processor
-The extension provides [XSLT Tasks](XSLT-Tasks) for compiling and running XSLT from VSCode. This requires an installed Saxon XSLT Processor (Java) from [Saxonica](http://saxonica.com).
+The extension provides [XSLT Tasks](XSLT-Tasks) for compiling and running XSLT from VSCode. 
+
+Tasks use either an installed Java Saxon XSLT Processor from [Saxonica](http://saxonica.com) or Saxon-JS, Saxonica's JavaScript XSLT Processor available as an NPM package.
 
 ## Examples
 
