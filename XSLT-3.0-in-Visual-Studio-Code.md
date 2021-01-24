@@ -44,7 +44,11 @@ Symbols include names for:
 - XSLT variables
 - XPATH range variables for 'let', 'every','for' and 'some'
 
-For XSLT/XPATH functions, help text is also shown. XSLT instructions are auto completed with suitable attributes where relevant. 
+For XSLT/XPATH functions, help text is also shown.
+
+XSLT instructions are auto completed with suitable attributes where relevant. Use the tab key to jump between pre-filled values.
+
+Note that to filter auto-complete suggestions you don't need to always type the start of the name like in some other editors. For example, don't type 'xsl:' for an XSLT 'for-each' instruction 
 
 # Problem Reporting
 
@@ -55,4 +59,15 @@ The extension itself checks all symbol names are valid and in-scope for the cont
 More subtle static or runtime problems reported by the Saxon processor and shown in the terminal, in most cases these should also result in the problem source code being highlighted, there are known exceptions however where the Saxon error message is not properly parsed by the extension.
 
 Unlike many other XSLT editors, this extension shows all problems not just the first one (which may not be the most significant).
- 
+
+# Code Formatting
+
+Indentation for XML and for multi line nested XPATH expressions is provided by the extension.
+
+To work most effectively, as-you-type and format-on-save formatting should be enabled in the VSCode settings.
+
+# Symbol Outline
+
+# Symbol Breadcrumbs
+
+# XSLT tasks
