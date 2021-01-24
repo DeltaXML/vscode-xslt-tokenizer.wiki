@@ -25,3 +25,27 @@ Or, to enable syntax highlighting for all themes:
 }
   ```
 # Auto-Completion
+
+Auto-complete combines built in XSLT symbols (depending on context) along with symbols from the current XSLT and included/imported XSLT.
+
+Symbols include names for:
+- accumulators
+- attribute name tests
+- attribute sets
+- anonymous function parameters
+- element name tests
+- functions
+- function parameters
+- xsl:iterate parameters
+- xsl:key names
+- XSLT instructions
+- template modes
+- template names
+- XSLT variables
+- XPATH range variables for 'let', 'every','for' and 'some'
+
+For XSLT/XPATH functions, help text is also shown. XSLT instructions are auto completed with suitable attributes where relevant. 
+
+
+- 
+ 
