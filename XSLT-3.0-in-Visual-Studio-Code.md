@@ -28,7 +28,7 @@ Or, to enable syntax highlighting for all themes:
 
 Auto-complete combines built in XSLT symbols (depending on context) along with symbols from the current XSLT and included/imported XSLT.
 
-In an empty file, typing the '<' character and selecting the xsl:stylesheet auto-complete option results in a boilerplate XSLT stylesheet being inserted. This includes the required namespaces declarations and a basic xsl:template and can be used as a starting point for a now XSLT stylesheet.
+In an empty file, typing the '<' character and selecting the xsl:stylesheet auto-complete option results in a boilerplate XSLT stylesheet being inserted. This includes the required namespace declarations and a basic xsl:template and can be used as a starting point for a new XSLT stylesheet.
 
 Symbols include names for:
 - accumulators
