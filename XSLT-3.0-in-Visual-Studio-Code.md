@@ -68,6 +68,14 @@ To work most effectively, as-you-type and format-on-save formatting should be en
 
 # Symbol Outline
 
+The symbol outline view shows a tree view of the XSLT structure with symbol names added. The order of items in the tree view can be set to show document order. The tree view can also be set to be synchronised with the currently selected item. 
+
 # Symbol Breadcrumbs
+
+Shown at the top of the editor, the Breadcrumbs control shows the nesting information of the currently selected element. This control can also be clicked on to navigate up the document tree.
+
+# Goto Definition
+
+To navigate to the location where a symbol is defined, hold down the CMD button and click on the symbol name. This feature is also available from the right-click context menu.
 
 # XSLT tasks
