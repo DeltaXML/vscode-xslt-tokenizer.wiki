@@ -1,4 +1,4 @@
-Visual Studio Code with DeltaXML’s XSLT provides a comprehensive set of language features for XSLT 3.0. This page outlines how these language features can be used to help you work with XSLT more effectively.
+Visual Studio Code with DeltaXML’s XSLT extension provides a comprehensive set of language features for XSLT 3.0. This page outlines how these language features can be used to help you work with XSLT more effectively.
 
 # Syntax Highlighting
 
