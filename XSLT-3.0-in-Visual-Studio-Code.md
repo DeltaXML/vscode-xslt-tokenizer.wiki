@@ -28,6 +28,8 @@ Or, to enable syntax highlighting for all themes:
 
 Auto-complete combines built in XSLT symbols (depending on context) along with symbols from the current XSLT and included/imported XSLT.
 
+In an empty file, typing the '<' character and selecting the xsl:stylesheet auto-complete option results in a boilerplate XSLT stylesheet being inserted. This includes the required namespaces declarations and a basic xsl:template and can be used as a starting point for a now XSLT stylesheet.
+
 Symbols include names for:
 - accumulators
 - attribute name tests
@@ -79,5 +81,9 @@ Shown at the top of the editor, the Breadcrumbs control shows the nesting inform
 # Goto Definition
 
 To navigate to the location where a symbol is defined, hold down the CMD button and click on the symbol name. This feature is also available from the right-click context menu.
+
+# XML Editing
+
+This extension supports start-tag renaming and auto tag-close. Snippets for literal result elements are included in auto complete options.
 
 # XSLT tasks
