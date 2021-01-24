@@ -42,7 +42,9 @@ Symbols include names for:
 - template modes
 - template names
 - XSLT variables
+- xmlns declarations - for supported namespaces
 - XPATH range variables for 'let', 'every','for' and 'some'
+
 
 For XSLT/XPATH functions, help text is also shown.
 
