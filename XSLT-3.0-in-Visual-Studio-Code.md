@@ -64,6 +64,11 @@ More subtle static or runtime problems reported by the Saxon processor and shown
 
 Unlike many other XSLT editors, this extension shows all problems not just the first one (which may not be the most significant).
 
+
+## Unused variables
+
+Declarations for variables that are not referenced will be shown greyed out, highlighting that either the code is incomplete or that there is a coding error.
+
 # Code Formatting
 
 Indentation for XML and for multi line nested XPATH expressions is provided by the extension.
