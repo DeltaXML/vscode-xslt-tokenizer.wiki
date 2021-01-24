@@ -46,6 +46,13 @@ Symbols include names for:
 
 For XSLT/XPATH functions, help text is also shown. XSLT instructions are auto completed with suitable attributes where relevant. 
 
+# Problem Reporting
 
-- 
+XML and XSLT/XPATH Problems are highlighted in the source code and listed in the VSCode problems tab.
+
+The extension itself checks all symbol names are valid and in-scope for the context, it also performs basic XPATH expression checking. This allows more granular reporting than most XSLT editors report using just an XSLT compiler or processor.
+
+More subtle static or runtime problems reported by the Saxon processor and shown in the terminal, in most cases these should also result in the problem source code being highlighted, there are known exceptions however where the Saxon error message is not properly parsed by the extension.
+
+Unlike many other XSLT editors, this extension shows all problems not just the first one (which may not be the most significant).
  
