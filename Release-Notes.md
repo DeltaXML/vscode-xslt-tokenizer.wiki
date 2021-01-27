@@ -1,3 +1,10 @@
+# Release 0.2.1
+
+(not yet released)
+
+## Bug Fixes
+- Issue [#37](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/37): String literal error was reported for `&quot;text&quot;`
+
 # Release 0.2.0
 
 *January 23 2020*
