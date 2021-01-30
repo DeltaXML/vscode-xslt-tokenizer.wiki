@@ -1,6 +1,7 @@
 # Release 0.2.1
 
-(not yet released)
+## Features
+- Formatting provider no longer attempts to fix indentation of CDATA content
 
 ## Bug Fixes
 - Issue [#37](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/37): String literal error was reported for `&quot;text&quot;`
