@@ -2,6 +2,7 @@
 
 ## Features
 - Formatting provider no longer attempts to fix indentation of CDATA content
+- New auto-completion for CDATA, XML comments and XML processing instructions
 
 ## Bug Fixes
 - Issue [#37](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/37): String literal error was reported for `&quot;text&quot;`
