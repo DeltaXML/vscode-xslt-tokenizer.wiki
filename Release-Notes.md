@@ -3,9 +3,11 @@
 ## Features
 - Formatting provider no longer attempts to fix indentation of CDATA content
 - New auto-completion for CDATA, XML comments and XML processing instructions
+- Stand-alone XPath: added problem reporting
 
 ## Bug Fixes
 - Issue [#37](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/37): String literal error was reported for `&quot;text&quot;`
+- for/let expressions were not checked for `in`/`:=` operators
 
 # Release 0.2.0
 
