@@ -1,9 +1,14 @@
+
 # Release 0.2.1
+
+*Not yet released*
 
 ## Features
 - Formatting provider no longer attempts to fix indentation of CDATA content
 - New auto-completion for CDATA, XML comments and XML processing instructions
-- Stand-alone XPath: added problem reporting
+- Stand-alone XPath editor:
+ - new problem reporting exploits existing XSLT editor features for XPath
+ - new XPath-only code formatter 
 
 ## Bug Fixes
 - Issue [#37](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/37): String literal error was reported for `&quot;text&quot;`
