@@ -1,7 +1,7 @@
 
 # Release 0.2.1
 
-*Not yet released*
+*February 10 2020*
 
 ## Features
 - Formatting provider no longer attempts to fix indentation of CDATA content
