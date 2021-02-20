@@ -1,3 +1,12 @@
+# Release 0.2.2
+
+*Not yet released*
+
+## Features
+- Standalone XPath editor diagnostics: Use XML namespace prefixes from last active XML document
+
+## Bug Fixes
+
 
 # Release 0.2.1
 
