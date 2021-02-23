@@ -4,6 +4,14 @@
 
 ## Features
 - Standalone XPath editor diagnostics: Use XML namespace prefixes from last active XML document
+- Goto XPath - quick input XPath location to select specific XML element
+- Get XPath - show XPath location for current selection
+- XML Element Editor Selection commands:
+  - Current Element
+  - Preceding Element
+  - Following Element
+  - Parent Element
+- Extension Command - Select element for given XPath
 
 ## Bug Fixes
 
