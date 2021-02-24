@@ -1,6 +1,6 @@
 # Release 0.2.2
 
-*February 24 2020*
+*February 24 2021*
 
 ## Features
 - Standalone XPath editor diagnostics: Use XML namespace prefixes from last active XML document
@@ -18,7 +18,7 @@
 
 # Release 0.2.1
 
-*February 10 2020*
+*February 10 2021*
 
 ## Features
 - Formatting provider no longer attempts to fix indentation of CDATA content
@@ -33,7 +33,7 @@
 
 # Release 0.2.0
 
-*January 23 2020*
+*January 23 2021*
 
 ## Features
 - New auto-completion for 'xsl:message' to output formatted list of in-scope variable names/values
@@ -41,7 +41,7 @@
 
 # Release 0.1.9
 
-*January 4 2020*
+*January 4 2021*
 
 ## Bug Fixes
 - Issue [#27](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/27): Token error was reported when XML file was empty
