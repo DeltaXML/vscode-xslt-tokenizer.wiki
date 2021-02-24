@@ -1,6 +1,6 @@
 # Release 0.2.2
 
-*Not yet released*
+*February 24 2020*
 
 ## Features
 - Standalone XPath editor diagnostics: Use XML namespace prefixes from last active XML document
@@ -14,7 +14,7 @@
 - Extension Command - Select element for given XPath
 
 ## Bug Fixes
-
+- For Windows OS, the 'follow-link' feature for `xsl:import` did not work - this has now been fixed
 
 # Release 0.2.1
 
