@@ -1,8 +1,9 @@
-# Release 0.2.2
+# Release 0.2.3
 
-*Not Yet Released*
+*February 25 2021*
 
 ## Features
+(bug fixes only)
 
 ## Bug Fixes
 - An entity-ref or character-ref in XPath string literal was shown as error incorrectly - this has now been fixed
