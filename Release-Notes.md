@@ -1,5 +1,15 @@
 # Release 0.2.2
 
+*Not Yet Released*
+
+## Features
+
+## Bug Fixes
+- An entity-ref or character-ref in XPath string literal was shown as error incorrectly - this has now been fixed
+- A `*` multiplication op was incorrectly tokenised as a wildcard - causing the following number token to be shown incorrectly as an error - this issue has now been fixed.
+
+# Release 0.2.2
+
 *February 24 2021*
 
 ## Features
