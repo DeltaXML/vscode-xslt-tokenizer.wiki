@@ -11,6 +11,10 @@ When a task is run from VSCode, the Saxon XSLT processor is invoked via its comm
 
 ## Managing XSLT Tasks in VSCode
 
+XSLT transforms can configured and run with Saxon (Java) or Saxon-JS using VSCode tasks. This feature provides a convenient way to manage one or more XSLT transform configurations in a JSON file for a project. The default XSLT task configuration is runs the current XSLT file with this same file set to the input of the transform. Auto-completion in the JSON files show the available JSON property settings and a brief descriptions. These settings correspond to Saxon command-line arguments.
+
+See [XSLT Tasks](https://github.com/DeltaXML/vscode-xslt-tokenizer/wiki/XSLT-Tasks) for a detailed description.
+
 - Ensure you have a _Folder_ or _Workspace Folder_ open in VSCode
 
 - In VScode, press ```Shift-CMD-P``` then enter 'tasks:' to see Task Commands:
