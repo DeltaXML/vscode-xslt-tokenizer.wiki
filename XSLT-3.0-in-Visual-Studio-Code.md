@@ -49,7 +49,6 @@ Symbols include names for:
 - xmlns declarations - for supported namespaces
 - XPATH range variables for 'let', 'every','for' and 'some'
 
-
 For XSLT/XPATH functions, help text is also shown.
 
 XSLT instructions are auto completed with suitable attributes where relevant. Use the tab key to jump between pre-filled values.
@@ -58,14 +57,13 @@ Note that to filter auto-complete suggestions you don't need to always type the 
 
 # Problem Reporting
 
-XML and XSLT/XPATH Problems are highlighted in the source code and listed in the VSCode problems tab.
+XML and XSLT/XPATH Problems are highlighted in the source code and listed in the Visual Studio Code problems tab.
 
-The extension itself checks all symbol names are valid and in-scope for the context, it also performs basic XPATH expression checking. This allows more granular reporting than most XSLT editors report using just an XSLT compiler or processor.
+The extension itself checks all symbol names are valid and in-scope for the context, it also performs basic XPATH expression checking. The checker allows more granular reporting than most XSLT editors report using just an XSLT compiler or processor.
 
-More subtle static or runtime problems reported by the Saxon processor and shown in the terminal, in most cases these should also result in the problem source code being highlighted, there are known exceptions however where the Saxon error message is not properly parsed by the extension.
+More subtle static or runtime problems reported by the Saxon processor are shown in the terminal when the XSLT is run. In most cases problems reported by Saxon should also result in the problem source code being highlighted. There are known exceptions however where the Saxon error message is not properly parsed by the extension.
 
-Unlike many other XSLT editors, this extension shows all problems not just the first one (which may not be the most significant).
-
+This extension shows all problems not just the first one (which may not be the most significant).
 
 ## Unused variables
 
@@ -79,15 +77,23 @@ To work most effectively, as-you-type and format-on-save formatting should be en
 
 # Symbol Outline
 
-The symbol outline view shows a tree view of the XSLT structure with symbol names added. The order of items in the tree view can be set to show document order. The tree view can also be set to be synchronised with the currently selected item. 
+The symbol outline view shows a tree view of the XSLT structure with symbol names added. The order of items in the tree view can be set to show document order. The tree view can also be set to be synchronized with the currently selected item. 
 
 # Symbol Breadcrumbs
 
 Shown at the top of the editor, the Breadcrumbs control shows the nesting information of the currently selected element. This control can also be clicked on to navigate up the document tree.
 
+# Goto Symbol
+
+Navigate to any symbol within a file using the `⇧⌘O` (Windows, Linux Ctrl+Shift+O) shortcut. Typing in the input box will show a matching symbols list, using the up/down arrow keys to select the symbol you need and then press `Enter` or `Ctrl-Enter` to scroll to the symbol position. 
+
 # Goto Definition
 
 To navigate to the location where a symbol is defined, hold down the CMD button and click on the symbol name. This feature is also available from the right-click context menu.
+
+# Goto XPath
+
+To navigate to a specific XPath location, use the `⇧⌘P` shortcut and then select the `XML: Goto XPath` command. Enter or paste-in the XPath location (full XPath expressions are not supported here) and press `Enter`. Note that the input box is initially filled with the currently selected XPath location.
 
 # XML Editing
 
