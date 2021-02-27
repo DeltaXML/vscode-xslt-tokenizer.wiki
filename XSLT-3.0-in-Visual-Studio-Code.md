@@ -75,23 +75,25 @@ Indentation for XML and for multi line nested XPATH expressions is provided by t
 
 To work most effectively, as-you-type and format-on-save formatting should be enabled in the VSCode settings.
 
-# Symbol Outline
+# Editor Navigation
+
+## Symbol Outline
 
 The symbol outline view shows a tree view of the XSLT structure with symbol names added. The order of items in the tree view can be set to show document order. The tree view can also be set to be synchronized with the currently selected item. 
 
-# Symbol Breadcrumbs
+## Symbol Breadcrumbs
 
 Shown at the top of the editor, the Breadcrumbs control shows the nesting information of the currently selected element. This control can also be clicked on to navigate up the document tree.
 
-# Goto Symbol
+## Goto Symbol
 
 Navigate to any symbol within a file using the `⇧⌘O` (Windows, Linux Ctrl+Shift+O) shortcut. Typing in the input box will show a matching symbols list, using the up/down arrow keys to select the symbol you need and then press `Enter` or `Ctrl-Enter` to scroll to the symbol position. 
 
-# Goto Definition
+## Goto Definition
 
 To navigate to the location where a symbol is defined, hold down the CMD button and click on the symbol name. This feature is also available from the right-click context menu.
 
-# Goto XPath
+## Goto XPath
 
 To navigate to a specific XPath location, use the `⇧⌘P` shortcut and then select the `XML: Goto XPath` command. Enter or paste-in the XPath location (full XPath expressions are not supported here) and press `Enter`. Note that the input box is initially filled with the currently selected XPath location.
 
