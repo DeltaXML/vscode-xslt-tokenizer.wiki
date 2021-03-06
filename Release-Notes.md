@@ -1,6 +1,6 @@
 # Release 0.2.4
 
-*Not yet released*
+*March 6 2021*
 
 ## Features
 (bug fixes only)
