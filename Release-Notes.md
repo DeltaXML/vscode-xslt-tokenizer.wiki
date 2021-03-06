@@ -1,3 +1,13 @@
+# Release 0.2.4
+
+*Not yet released*
+
+## Features
+(bug fixes only)
+
+## Bug Fixes
+- Attempt to resolve XSLT task issues associated with shell-specific escaping. The Saxon JS and Java tasks now use a processExecution instead of a shellExecution.
+
 # Release 0.2.3
 
 *February 25 2021*
