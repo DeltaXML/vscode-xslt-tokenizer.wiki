@@ -1,3 +1,13 @@
+# Release 0.2.5
+
+*Not yet released*
+
+## Features
+(bug fixes only)
+
+## Bug Fixes
+- The 'goto definition' feature for functions and variables did not work on Windows. This was due to char escaping issues when creating the file uri. This issue has now been fixed.
+
 # Release 0.2.4
 
 *March 6 2021*
