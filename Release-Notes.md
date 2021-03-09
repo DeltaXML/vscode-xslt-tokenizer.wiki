@@ -6,7 +6,7 @@
 (bug fixes only)
 
 ## Bug Fixes
-- The 'goto definition' feature for functions and variables from an imported/included file did not work on Windows. This was due to char escaping issues when creating the file uri. This issue has now been fixed.
+- The 'Goto Definition' feature for functions, variables and other symbols from an imported/included file did not work on Windows. This was due to char escaping issues when creating the file URI. This issue has now been fixed.
 
 # Release 0.2.4
 
