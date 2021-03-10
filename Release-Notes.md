@@ -1,12 +1,12 @@
 # Release 0.2.5
 
-*Not yet released*
+*March 10 2021*
 
 ## Features
 (bug fixes only)
 
 ## Bug Fixes
-- The 'Goto Definition' feature for functions, variables and other symbols from an imported/included file did not work on Windows. This was due to char escaping issues when creating the file URI. This issue has now been fixed.
+- The 'Goto Definition' feature for functions, variables and other symbols from an imported/included file did not work on Windows. This was due to character escaping issues when creating the file URI. This issue has now been fixed.
 
 # Release 0.2.4
 
