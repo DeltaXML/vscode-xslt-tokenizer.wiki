@@ -1,3 +1,14 @@
+# Release 0.2.6
+
+*Not yet released*
+
+## Features
+- XSLT Tasks: Saxon-JS 2.1 -json command-line arg now supported via the `useJsonSource` boolean property
+- new command for extensions: `xslt-xpath.symbolFromXPath`
+
+## Bug Fixes
+- xsl:output method auto-complete now includes 'json' and 'adaptive'
+
 # Release 0.2.5
 
 *March 10 2021*
