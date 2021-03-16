@@ -5,6 +5,9 @@
 ## Features
 - XSLT Tasks: Saxon-JS 2.1 -json command-line arg now supported via the `useJsonSource` boolean property
 - new command for extensions: `xslt-xpath.symbolFromXPath`
+- All symbol-related features now support XML attributes
+  - Outline View: XML attributes shown within an `attributes` container for each XML element
+  - `Goto XPath` XPath locations ending in `/@attributename` navigate to the actual attribute instead of the containing XML element
 
 ## Bug Fixes
 - xsl:output method auto-complete now includes 'json' and 'adaptive'
