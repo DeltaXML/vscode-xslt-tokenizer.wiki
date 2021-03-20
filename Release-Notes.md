@@ -2,6 +2,10 @@
 
 *Not yet released*
 
+## Bug Fixes
+- as-you-type indentation for XPath files was erratic - this issue has now been fixed
+- XPath expressions with `?` operator following a `!` operator were wrongly marked as invalid
+
 ## Features
 - XSLT Tasks: Saxon-JS 2.1 `-json` command-line arg is now supported via the `useJsonSource` boolean property
 - new command for extensions: `xslt-xpath.symbolFromXPath`
