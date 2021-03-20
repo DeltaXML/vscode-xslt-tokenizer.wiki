@@ -1,6 +1,6 @@
 # Release 0.2.6
 
-*Not yet released*
+*March 20 2021*
 
 ## Bug Fixes
 - as-you-type indentation for XPath files was erratic - this issue has now been fixed
