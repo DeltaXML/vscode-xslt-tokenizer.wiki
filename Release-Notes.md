@@ -1,3 +1,12 @@
+# Release 0.2.7
+
+*Not yet released*
+
+## Bug Fixes
+- there was no auto-completion for XSLT attribute names on new lines - now fixed
+
+## Features
+
 # Release 0.2.6
 
 *March 20 2021*
@@ -5,6 +14,7 @@
 ## Bug Fixes
 - as-you-type indentation for XPath files was erratic - this issue has now been fixed
 - XPath expressions with `?` operator following a `!` operator were wrongly marked as invalid
+- xsl:output method auto-complete now includes 'json' and 'adaptive'
 
 ## Features
 - XSLT Tasks: Saxon-JS 2.1 `-json` command-line arg is now supported via the `useJsonSource` boolean property
@@ -13,8 +23,6 @@
   - Outline View: XML attributes shown within an `attributes` container for each XML element
   - `Goto XPath` XPath locations ending in `/@attributename` navigate to the actual attribute instead of the containing XML element
 
-## Bug Fixes
-- xsl:output method auto-complete now includes 'json' and 'adaptive'
 
 # Release 0.2.5
 
