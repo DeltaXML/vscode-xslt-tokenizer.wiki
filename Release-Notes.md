@@ -4,6 +4,7 @@
 
 ## Bug Fixes
 - there was no auto-completion for XSLT attribute names on new lines - now fixed
+- no problem was shown if duplicate xmlns declaration was found on same element tag - now fixed
 
 ## Features
 
