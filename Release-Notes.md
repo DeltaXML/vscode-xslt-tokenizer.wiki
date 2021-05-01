@@ -8,6 +8,7 @@
 - auto-completion: excessive triggering of the suggestion list was distracting - suggestion list no longer triggered for space characters
 
 ## Features
+- function signature and description shown on hover for built-in functions in XPath or XSLT
 
 # Release 0.2.6
 
