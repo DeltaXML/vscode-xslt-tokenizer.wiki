@@ -1,6 +1,6 @@
 # Release 0.2.7
 
-*Not yet released*
+*May 1 2021*
 
 ## Bug Fixes
 - there was no auto-completion for XSLT attribute names on new lines - now fixed
