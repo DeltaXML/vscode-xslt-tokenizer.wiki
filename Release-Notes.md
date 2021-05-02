@@ -1,3 +1,13 @@
+# Release 0.2.8
+
+*Not yet released*
+
+## Bug Fixes
+- XML error was reported when whitespace found outside root element - now fixed
+- XPath formatting: If comma found at end of `else` block the block indentation was not reverted - now fixed
+
+## Features
+
 # Release 0.2.7
 
 *May 1 2021*
