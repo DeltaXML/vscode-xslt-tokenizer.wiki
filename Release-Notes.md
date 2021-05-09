@@ -5,6 +5,10 @@
 ## Bug Fixes
 - XML error was reported when whitespace found outside root element - now fixed
 - XPath formatting: If comma found at end of `else` block the block indentation was not reverted - now fixed
+- [issue #56](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/56): `$err:line-number` variable reference not recognized
+- [issue #57](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/57): `xsl:with-param` names for `xsl:call-template` no longer checked if there's a `tunnel` attribute
+- [issue #58](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/58): `xsl:break` instruction not entered properly in schema - spuriously reported invalid `select` attribute
+- [issue #59](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/59): `*` token following a `]` was not converted to `op:numeric-multiply` token - causing a spurious validation error for the following operand - now fixed
 
 ## Features
 
