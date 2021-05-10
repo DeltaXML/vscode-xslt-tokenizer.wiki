@@ -9,7 +9,8 @@
 - [issue #57](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/57): `xsl:with-param` names for `xsl:call-template` no longer checked if there's a `tunnel` attribute
 - [issue #58](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/58): `xsl:break` instruction not entered properly in schema - spuriously reported invalid `select` attribute
 - [issue #59](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/59): `*` token following a `]` was not converted to `op:numeric-multiply` token - causing a spurious validation error for the following operand - now fixed
-
+- [issue #60](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/60): spurious 'invalid entity name' warning for `&#9;`
+- [issue #61](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/61): spurious 'undeclared prefix' warning for preix of a node-test in xpath when xmlns declaration is on same element
 ## Features
 
 # Release 0.2.7
