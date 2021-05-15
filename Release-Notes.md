@@ -1,6 +1,6 @@
 # Release 0.2.8
 
-*Not yet released*
+*May 15 2021*
 
 ## Bug Fixes
 - XML error was reported when whitespace found outside root element - now fixed
