@@ -11,7 +11,12 @@
 - [issue #59](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/59): `*` token following a `]` was not converted to `op:numeric-multiply` token - causing a spurious validation error for the following operand - now fixed
 - [issue #60](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/60): spurious 'invalid entity name' warning for `&#9;`
 - [issue #61](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/61): spurious 'undeclared prefix' warning for preix of a node-test in xpath when xmlns declaration is on same element
+- [issue #62](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/62): Clash with [vs-code-bpmn-io](https://github.com/bpmn-io/vs-code-bpmn-io) extension - was overriding the 'bpmn' language id to 'xml' - causing said extension to not recognize BPMN files.
+
 ## Features
+- Basic XML syntax checking for BPMN files
+- Syntax highlighting for BPMN files - uses Semantic highlighting
+- XML formatting for BPMN files
 
 # Release 0.2.7
 
