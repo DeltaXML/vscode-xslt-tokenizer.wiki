@@ -98,7 +98,7 @@ Alternatively, the **saxonJar** property in tasks.json can be modified to use a 
 
 ## Saxon-JS Configuration for Node
 
-A XSLT-JS task runs Saxon-JS using the Node command-line. For each task, the location for node_modules defaults to the workspace folder. To install Saxon-JS so the default location is used:
+A XSLT-JS task invokes Saxon-JS using the Node `npx` command-line. For each task, the `npx` locates the Saxon-JS `xslt3` package used. To install Saxon-JS:
 
 1. Create a new project folder if you don't already have one:
 
@@ -110,7 +110,10 @@ A XSLT-JS task runs Saxon-JS using the Node command-line. For each task, the loc
 
 3. Use NPM to install Saxon-JS as a developer dependency:
 
-```npm install --save-dev xslt3```
+```
+npm init -y
+npm install --save-dev xslt3
+```
 
 ---
 
