@@ -1,3 +1,15 @@
+# Release 0.2.9
+
+*Not yet released*
+
+## Bug Fixes
+- [issue #63](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/63): spurious errors reported for `map {$id: $name}` - caused by tokenizer problem with `$id:`
+- [issue #64](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/64): `name` attribute for non self-closed `xsl:with-param` element with `tunnel="yes"` attribute was marked as invalid
+- [issue #65](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/66): when running `xslt-js` tasks on Windows the terminal process exits with error code 193
+
+## Tasks Change
+- the `xslt-js` task now uses npx for running the `xslt3` package and thus no longer needs/uses the path specified at `nodeModulesFolder`
+
 # Release 0.2.8
 
 *May 15 2021*
