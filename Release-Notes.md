@@ -1,11 +1,14 @@
 # Release 0.3.0
 
-*Not yet released*
+*June 4 2021*
 
 ## Bug Fixes
 - [issue #67](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/67): Error thrown in other extensions because parsing of task.json was not robust for JSONC
 - [issue #68](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/68): Syntax highlighting of last char of an XPath within an attribute-value-template was not correct
 - To prepare for remote environments (SSH etc) - file handling now uses the VSCode API instead of NodeJS
+
+## Features
+- New Documentation for the extension: [User Guide for XSLT/XPath in Visual Studio Code](https://deltaxml.github.io/vscode-xslt-xpath/)
 
 # Release 0.2.9
 
