@@ -2,7 +2,7 @@
 * Not yet released *
 
 ## Features
-- Saxon XSLT Tasks now support the `--feature` command-line arg: For example, to disable DTD validation: 
+- #71 Saxon XSLT Tasks now support the `--feature` command-line arg: For example, to disable DTD validation: 
 ```
 --parserFeature?uri=http%3A//apache.org/xml/features/nonvalidating/load-external-dtd:false
 ``` 
