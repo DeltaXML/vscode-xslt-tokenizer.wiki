@@ -6,6 +6,7 @@
 ```
 --parserFeature?uri=http%3A//apache.org/xml/features/nonvalidating/load-external-dtd:false
 ``` 
+- [issue #72](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/72) Inferred `xsl:import` - when navigating from parent stylesheet to non-standalone stylesheet modules with missing `xsl:import`
 
 # Release 0.3.0
 
