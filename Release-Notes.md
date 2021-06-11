@@ -1,5 +1,5 @@
 # Release 0.3.1
-* 11 June 2021 *
+*11 June 2021*
 
 ## Bug Fixes
 - [issue #73](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/73) Spurious 'Invalid Name' problem reported in XPath for @*:data
