@@ -1,5 +1,8 @@
 # Release 0.3.1
-* Not yet released *
+* 11 June 2021 *
+
+## Bug Fixes
+- [issue #73](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/73) Spurious 'Invalid Name' problem reported in XPath for @*:data
 
 ## Features
 - [issue #71](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/71) Saxon XSLT Tasks now support the `--feature` command-line arg: For example, to disable DTD validation: 
