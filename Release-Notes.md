@@ -1,3 +1,9 @@
+# Release 0.3.2
+*Not yet release*
+
+## Bug Fixes
+- [issue #74](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/74) Problems reported in file after the document is no longer the active document. Problems were not reported when the file was the active document.
+
 # Release 0.3.1
 *11 June 2021*
 
