@@ -2,7 +2,8 @@
 *Not yet released*
 
 ## Bug Fixes
-- [issue #74](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/74) Problems reported in file after the document is no longer the active document. Problems were not reported when the file was the active document.
+- [issue #74](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/74) Problems reported in a file after the document is no longer the active document. Problems were not reported when the file was the active document.
+- The Auto-complete suggestions list was triggered when invoking the *Tag Close* feature by pressing `</` - this has now been fixed.
 
 # Release 0.3.1
 *11 June 2021*
