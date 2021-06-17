@@ -1,10 +1,11 @@
 # Release 0.3.2
-*Not yet released*
+*17 June 201*
 
 ## Bug Fixes
 - [issue #74](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/74) Problems reported in a file after the document is no longer the active document. Problems were not reported when the file was the active document.
 - The Auto-complete suggestions list was triggered when invoking the *Tag Close* feature by pressing `</` - this has now been fixed.
 - Inferred imports - if a stylesheet module was indirectly imported, only the parent was imported, instead of the parent's parent etc.
+- Syntax highlighting for attribute name was not right when entity reference was within the attribute value
 
 # Release 0.3.1
 *11 June 2021*
