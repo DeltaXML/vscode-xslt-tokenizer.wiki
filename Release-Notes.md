@@ -1,3 +1,9 @@
+# Release 0.3.3
+*Not yet released*
+
+## Bug Fixes
+- [issue #78](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/78) When hovering over a higher-order function reference (e.g. `substring#2`) hover-assistance is now shown.
+
 # Release 0.3.2
 *17 June 201*
 
