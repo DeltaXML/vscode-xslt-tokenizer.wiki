@@ -3,6 +3,11 @@
 
 ## Bug Fixes
 - [issue #78](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/78) When hovering over a higher-order function reference (e.g. `substring#2`) hover-assistance is now shown.
+- Auto-completion snippet for `xsl:value-of` instruction is now a self-closed tag
+
+## Features
+- New root-element auto-completion snippet for `xsl:package`
+- Auto-completion snippet for `xsl:copy` no longer includes the `select` attribute (not commonly used)
 
 # Release 0.3.2
 *17 June 201*
