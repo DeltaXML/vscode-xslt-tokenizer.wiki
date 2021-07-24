@@ -1,3 +1,12 @@
+# Release 0.3.4
+*24 July 2021*
+
+## Features
+- new `setVariableNames` external command for XPath problem reporting and auto-completion (required by XPath Notebook)
+- 'XPath Prolog' support for `%` prolog-separator (required by XPath Notebook)
+
+## Bug Fixes
+
 # Release 0.3.3
 *9 July 2021*
 
