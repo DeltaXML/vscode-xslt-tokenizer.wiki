@@ -1,4 +1,11 @@
 # Release 0.3.4
+*Not yet released*
+
+## Bug Fixes
+
+- `Got XPath` command, selected the node but did not scroll to the selection. This has now been fixed. 
+
+# Release 0.3.4
 *24 July 2021*
 
 ## Features
