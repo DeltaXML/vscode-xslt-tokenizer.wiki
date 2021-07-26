@@ -1,4 +1,4 @@
-# Release 0.3.4
+# Release 0.3.5
 *Not yet released*
 
 ## Bug Fixes
