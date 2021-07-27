@@ -1,9 +1,13 @@
 # Release 0.3.5
 *Not yet released*
 
+## Features
+
+- New `xslt-xpath.selectXPathInDocument`: Opens file with `uri` arg and selects XML node indicated by the `xpath` arg
+
 ## Bug Fixes
 
-- `Got XPath` command, selected the node but did not scroll to the selection. This has now been fixed. 
+- `Goto XPath` command, selected the node but did not scroll to the selection. This has now been fixed. 
 
 # Release 0.3.4
 *24 July 2021*
