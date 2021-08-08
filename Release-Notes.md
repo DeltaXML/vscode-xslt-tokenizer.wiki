@@ -1,3 +1,18 @@
+# Release 0.3.6
+*Not yet released*
+
+## Features
+
+- Improved XPath problem-reporting
+  - When scope of range-variables limited by ',' sequence concatanation op
+  - In if/else block, when ',' sequence concatanation op found instead of 'else'
+
+## Bug Fixes
+- 'Goto XPath' command did not work reliably - now fixed
+- 'Select ... element' commands did not work reliably - now fixed
+- 'EnableAssertions' setting in Saxon XSLT task caused an error when XSLT task was run
+- 'Timing' setting in Saxon XSLT was confusing as it allowed any string - permitted strings now: 'on' and 'off'
+
 # Release 0.3.5
 *28 July 2021*
 
