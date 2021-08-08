@@ -6,6 +6,9 @@
 - Improved XPath problem-reporting
   - When scope of range-variables limited by ',' sequence concatanation op
   - In if/else block, when ',' sequence concatanation op found instead of 'else'
+  - New 'Select first child element' command
+  - Added Keyboard shortcuts for all 'XML: Select ... element' commands
+
 
 ## Bug Fixes
 - 'Goto XPath' command did not work reliably - now fixed
