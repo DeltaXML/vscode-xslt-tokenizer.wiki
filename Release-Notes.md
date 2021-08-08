@@ -3,6 +3,7 @@
 
 ## Features
 
+- Links in documentation for new XPath Notebook companion extension
 - Improved XPath problem-reporting
   - When scope of range-variables limited by ',' sequence concatanation op
   - In if/else block, when ',' sequence concatanation op found instead of 'else'
