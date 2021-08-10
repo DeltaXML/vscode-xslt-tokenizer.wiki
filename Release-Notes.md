@@ -1,5 +1,5 @@
 # Release 0.3.6
-*Not yet released*
+*10 August 2021*
 
 ## Features
 
