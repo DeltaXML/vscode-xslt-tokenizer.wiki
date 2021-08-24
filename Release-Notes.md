@@ -3,7 +3,7 @@
 
 ## Features
 
-- Standalone XPath auto-completion
+- Standalone XPath editor auto-completion improvements:
   - Improved trigger for auto-completion list
   - Provides auto-completion for XPath location steps using last active XML source
 
