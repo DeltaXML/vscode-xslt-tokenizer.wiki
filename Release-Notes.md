@@ -1,3 +1,16 @@
+# Release 0.3.7
+*Not yet release*
+
+## Features
+
+- Standalone XPath auto-completion
+  - Improved trigger for auto-completion list
+  - Provides auto-completion for XPath location steps using last active XML source
+
+## Bug Fixes
+- [issue #83](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/83) references to imported functions erroneously reported as broken due to function arity problem
+- [issue #84](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/84) when xslt editor lost focus - spurious problems were often reported in the non-focused editor
+
 # Release 0.3.6
 *10 August 2021*
 
