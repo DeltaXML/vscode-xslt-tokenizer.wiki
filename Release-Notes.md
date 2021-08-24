@@ -1,5 +1,5 @@
 # Release 0.3.7
-*Not yet release*
+*Not yet released*
 
 ## Features
 
