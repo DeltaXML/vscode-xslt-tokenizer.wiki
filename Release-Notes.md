@@ -3,9 +3,12 @@
 
 ## Features
 
+- XSLT editor auto-completion improvements:
+  - Provides auto-completion for XPath location steps using last active XML source
 - Standalone XPath editor auto-completion improvements:
   - Improved trigger for auto-completion list
   - Provides auto-completion for XPath location steps using last active XML source
+- New `Use Source File` user setting controls how completion-list for XPath node names is populated
 
 ## Bug Fixes
 - [issue #83](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/83) references to imported functions erroneously reported as broken due to function arity problem
