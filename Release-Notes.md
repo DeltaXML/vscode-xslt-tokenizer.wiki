@@ -13,6 +13,7 @@
 ## Bug Fixes
 - [issue #83](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/83) references to imported functions erroneously reported as broken due to function arity problem
 - [issue #84](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/84) when xslt editor lost focus - spurious problems were often reported in the non-focused editor
+- [issue #85](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/85) XSLT Tasks: when xmlSource property was not supplied the -s: command-line arg was still used resulting in a Saxon error.
 
 # Release 0.3.6
 *10 August 2021*
