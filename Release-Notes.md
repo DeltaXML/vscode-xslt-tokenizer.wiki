@@ -3,7 +3,7 @@
 
 ## Features
 
-- XSLT editor XPath location auto-completion improvements:
+- XPath location auto-completion improvements:
   - Support union `|` and comma `,` operators in parenthesis: `/books/(paperback|hardback)/`
   - Add XPath location auto-completion support on lhs and rhs of expressions within parenthesis and functions
 
