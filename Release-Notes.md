@@ -5,6 +5,7 @@
 
 - XPath location auto-completion improvements:
   - Support union `|` and comma `,` operators in parenthesis: `/books/(paperback|hardback)/`
+  - Support variables in XPath locations: `let $a := /countries, $b := $a/country return $b/...`
   - Add XPath location auto-completion support on lhs and rhs of expressions within parenthesis and functions
 
 # Release 0.3.7
