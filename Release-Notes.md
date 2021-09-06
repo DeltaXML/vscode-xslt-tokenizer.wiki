@@ -1,5 +1,13 @@
 # Release 0.3.8
-*Not yet released*
+*5 September 2021*
+
+## Bug Fixes
+
+- Auto-completion for XPath location node-name test following `..` step operator failed - now fixed
+- Auto-completion for XPath location '*` wildcard following `..` step operator failed - now fixed
+
+# Release 0.3.8
+*4 September 2021*
 
 ## Features
 
