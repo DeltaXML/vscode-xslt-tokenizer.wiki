@@ -1,4 +1,11 @@
-# Release 0.3.8
+# Release 0.3.10
+*6 September 2021*
+
+## Patch for regression bug
+
+- previous release caused XSLT function lookup to fail due to arity error - now fixed
+
+# Release 0.3.9
 *6 September 2021*
 
 ## Bug Fixes
