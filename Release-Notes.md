@@ -1,3 +1,14 @@
+# Release 0.3.11
+*Not yet released*
+
+## Features
+
+- XPath location auto-completion can now use context for XPath Notebook variables
+
+## Bug Fixes
+- [issue #86](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/86) the `?` lookup operator was erroneously marked as an error at the start of a predicate
+
+
 # Release 0.3.10
 *6 September 2021*
 
