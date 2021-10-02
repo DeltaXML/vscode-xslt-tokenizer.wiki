@@ -1,3 +1,8 @@
+# Release 0.3.13
+*2 October 2021 (update)*
+
+Published with updated vsce tool as previous release did not appear to update properly in the VS Code Marketplace. Updated Readme.md.
+
 # Release 0.3.12
 *2 October 2021*
 
