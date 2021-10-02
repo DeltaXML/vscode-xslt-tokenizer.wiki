@@ -1,3 +1,13 @@
+# Release 0.3.12
+*2 October 2021*
+
+## Features
+
+- Improved semantic token configuration to work better with 'Kary Pro' color them
+
+## Bug Fixes
+- [issue #89](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/89) VS Code froze when opening a new XSLT file in the editor or deleting all the context of an existing XSLT file in the editor
+
 # Release 0.3.11
 *12 September 2021*
 
