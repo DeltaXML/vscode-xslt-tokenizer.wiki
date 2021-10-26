@@ -1,3 +1,15 @@
+# Release 0.3.14
+*Not yet released*
+
+## Features
+
+- Special syntax-highlighting for map-keys inside map-constructors that are strings
+- Improved problem-reporting for problems inside map-constructors
+
+## Bug Fixes
+
+- Problem was reported spuriously for `*` occurrence indicator when declaring an arg for an anonymous function - e.g. `$a as node()*`
+
 # Release 0.3.13
 *2 October 2021 (update)*
 
