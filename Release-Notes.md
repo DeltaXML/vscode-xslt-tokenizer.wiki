@@ -1,3 +1,13 @@
+# Release 0.3.15
+*2 November 2021*
+
+## Features
+
+- Added support for SaxonJS Interactive Extensions
+  - Auto-completion for xmlns, extension instructions, extension functions and browser-events in modes
+  - Problem reporting for extension instructions and extension functions
+  - Interactive function signature/description shown on hover
+
 # Release 0.3.14
 *27 October 2021*
 
