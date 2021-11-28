@@ -1,3 +1,10 @@
+# Release 0.3.16
+*28 November 2021*
+
+## Bug Fixes
+- [issue #91](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/91) A problem was erroneously reported when an ifElse expression, without enclosing brackets, was included in an XPath Map constructor.
+- No problem was reported when a trailing `else` operator was found following an ifElse expression
+
 # Release 0.3.15
 *2 November 2021*
 
