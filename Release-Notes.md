@@ -1,3 +1,9 @@
+# Release 0.3.17
+*20 December 2021*
+
+## Bug Fixes
+- [issue #92](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/92) Line breaks in XPath string literal caused 'unexpected token' problem to be reported erroneously (Originally reported in [XPath Notebook issue #6](https://github.com/DeltaXML/vscode-xpath-notebook/issues/6))
+
 # Release 0.3.16
 *28 November 2021*
 
