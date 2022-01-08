@@ -1,3 +1,12 @@
+# Release 0.3.18
+*Not Yet Release*
+
+## Bug Fixes
+- Error occurred when `initialTemplate` in tasks.json was set to an empty-string. Now fixed
+
+## Code Tidying
+- Early preparation for web extension for taskproviders: avoid 'rootpath' and use of NodeJS path api
+
 # Release 0.3.17
 *20 December 2021*
 
