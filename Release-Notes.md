@@ -1,8 +1,11 @@
-# Release 0.3.18
-*Not Yet Release*
+# Release 1.0.0
+*15 January 2022*
 
 ## Bug Fixes
 - Error occurred when `initialTemplate` in tasks.json was set to an empty-string. Now fixed
+
+## Features
+- XSLT-JS Tasks: To export XSLT files to SEF without execution, a new (optional) 'execute' property can be set 'false' 
 
 ## Code Tidying
 - Early preparation for web extension for taskproviders: avoid 'rootpath' and use of NodeJS path api
