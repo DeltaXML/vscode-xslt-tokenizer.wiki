@@ -1,6 +1,8 @@
 # Release 1.0.0
 *15 January 2022*
 
+*Version number set to 1.0.0 to re-baseline this release after 2 years development and 16K+ installs*
+
 ## Bug Fixes
 - Error occurred when `initialTemplate` in tasks.json was set to an empty-string. Now fixed
 
