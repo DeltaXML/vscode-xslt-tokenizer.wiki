@@ -3,6 +3,10 @@
 
 ## Bug Fixes
 - Erroneous problem was reported for `map(*)` and `array(*)` used for type testing, because these were tokenized as functions - now fixed
+- Auto-completion for `<xsl:text>` was a self-closing tag - now fixed
+
+## Features
+- Auto-completion for `<xsl:choose>` now includes a child `<xsl:when>` instruction
 
 # Release 1.0.0
 *15 January 2022*
