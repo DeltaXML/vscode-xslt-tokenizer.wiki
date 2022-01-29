@@ -7,7 +7,7 @@
 
 ## Features
 - Auto-completion for `<xsl:choose>` now includes a child `<xsl:when>` instruction
-- [Issue #94](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/94) - add basic legacy support for EXSLT
+- [Issue #94](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/94) - don't report problems for functions in the 5 (legacy) EXSLT namespaces documented [here](https://developer.mozilla.org/en-US/docs/Web/EXSLT)
 
 # Release 1.0.0
 *15 January 2022*
