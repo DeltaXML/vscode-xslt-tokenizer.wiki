@@ -1,3 +1,9 @@
+# Release 1.0.1
+*not yet released*
+
+## Bug Fixes
+- Erroneous problem was reported for `map(*)` and `array(*)` used for type testing, because these were tokenized as functions - now fixed
+
 # Release 1.0.0
 *15 January 2022*
 
