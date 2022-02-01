@@ -1,3 +1,9 @@
+# Release 1.0.2
+*1 February 2022*
+
+## Bug Fixes
+- [Issue #94](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/94) - when the `=>` operator was used before an anonymous function call, the arity of subsequent calls to named functions was calculated as if the `=>` operator preceded them also, so a problem was reported in error
+
 # Release 1.0.1
 *29 January 2022*
 
