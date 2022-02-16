@@ -1,3 +1,12 @@
+# Release 1.1.0
+*Not yet released*
+
+## Features
+- __Rename Symbol__
+  - All in-scope usages of the symbol will be renamed - across all imported stylesheet modules
+- __Find All References__
+  - View and navigate between all references for a selected symbol in the References Pane
+
 # Release 1.0.2
 *1 February 2022*
 
