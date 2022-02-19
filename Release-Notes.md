@@ -1,5 +1,12 @@
-# Release 1.1.0
+# Release 1.1.1
 *Not yet released*
+
+## Bug Fixes
+-  _Rename Symbol_ and _Find All References_ features did not include `xsl:with-param` declarations inside `xsl:next-iteration`
+
+
+# Release 1.1.0
+*17 February 2022*
 
 ## Features
 - __Rename Symbol__
