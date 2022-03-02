@@ -2,7 +2,7 @@
 *2 March 2022*
 
 ## Features
-- Basic language support for XSLT 4.0 (proposed)
+- Basic language support for [XSLT 4.0 (proposed)](https://www.saxonica.com/documentation11/index.html#!v4extensions)
   - Auto-completion for new functions and XSLT instructions
   - Hover assistance for new function signatures
   - Syntax-highlighting
