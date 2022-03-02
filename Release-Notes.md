@@ -1,3 +1,14 @@
+# Release 1.2.0
+*2 March 2022*
+
+## Features
+- Basic language support for XSLT 4.0 (proposed)
+  - Auto-completion for new functions and XSLT instructions
+  - Hover assistance for new function signatures
+  - Syntax-highlighting
+  - Linter extended for new syntax, functions and XSLT instructions
+  - New `allowSyntaxExtensions40` property for XSLT tasks (default:off)
+
 # Release 1.1.1
 *19 February 2022*
 
