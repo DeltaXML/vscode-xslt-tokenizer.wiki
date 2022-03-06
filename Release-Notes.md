@@ -1,3 +1,12 @@
+# Release 1.2.1
+*6 March 2022*
+
+## Features
+- Improved auto-complete for XSLT 4.0 xsl:switch instructions
+
+## Bug fixes
+- xsl:if instruction in XSLT 4.0 did not support 'then' and 'else' attributes - now fixed
+
 # Release 1.2.0
 *2 March 2022*
 
