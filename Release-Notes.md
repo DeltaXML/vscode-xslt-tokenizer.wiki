@@ -3,6 +3,7 @@
 
 ## Bug fixes
 - `fn:count` and `fn:code-points-to-string` functions (using prefixes) were erroneously marked with an arity error - now fixed
+- linter marked `&lt;=` and `&gt;=` as errors - now fixed 
 
 # Release 1.2.1
 *6 March 2022*
