@@ -1,5 +1,5 @@
 # Release 1.2.3
-*Not yet release*
+*9 April 2022*
 
 ## Bug fixes
 - XPath 4.0 expressions of the form: `for $member in $var...` were not supported by the DiagnosticsProvider - now fixed
