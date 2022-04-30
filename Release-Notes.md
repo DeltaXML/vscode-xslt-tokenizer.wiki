@@ -1,3 +1,9 @@
+# Release 1.2.4
+*30 April 2022*
+
+## Bug fixes
+- A spurious 'variable not defined' error was reported when an `IfExpr` was nested within a `LetExpr` - now fixed
+
 # Release 1.2.3
 *9 April 2022*
 
