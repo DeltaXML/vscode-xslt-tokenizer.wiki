@@ -1,3 +1,12 @@
+# Release 1.2.5
+*Not yet release*
+
+## Features
+- Improved auto-complete snippets for `xsl:try` / `xsl:catch` blocks
+
+## Bug fixes
+- Text for mouse-hover assistance on XSLT functions had missing space characters following `as` for return types
+
 # Release 1.2.4
 *30 April 2022*
 
