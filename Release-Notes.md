@@ -1,5 +1,8 @@
 # Release 1.2.5
-*Not yet release*
+*16 May 2022*
+
+## Bug Fixes
+- The XPath linter could erroneously report variable reference problems if complex expressions, like an 'If Expression' occurred within a multi-part 'Let Expression', this issue has now been fixed
 
 ## Features
 - Improved auto-complete snippets for `xsl:try` / `xsl:catch` blocks
