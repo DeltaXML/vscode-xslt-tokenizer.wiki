@@ -572,7 +572,7 @@ Published with updated vsce tool as previous release did not appear to update pr
 
 - 'As-you-type' formatting was erratic within XPath expressions when adding a new-line. This issue has not been fixed.
 
-## Release 0.1.0
+# Release 0.1.0
 
 *June 21 2020*
 
