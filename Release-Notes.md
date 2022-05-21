@@ -1,3 +1,9 @@
+# Release 1.2.7
+*21 May 2022*
+
+## Features
+- Elements and attributes in 'Document Comparator Pipeline` (DCP) files are now validated. Previously, validation was only for pipeline parameters and XPath expressions.
+
 # Release 1.2.6
 *16 May 2022*
 
