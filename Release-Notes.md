@@ -1,8 +1,10 @@
 # Release 1.2.7
-*21 May 2022*
+*22 May 2022*
 
-## Features
-- Elements and attributes in 'Document Comparator Pipeline` (DCP) files are now validated. Previously, validation was only for pipeline parameters and XPath expressions.
+## Features (improved linter)
+- XSLT attribute values with enum types are now validated
+- 'Document Comparator Pipeline` (DCP) elements and attribute names are now validated
+- DCP attribute values with enum types are now validated
 
 # Release 1.2.6
 *16 May 2022*
