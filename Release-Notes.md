@@ -1,5 +1,5 @@
 # Release 1.2.8
-*not yet released*
+*2 June 2022*
 
 ## Features
 - Document Comparator Pipeline (DCP) support extended for new CALS table processing features added in XML Compare 12.0
