@@ -4,6 +4,11 @@
 ## Features
 - Document Comparator Pipeline (DCP) support extended for new CALS table processing features added in XML Compare 12.0
 
+## Bug Fixes
+- 'Select Element' command: selection included character following the element end
+- 'Select Next/Previous Element' commands did not work reliably when repeated
+- A spurious problem was reported for XPath comment following a ',' char in a complex expression
+
 # Release 1.2.7
 *22 May 2022*
 
