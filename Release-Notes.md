@@ -1,3 +1,9 @@
+# Release 1.2.9
+*Not yet released*
+
+## Bug Fixes
+- Newline formatting: Detected newline following internal DTD subset prevented line-formatting of the whole document - now fixed
+
 # Release 1.2.8
 *2 June 2022*
 
