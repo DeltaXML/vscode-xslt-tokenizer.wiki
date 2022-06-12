@@ -1,8 +1,9 @@
 # Release 1.2.9
-*Not yet released*
+*12 June 2022*
 
 ## Bug Fixes
-- Newline formatting: Detected newline following internal DTD subset prevented line-formatting of the whole document - now fixed
+- XML formatter: Detected newline following internal DTD subset prevented line-formatting of the whole document - now fixed
+- XML formatter: Adding an empty newline within an attribute value produced inconsistent indentation - now fixed
 
 # Release 1.2.8
 *2 June 2022*
