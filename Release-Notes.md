@@ -1,3 +1,9 @@
+# Release 1.3.0
+*9 August 2022*
+
+## Bug Fixes
+- [Issue #102](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/102): 'Goto Definition' command failed from a multi-line function call. Now fixed.
+
 # Release 1.2.9
 *12 June 2022*
 
