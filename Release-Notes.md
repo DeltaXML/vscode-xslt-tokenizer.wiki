@@ -7,6 +7,7 @@
   - '#' char was repeated if it was the auto-complete *trigger* - for example: `##current`
   - did not split space-separated mode names
   - for `xsl:template` instruction did not include '#all'
+  - modes used/defined in imported modules were not included in auto-complete list - now fixed
 
 # Release 1.3.0
 *9 August 2022*
