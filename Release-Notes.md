@@ -1,3 +1,13 @@
+# Release 1.3.1
+*29 August 2022*
+
+## Bugfixes
+- Validation for `elements` in `xsl:strip-space` and `xsl:strip-space` only accepted `*` value - now fixed
+- Auto-completion for modes:
+  - '#' char was repeated if it was the auto-complete *trigger* - for example: `##current`
+  - did not split space-separated mode names
+  - for `xsl:template` instruction did not include '#all'
+
 # Release 1.3.0
 *9 August 2022*
 
