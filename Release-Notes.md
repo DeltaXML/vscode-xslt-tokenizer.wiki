@@ -2,7 +2,7 @@
 *29 August 2022*
 
 ## Bugfixes
-- [Issue #103](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/103) validation for `elements` in `xsl:strip-space` and `xsl:strip-space` only accepted `*` value - now fixed
+- [Issue #103](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/103) validation for `elements` in `xsl:preserve-space` and `xsl:strip-space` only accepted `*` value - now fixed
 - Auto-completion for modes:
   - '#' char was repeated if it was the auto-complete *trigger* - for example: `##current`
   - did not split space-separated mode names
