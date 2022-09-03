@@ -2,7 +2,8 @@
 *Not yet released*
 
 ## Bugfixes
-- 'Sticky-Scroll': `xsl:variable` did not stick while `xsl:sequence` did - now fixed
+- __Sticky-Scroll__: `xsl:variable` did not stick while `xsl:sequence` did - now fixed
+- __Lexer__: spurious `unexpected token` error for empty map constructor: `map{}`
 
 # Release 1.3.1
 *29 August 2022*
