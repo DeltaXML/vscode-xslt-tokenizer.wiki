@@ -1,3 +1,9 @@
+# Release 1.3.2
+*Not yet released*
+
+## Bugfixes
+- 'Sticky-Scroll': `xsl:variable` did not stick while `xsl:sequence` did - now fixed
+
 # Release 1.3.1
 *29 August 2022*
 
