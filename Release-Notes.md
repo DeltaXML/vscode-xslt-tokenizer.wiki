@@ -4,6 +4,10 @@
 ## Bugfixes
 - __Sticky-Scroll__: `xsl:variable` did not stick while `xsl:sequence` did - now fixed
 - __Lexer__: spurious `unexpected token` error for empty map constructor: `map{}`
+- [Issue #105](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/105): linter in error when reporting on value of `use` attribute of `xsl:context-item` instruction - now fixed
+
+## Features
+- Linter now checks that token following a `=>` arrow operator is valid 
 
 # Release 1.3.1
 *29 August 2022*
