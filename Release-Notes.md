@@ -5,6 +5,7 @@
 - __Sticky-Scroll__: `xsl:variable` did not stick while `xsl:sequence` did - now fixed
 - __Lexer__: spurious `unexpected token` error for empty map constructor: `map{}`
 - [Issue #105](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/105): linter in error when reporting on value of `use` attribute of `xsl:context-item` instruction - now fixed
+- [Issue #106](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/106): when a function is referenced using the `?` map lookup operator, the arity of that function is not known statically and should therefore not be checked
 
 ## Features
 - Linter now checks that token following a `=>` arrow operator is valid 
