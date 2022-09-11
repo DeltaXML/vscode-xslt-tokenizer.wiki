@@ -9,6 +9,7 @@
 
 ## Features
 - Linter now checks that token following a `=>` arrow operator is valid 
+- Linter now checks that token preceding a `?` map lookup operator is valid 
 
 # Release 1.3.1
 *29 August 2022*
