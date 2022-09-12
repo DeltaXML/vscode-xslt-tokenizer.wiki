@@ -1,3 +1,9 @@
+# Release 1.3.3
+*12 September 2022*
+
+## Bugfixes
+- Regression: '`?`' lookup operator reported as invalid if it follows a map-lookup: e.g. `$a?top?title` - now fixed
+
 # Release 1.3.2
 *11 September 2022*
 
