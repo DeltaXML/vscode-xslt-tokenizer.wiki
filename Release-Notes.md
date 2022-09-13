@@ -1,3 +1,10 @@
+# Release 1.3.4
+*13 September 2022*
+
+## Bugfixes
+- Regression: '`\`' step operator reported as invalid if it follows a variable: e.g. `$a/books` - now fixed
+
+
 # Release 1.3.3
 *12 September 2022*
 
