@@ -1,3 +1,12 @@
+# Release 1.3.5
+*Not yet released*
+
+## Bugfixes
+- Fixed 'Goto Definition' for `mode` symbol of `xsl:template`, `xsl:apply-templates` and `xsl:mode` instructions
+- Fixed 'Goto References' for `mode` symbol of `xsl:template`, `xsl:apply-templates` and `xsl:mode` instructions
+- Fixed 'Rename Symbol' for `mode` symbol of `xsl:template`, `xsl:apply-templates` and `xsl:mode` instructions
+
+
 # Release 1.3.4
 *13 September 2022*
 
