@@ -1,5 +1,5 @@
 # Release 1.3.5
-*Not yet released*
+*25 September 2022*
 
 ## Bugfixes
 - Fixed 'Goto Definition' for `mode` symbol of `xsl:template`, `xsl:apply-templates` and `xsl:mode` instructions
