@@ -1,3 +1,10 @@
+# Release 1.3.6
+*Not yet released*
+
+## Features
+- Auto-complete for XML Comments improved - now triggered by '!' character following '<'
+- Auto-complete for CDATA section improved - now triggered by '!' character following '<'
+
 # Release 1.3.5
 *25 September 2022*
 
