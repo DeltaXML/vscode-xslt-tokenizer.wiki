@@ -4,6 +4,11 @@
 ## Features
 - Auto-complete for XML Comments improved - now triggered by '!' character following '<'
 - Auto-complete for CDATA section improved - now triggered by '!' character following '<'
+- Auto-complete for Processing Instructions improved - now triggered by '?' character following '<'
+
+## Bugfixes
+- Problem was reported for '/' step operator following an attribute-name test e.g. `@attr/string()` - now fixed
+
 
 # Release 1.3.5
 *25 September 2022*
