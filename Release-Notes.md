@@ -1,5 +1,5 @@
 # Release 1.3.6
-*Not yet released*
+*9 October 2022*
 
 ## Features
 - Auto-complete for XML Comments improved - now triggered by '!' character following '<'
