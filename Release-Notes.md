@@ -1,3 +1,10 @@
+# Release 1.3.7
+*Not yet released*
+
+## Bugfixes
+- A problem was reported for the '?' lookup operator following a '.' context-item selector - now fixed
+- XSLT 4.0: 'map' and 'array' attributes on instructions like 'xsl:for-each' were not treated as expressions - now fixed
+
 # Release 1.3.6
 *9 October 2022*
 
