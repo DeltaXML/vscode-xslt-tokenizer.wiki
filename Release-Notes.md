@@ -1,7 +1,8 @@
 # Release 1.3.7
-*Not yet released*
+*17 October 2022*
 
 ## Bugfixes
+- A false problem was reported with `:=` operator if it was not preceded by whitespace
 - A problem was reported for the '?' lookup operator following a '.' context-item selector - now fixed
 - XSLT 4.0: 'map' and 'array' attributes on instructions like 'xsl:for-each' were not treated as expressions - now fixed
 
