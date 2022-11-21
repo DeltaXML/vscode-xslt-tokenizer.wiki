@@ -1,3 +1,9 @@
+# Release 1.3.8
+*Not yet release*
+
+## Bugfixes
+- XPath linter: the '+' occurrence indicator in `item()+` and `element('div')+ was not given the correct token type - causing the linter to falsely report an error
+
 # Release 1.3.7
 *17 October 2022*
 
