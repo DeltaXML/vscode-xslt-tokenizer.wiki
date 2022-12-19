@@ -9,7 +9,9 @@
     - Refactors `xsl:variable` to `xsl:sequence` if it is the last instruction within the new function
     - Adjusts code formatting for the new function
     - Triggers the *Rename Symbol* action for the newly created function name
-- Selecting any part of an attribute now makes it the current symbol - previously only the attribute name was 'active'
+- **Symbol-Outline**, **BreadCrumbs**: selecting any part of an attribute now makes it the current symbol - previously only the attribute name was 'active'
+- **Linter**: Expressions requiring the context-item are highlighted as problems when there is no context-item
+- **Syntax-Highlighter**: More consistent highlighting for name-tests that include `*` wild card, like: `@*:class` or `@dev:*`
 
 ## Bugfixes
 - 'Rename Symbol' did not work as expected when a call to a function with no arguments was selected
