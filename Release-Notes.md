@@ -1,9 +1,10 @@
-# Release 1.3.9
+# Release 1.4.0
 *Not yet released*
 
 ## Features
 - New Support for [VSCode Refactoring](https://code.visualstudio.com/docs/editor/refactoring):
-  - **Extract instructions to xsl:function**, **Extract expression to xsl:function**:
+  - **Extract instructions to xsl:function** + 
+  - **Extract expression to xsl:function**:
     - Adds required arguments for the function call:
       - 'variables' where variable references are not resolved for the new function
       - 'context'   where context nodes are needed: node-name-test, axis, zero-arg-function, root, `current()` etc.
@@ -11,6 +12,7 @@
       - 'last'      where the 'last()` function lacks context
     - Refactors `xsl:variable` to `xsl:sequence` if it is the last instruction within the new function
     - Adjusts code formatting for the new function
+    - Adds appropriate `expand-text` attribute to the `xsl:function` instruction 
     - Triggers the *Rename Symbol* action for the newly created function name
 - **Symbol-Outline** **BreadCrumbs**: 
   - selecting any part of an attribute now makes it the current symbol - previously only the attribute name was 'active'
@@ -21,6 +23,7 @@
 
 ## Bugfixes
 - 'Rename Symbol' did not work as expected when a call to a function with no arguments was selected
+- Linter: The `axis` token in XPath expression like `child::text()` was not validated - now fixed
 
 # Release 1.3.8
 *21 November 2022*
