@@ -7,7 +7,7 @@
   - **Extract expression to xsl:function**:
     - Adds required arguments for the function call:
       - 'variables' where variable references are not resolved for the new function
-      - 'context'   where context nodes are needed: node-name-test, axis, zero-arg-function, root, `current()` etc.
+      - 'context'   where context nodes are needed: node-name-test, axis, `base-uri()`, root, etc.
       - 'position'  where the `position()` function lacks context
       - 'last'      where the 'last()` function lacks context
     - Refactors `xsl:variable` to `xsl:sequence` if it is the last instruction within the new function
