@@ -4,6 +4,7 @@
 ## Features
 - New Support for [VSCode Refactoring](https://code.visualstudio.com/docs/editor/refactoring):
   - **Extract instructions to xsl:function** + 
+  - **Extract instructions to xsl:template** +
   - **Extract expression to xsl:function**:
     - Adds required arguments for the function call:
       - 'variables' where variable references are not resolved for the new function
