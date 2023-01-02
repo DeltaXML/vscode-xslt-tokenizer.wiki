@@ -1,12 +1,12 @@
 # Release 1.4.0
-*Not yet released*
+*2 January 2023*
 
 ## Features
 - New Support for [VSCode Refactoring](https://code.visualstudio.com/docs/editor/refactoring):
-  - **Extract instructions to xsl:function** + 
-  - **Extract instructions to xsl:template** +
-  - **Extract expression to xsl:function**:
-    - Adds required arguments for the function call:
+  - **Extract instructions to xsl:function** - partial/full refactor + 
+  - **Extract expression to xsl:function** - partial/full refactor +
+  - **Extract instructions to xsl:template**:
+    - Adds required arguments for the function call - notable context-properties include:
       - 'variables' where variable references are not resolved for the new function
       - 'context'   where context nodes are needed: node-name-test, axis, `base-uri()`, root, etc.
       - 'position'  where the `position()` function lacks context
@@ -25,6 +25,7 @@
 ## Bugfixes
 - 'Rename Symbol' did not work as expected when a call to a function with no arguments was selected
 - Linter: The `axis` token in XPath expression like `child::text()` was not validated - now fixed
+- Syntax-highlighter: the `name` attribute of `xsl:merge-source` was treated as an Attribute Value Template
 
 # Release 1.3.8
 *21 November 2022*
