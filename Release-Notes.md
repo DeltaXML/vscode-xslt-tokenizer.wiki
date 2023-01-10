@@ -3,11 +3,11 @@
 
 ## Features
 - [Issue #110](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/110): XSLT Tasks can prompt for file-selection via file-explorer or 'recent files' list
-  - `"xsltFile":   "${command:xslt-xpath.pickXsltFile}",             ` select from current file - if xslt - or recently used xslt files
-  - `"xmlSource":  "${command:xslt-xpath.pickXmlSourceFile}",        ` select from current file or recently used stage1 source files
-  - `"xmlSource":  "${command:xslt-xpath.pickStage2XmlSourceFile}",  ` select from recently used stage2 source files or stage1 result files
-  - `"resultPath": "${command:xslt-xpath.pickResultFile}",           ` save to recently used stage1 result files
-  - `"resultPath": "${command:xslt-xpath.pickStage2ResultFile}",     ` save to recently used stage2 result files
+  - `"xsltFile":   "${command:xslt-xpath.pickXsltFile}",`              select from current file - if xslt - or recently used xslt files
+  - `"xmlSource":  "${command:xslt-xpath.pickXmlSourceFile}",`         select from current file or recently used stage1 source files
+  - `"xmlSource":  "${command:xslt-xpath.pickStage2XmlSourceFile}",`   select from recently used stage2 source files or stage1 result files
+  - `"resultPath": "${command:xslt-xpath.pickResultFile}",`            save to recently used stage1 result files
+  - `"resultPath": "${command:xslt-xpath.pickStage2ResultFile}",`      save to recently used stage2 result files
 - New Command: `XSLT: Add XSLT inputs to Tasks File`
   - Adds 'inputs' property to `task.json` to provide convenient way to customise file-selection
 - An information message is now shown when an XSLT task completes
