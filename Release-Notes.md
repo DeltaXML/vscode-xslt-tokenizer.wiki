@@ -1,3 +1,13 @@
+# Release 1.4.2
+*11 January 2023*
+
+## Improvements
+- Improved clarity of file pick list
+- More details in documentation on how to use new pickfile commands
+
+## Bugfixes
+- Recently used list was not cleared properly in workspacestate
+
 # Release 1.4.1
 *10 January 2023*
 
