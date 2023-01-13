@@ -1,3 +1,10 @@
+# Release 1.4.3
+*Pending*
+
+## Bugfixes
+- Namespace scoping issues [Issue #116](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/116):
+  - erroneously reported a prefix error when xmlns declared on same element but after the error token
+  - failed to report prefix error when preceding self-closed element was declared with same prefix in xmlns declaration
 # Release 1.4.2
 *11 January 2023*
 
