@@ -1,5 +1,17 @@
-# Release 1.4.3
+# Release 1.4.4
 *Pending*
+
+## Improvements
+- Updated XSLT 4.0 support for Saxon 12:
+  - New XPath 4.0 functions
+  - Fixed support for types: type() and atomic()
+  - Allow types to be used in match patterns
+
+## Bugfixes
+- XPath 4.0 unwanted error because '->' operator did not supply context to function definition within {}
+
+# Release 1.4.3
+*12 January 2023*
 
 ## Bugfixes
 - Namespace scoping issues [Issue #116](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/116):
