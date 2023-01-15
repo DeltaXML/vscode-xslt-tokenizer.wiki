@@ -6,6 +6,8 @@
   - New XPath 4.0 functions
   - Fixed support for types: type() and atomic()
   - Allow types to be used in match patterns
+- XSLT Task Pick Commands:
+  - To help distinguish same-filenames in the 'recently used' list, long-paths are left-truncated at point where paths diverge
 
 ## Bugfixes
 - XPath 4.0 unwanted error because '->' operator did not supply context to function definition within {}
