@@ -8,6 +8,7 @@
   - Allow types to be used in match patterns
 - XSLT Task Pick Commands:
   - To help distinguish same-filenames in the 'recently used' list, long-paths are left-truncated at point where paths diverge
+  - [#114](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/114): Command `xslt-xpath.pickXsltFile` includes `<?xml-stylesheet href... ?>` in the current file in the pick-list
 
 ## Bugfixes
 - XPath 4.0 unwanted error because '->' operator did not supply context to function definition within {}
