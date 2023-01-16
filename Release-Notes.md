@@ -1,5 +1,5 @@
 # Release 1.5.0
-*Pending*
+*16 January 2023*
 
 ## Improvements
 - Updated XSLT 4.0 support for Saxon 12:
