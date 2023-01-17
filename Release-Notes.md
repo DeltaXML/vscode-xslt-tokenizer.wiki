@@ -1,3 +1,10 @@
+# Release 1.5.1
+*Pending*
+
+## Bug fixes
+- PickFile Task Input Command:
+  - If recently used files were picked from list they were not promoted to top of list for next time - now fixed
+
 # Release 1.5.0
 *16 January 2023*
 
