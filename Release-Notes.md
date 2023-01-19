@@ -1,6 +1,12 @@
 # Release 1.5.1
 *Pending*
 
+## Improvements
+- XSLT 4.0:
+  - Added `htmlParserJar` User Setting for path of `nu.validator.jar` or `htmlparser.jar`
+  - A warning is now set on `parse-html` function if the `htmlParserJar` property is not set in User Settings
+  - Support for the `slice()` XPath function has been removed as the specification for this is changing
+
 ## Bug fixes
 - PickFile Task Input Command:
   - If recently used files were picked from list they were not promoted to top of list for next time - now fixed
