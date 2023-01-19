@@ -4,6 +4,8 @@
 ## Bug fixes
 - PickFile Task Input Command:
   - If recently used files were picked from list they were not promoted to top of list for next time - now fixed
+  - For 'Select XSLT' command: if current-file was not xml an 'undefined.range' error occurred when checking for xml-stylesheet - now fixed
+  - Don't show QuickPick list if there are no options other than 'Pick File' - go straight to the 'Pick File' option
 
 # Release 1.5.0
 *16 January 2023*
