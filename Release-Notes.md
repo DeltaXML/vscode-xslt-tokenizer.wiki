@@ -1,11 +1,13 @@
 # Release 1.5.1
-*Pending*
+*19 January 2023*
 
 ## Improvements
 - XSLT 4.0:
   - Added `htmlParserJar` User Setting for path of `nu.validator.jar` or `htmlparser.jar`
   - A warning is now set on `parse-html` function if the `htmlParserJar` property is not set in User Settings
   - Support for the `slice()` XPath function has been removed as the specification for this is changing
+- Refactoring
+  - 'Extract xsl:variable' support added to existing 'Extract xsl:template' and 'Extract xsl:function' support
 
 ## Bug fixes
 - PickFile Task Input Command:
