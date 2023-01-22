@@ -1,3 +1,10 @@
+# Release 1.5.2
+*Pending*
+
+## Improvements
+- Refactoring:
+  - 'Extract xsl:variable' has improved indentation for extracted multi-line expressions
+
 # Release 1.5.1
 *19 January 2023*
 
