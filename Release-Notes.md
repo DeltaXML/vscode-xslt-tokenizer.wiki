@@ -4,6 +4,10 @@
 ## Improvements
 - Refactoring:
   - 'Extract xsl:variable' has improved indentation for extracted multi-line expressions
+- XSLT Diagnostics:
+  - New xsl:message auto-complete expoits new `ext:print()` function
+  - Serializes any XPath 3.1 item with colorisation (when supported) and formatting
+  - A QuickFix on the function inserts the required `xsl:include` and `xmlns:ext="...` code 
 
 # Release 1.5.1
 *19 January 2023*
