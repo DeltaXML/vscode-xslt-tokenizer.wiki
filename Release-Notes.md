@@ -1,5 +1,18 @@
+# Release 1.5.3
+*3 February 2023*
+
+## Improvements
+- XPath Result Serializer:
+  - Upgraded to v0.1.0 of XSLT module - supports bracket-pair colorisation etc.
+  - QuickFix xsl:include path for XSLT module is now relative
+  - QuickFix xsl:include path for XSLT module uses existing xpath-result-serializer.xsl path if found already in workspace folder
+  - Saxon TextEmitter used by default when Saxon version prior to 9.2.0.2 found (override with XSLT task setting 'messageEscaping:on'
+
+## Bug fixes
+  - [#119](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/119): `xsl:strip-space` - problem wrongly reported for leading/trailing whitespace in `elements` attribute
+
 # Release 1.5.2
-*Pending*
+*31 January 2023*
 
 ## Improvements
 - Refactoring:
