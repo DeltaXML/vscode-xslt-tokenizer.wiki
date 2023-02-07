@@ -1,3 +1,14 @@
+# Release 1.5.4
+*7 February 2023*
+
+## Improvements
+- XPath Result Serializer:
+  - Supports color for SaxonJS also
+  - QuickFix for `ext:print()` now includes 'xpath-result-serializer-color.xsl' that explicitly enables terminal colors via ANSI escape sequences
+- XSLT Tasks:
+  - Uses extended Saxon command-line-interface to support color xsl:message output:
+    - Uses version in SaxonJAR path to determine the extended class version to use Saxon99/Saxon10/saxon11/Saxon12
+  - Force use of base Saxon command-line-interface with tasks.json property: `"messageEscaping": "on"`
 # Release 1.5.3
 *3 February 2023*
 
