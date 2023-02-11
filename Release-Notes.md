@@ -1,3 +1,11 @@
+# Release 1.5.5
+*Pending*
+
+## Improvements
+- Auto-completion for XPath functions:
+  - Increase cases where function completion suggestions are triggered
+  - Don't overwrite the following token when it immediately follows the cursor position
+
 # Release 1.5.4
 *7 February 2023*
 
