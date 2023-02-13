@@ -1,12 +1,13 @@
 # Release 1.5.5
-*Pending*
+*13 February 2023*
 
 ## Improvements
 - Auto-completion for XPath functions:
   - Increase cases where function completion suggestions are triggered
-  - Don't overwrite the following token when it immediately follows the cursor position
-  - Improve suggestion trigger for TVT and AVT
+  - On accepting suggestion, don't overwrite the following token when it immediately follows the cursor position
+  - Improve suggestion trigger for TVTs and AVTs
   - General improvements in consistency when triggering suggestion list
+  - Include variable completion suggestions always - instead of just on the `$` char trigger
 
 # Release 1.5.4
 *7 February 2023*
