@@ -1,3 +1,12 @@
+# Release 1.5.6
+*14 February 2023*
+
+## Regression Bug fixes
+- Auto-completion:
+  - No suggestions if XPath location included element-name test '*:name' - now fixed
+  - Variable names were in suggestion-list when types were expected - now fixed
+  - Completion-list triggering did not occur following named operators like 'and' 
+
 # Release 1.5.5
 *13 February 2023*
 
