@@ -1,11 +1,19 @@
 # Release 1.5.6
-*14 February 2023*
+*16 February 2023*
 
-## Regression Bug fixes
+## Improvements
+- Auto-completion:
+  - New 'XML Context' status bar item shows XML context file used for XPath auto-completion
+  - XML context file is changed (from most recently used) by clicking on the status bar 'context' item
+  - When setting context file, recently opened XML files are listed as well as previously used context files
+
+## Bug fixes
 - Auto-completion:
   - No suggestions if XPath location included element-name test '*:name' - now fixed
   - Variable names were in suggestion-list when types were expected - now fixed
-  - Completion-list triggering did not occur following named operators like 'and' 
+  - Completion-list triggering did not occur following named operators like 'and'
+  - Auto-completion list empty for XPath starting with `$param/` when referencing an `xsl:param` with no `select` attribute
+  - Auto-completion for XPath starting with `$variable` sometimes only listed the root element
 
 # Release 1.5.5
 *13 February 2023*
