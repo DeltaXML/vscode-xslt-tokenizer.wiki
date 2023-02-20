@@ -1,3 +1,9 @@
+# Release 1.5.7
+* Pending *
+
+## Improvements
+- Linter enhanced to report problem with trailing `/` char. E.g. `(/books/)`
+
 # Release 1.5.6
 *16 February 2023*
 
