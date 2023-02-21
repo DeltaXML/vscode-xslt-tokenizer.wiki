@@ -4,6 +4,11 @@
 ## Improvements
 - Linter enhanced to report problem with trailing `/` char. E.g. `(/books/)`
 
+## Bug fixes
+- Linter did not report 'missing context' problems inside `every`, `for` and `some` range-variable expressions - now fixed
+- Related to the above: The 'extract xsl:function' full-refactor code action did not fix context problems inside range-variable expressions
+
+
 # Release 1.5.6
 *16 February 2023*
 
