@@ -7,6 +7,7 @@
 ## Bug fixes
 - Linter did not report 'missing context' problems inside `every`, `for` and `some` range-variable expressions - now fixed
 - Related to the above: The 'extract xsl:function' full-refactor code action did not fix context problems inside range-variable expressions
+- Auto-completion was triggered after accepting from the completion-suggestions if completion-item was a type like `xs:string`
 
 
 # Release 1.5.6
