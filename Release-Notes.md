@@ -1,8 +1,11 @@
 # Release 1.5.8
-*Pending*
+*24 February 2023*
 
 ## Improvements
 - Support `unprefixedElementNames` property for SaxonJS Tasks
+
+## Bug fixes
+- [Issue #120](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/120) Problem was reported for empty `name` attribute of `xsl:namespace` instruction - now fixed.
 
 # Release 1.5.7
 *23 February 2023*
