@@ -1,3 +1,9 @@
+# Release 1.5.8
+*Pending*
+
+## Improvements
+- Support `unprefixedElementNames` property for SaxonJS Tasks
+
 # Release 1.5.7
 *23 February 2023*
 
