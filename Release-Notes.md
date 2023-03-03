@@ -1,6 +1,10 @@
 # Release 1.5.9
 *Pending*
 
+## Improvements
+- SaxonJS Tasks:
+  - The `relocate` and `timing` properties added corresponding to SaxonJS command-line args `-relocate:[on|off]` and `-t`
+
 ## Bug fixes
 - Linter: spurious 'missing context' error for array constructor that is given context like: `$nodes![@class]`
 
