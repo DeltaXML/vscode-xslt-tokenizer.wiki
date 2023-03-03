@@ -1,3 +1,9 @@
+# Release 1.5.9
+*Pending*
+
+## Bug fixes
+- Linter: spurious 'missing context' error for array constructor that is given context like: `$nodes![@class]`
+
 # Release 1.5.8
 *24 February 2023*
 
