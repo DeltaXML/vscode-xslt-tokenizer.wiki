@@ -5,6 +5,8 @@
 - SaxonJS Tasks:
   - Added `relocate` property corresponding to SaxonJS command-line arg `-relocate:[on|off]`
   - Added `timing` property corresponding to SaxonJS command-line arg `-t`
+- Linter:
+  - Added basic syntax checking for anonymous function: `function($a) {$a + 1}`
 
 ## Bug fixes
 - Linter - fixed spurious 'missing context' errors: 
