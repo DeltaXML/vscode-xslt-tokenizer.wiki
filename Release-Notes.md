@@ -1,5 +1,5 @@
 # Release 1.5.9
-*Pending*
+*5 March 2023*
 
 ## Improvements
 - SaxonJS Tasks:
