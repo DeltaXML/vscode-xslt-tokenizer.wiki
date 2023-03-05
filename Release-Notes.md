@@ -7,10 +7,10 @@
   - Added `timing` property corresponding to SaxonJS command-line arg `-t`
 
 ## Bug fixes
-- Linter: 
-  - spurious 'missing context' error for array constructor that is given context like: `$nodes![@class]`
-  - spurious 'missing context' error for alt array constructor that is given context like: `$nodes!array{@class}`
-  - spurious 'missing context' error for map constructor that is given context like: `$nodes!map {'x': @class}`
+- Linter - fixed spurious 'missing context' errors: 
+  - for array constructor that is given context like: `$nodes![@class]`
+  - for alternative array constructor that is given context like: `$nodes!array{@class}`
+  - for map constructor that is given context like: `$nodes!map {'x': @class}`
 
 # Release 1.5.8
 *24 February 2023*
