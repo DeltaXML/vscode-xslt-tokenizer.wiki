@@ -5,7 +5,12 @@
 ## Editing
 - Locking source XML file for auto-completion
 - Improved auto-completion for source XML elements/attributes
-- Auto-completion trigger is now more targetted
+- Auto-completion
+  - triggering is now more targeted
+  - support for XML comments, CData-sections and processing-instructions
+  - xsl:try and xsl:choose snippets
+  - XSLT 4.0 `switch` snippet
+
 - Improved syntax highlighting
   - Map lookup names
   - Map keys
@@ -15,15 +20,20 @@
 - Extract function
 - Extract template
 - Extract variable
+- Rename symbol
 
 ## Debugging
 - Support for `ext:print()` function inside `<xsl:message>` instructions
 
 ## Navigation
 - Selection of any part of an attribute triggers symbol-selection
+- Find all references
+- Goto defintion
+- Goto XPath
 
 ## Linter
 - Reports 'missing context' problems inside XSLT functions
+- XSLT instruction attribute values now validated
 
 ## Running XSLT
 - New SaxonJS task properties
