@@ -1,3 +1,11 @@
+# Release 1.5.10
+
+*Pending*
+
+## Bug fixes
+- Linter:
+  - spurious 'missing context' problem reported for node-name test following map lookup operator e.g. `$map?x[@class]
+
 # Release 1.5.9
 *5 March 2023*
 
