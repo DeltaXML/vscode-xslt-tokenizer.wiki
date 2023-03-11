@@ -2,6 +2,10 @@
 
 *Pending*
 
+## Improvements
+- xpath-result-serializer.xsl library
+  - the `ext:print()` function now always shows the serialized element start-tag if the element path starts with `root()`
+
 ## Bug fixes
 - Linter:
   - spurious 'missing context' problem reported for node-name test following map lookup operator e.g. `$map?x[@class]
