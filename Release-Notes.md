@@ -1,6 +1,6 @@
 # Release 1.5.10
 
-*Pending*
+*11 March 2023*
 
 ## Improvements
 - xpath-result-serializer.xsl library
