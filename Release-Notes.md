@@ -1,9 +1,12 @@
 # Release 1.5.11
-*Pending*
+*21 March 2023*
 
 ## Bug fixes
 - Linter: spurious 'missing {' error reported for `$a as function(*)`
 # Release 1.5.10
+
+## Routine Maintenance
+- Updated NPM dependencies
 
 *11 March 2023*
 
