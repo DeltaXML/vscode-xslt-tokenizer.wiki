@@ -1,3 +1,13 @@
+# Release 1.5.12
+*Pending*
+
+## Improvements
+- xsl:message debugging
+  - ext:print() function adds space separator for a sequence of text-nodes
+  - ext:formatValue() function calculates width specially if ellipsis is required
+
+## Bug fixes
+
 # Release 1.5.11
 *21 March 2023*
 
