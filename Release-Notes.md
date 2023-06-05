@@ -1,5 +1,5 @@
 # Release 1.5.12
-*Pending*
+*5 June 2023*
 
 ## Improvements
 - xsl:message debugging
@@ -7,6 +7,7 @@
   - ext:formatValue() function calculates width specially if ellipsis is required
 
 ## Bug fixes
+ - xsl:import/xsl:include href starting with `file:/` as in `file:/path/to/file` was not resolved to a correct file path - now fixed
 
 # Release 1.5.11
 *21 March 2023*
