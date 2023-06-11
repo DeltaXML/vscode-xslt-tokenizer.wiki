@@ -1,5 +1,5 @@
 # Release 1.5.13
-*Pending*
+*11 June 2023*
 
 ## Bug fixes
  - [Issue #124](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/124) Lexer: fix specific minor cases where problems were not reported
