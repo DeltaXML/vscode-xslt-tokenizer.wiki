@@ -1,3 +1,16 @@
+# Release 1.5.15
+*Not yet released*
+
+## Bug fixes
+- XPath editor auto-complete: typing `@` to trigger suggestion-list for attributes caused `@@` to be entered on accepting the suggestion
+
+# Release 1.5.14
+*3 August 2023*
+
+## Improvements
+- xsl:message auto-complete: `serialize($var, map{'method':'adaptive'})` added to suggestion list
+
+
 # Release 1.5.13
 *11 June 2023*
 
