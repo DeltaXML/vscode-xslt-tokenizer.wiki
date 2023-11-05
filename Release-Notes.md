@@ -4,6 +4,9 @@
 ## Bug fixes
 - XPath editor auto-complete: typing `@` to trigger suggestion-list for attributes caused `@@` to be entered on accepting the suggestion
 
+## Improvements
+- Supplemented the auto-complete list for `fn:serialize()` with the 'adaptive' option for the function
+
 # Release 1.5.14
 *3 August 2023*
 
