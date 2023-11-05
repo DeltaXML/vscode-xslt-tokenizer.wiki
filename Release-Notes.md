@@ -6,6 +6,7 @@
 
 ## Improvements
 - Supplemented the auto-complete list for `fn:serialize()` with the 'adaptive' option for the function
+- Saxon SQL extension functions now have auto-completion and linter support 
 
 # Release 1.5.14
 *3 August 2023*
