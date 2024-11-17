@@ -1,3 +1,11 @@
+# Release 1.5.16
+*20 November 2024*
+
+## Bug fixes
+- XSLT/XPath editing auto-complete: the xpath axis was not always included in the auto-completion list
+- XSLT/XML tag rename: the close tag was not properly updated with copy/paste was used to update the start tag
+- Code Assist: the 'quick fix' code assist for the `ext:print` function call was not always triggered
+
 # Release 1.5.15
 *5 November 2023*
 
