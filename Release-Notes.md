@@ -1,5 +1,5 @@
 # Release 1.5.16
-*20 November 2024*
+*20 November 2024 (Not yet release)*
 
 ## Bug fixes
 - XSLT/XPath editing auto-complete: the xpath axis was not always included in the auto-completion list
