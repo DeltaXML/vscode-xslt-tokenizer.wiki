@@ -7,6 +7,7 @@
 - Code Assist: the 'quick fix' code assist for the `ext:print` function call was not always triggered
 - XPath lexer: falsely reported error when map lookup '?' operator was not preceded by a variable etc.
 - XPath lexer: did not report an error when map lookup '?' operator had no context item
+- Issue [#140](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/140) - xs:NMTOKENS etc. missing from functions list
 
 # Release 1.5.15
 *5 November 2023*
