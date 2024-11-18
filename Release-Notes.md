@@ -5,6 +5,8 @@
 - XSLT/XPath editing auto-complete: the xpath axis was not always included in the auto-completion list
 - XSLT/XML tag rename: the close tag was not properly updated with copy/paste was used to update the start tag
 - Code Assist: the 'quick fix' code assist for the `ext:print` function call was not always triggered
+- XPath lexer: falsely reported error when map lookup '?' operator was not preceded by a variable etc.
+- XPath lexer: did not report an error when map lookup '?' operator had no context item
 
 # Release 1.5.15
 *5 November 2023*
