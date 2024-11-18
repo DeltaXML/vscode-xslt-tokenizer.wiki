@@ -9,6 +9,10 @@
 - XPath lexer: did not report an error when map lookup '?' operator had no context item
 - Issue [#140](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/140) - xs:NMTOKENS etc. missing from functions list
 
+## Improvements
+- Auto-completion: extended template for `xsl:accumulator`
+- Auto-completion: extended template for `xsl:function`
+
 # Release 1.5.15
 *5 November 2023*
 
