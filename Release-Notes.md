@@ -1,5 +1,15 @@
 [XSLT/XPath extension for VS Code](https://marketplace.visualstudio.com/items?itemName=deltaxml.xslt-xpath)
 
+# Release 1.5.17
+*Not yet released*
+
+## (Non XSLT) Improvements
+- XML Compare Configuration (DCP) Updates
+  - Updates for XML Compare 16.0
+  - Now provides auto-completion for attribute values from schema
+    - (Previous auto-completion was for elements and XPath only)
+
+
 # Release 1.5.16
 *18 November 2024*
 
