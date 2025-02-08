@@ -1,7 +1,17 @@
 [XSLT/XPath extension for VS Code](https://marketplace.visualstudio.com/items?itemName=deltaxml.xslt-xpath)
 
+# Release 1.6.1
+*8 February 2025*
+
+## Non-functional changes
+Updates related to rebranding of product sponsor company from _**DeltaXML**_ to _**DeltaXignia**_.
+
+## Bugfixes
+- tasks.json auto-completion hints for xsl:param 'name' were on the 'value' property and incomplete
+- variable auto-completion: removed dead code affecting minor adjustment for range selection
+
 # Release 1.5.17
-*Not yet released*
+*5 December 2024*
 
 ## (Non XSLT) Improvements
 - XML Compare Configuration (DCP) Updates
