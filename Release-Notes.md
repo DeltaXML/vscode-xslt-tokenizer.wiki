@@ -1,5 +1,16 @@
 [XSLT/XPath extension for VS Code](https://marketplace.visualstudio.com/items?itemName=deltaxml.xslt-xpath)
 
+# Release 1.6.2
+*[Not yet released]*
+
+## Setup
+- 'Out of the box' editor user-settings defaults for the XSLT language are now optimised for the extension
+
+## Bugfixes
+- Linter: A false-positive 'missing context' error was reported for `?` lookup operator if it followed a function call with no args
+- Linter: No error was reported if the conditional for an 'if-else' expression was not properly closed with a ')' character
+ before the `then` keyword
+
 # Release 1.6.1
 *8 February 2025*
 
