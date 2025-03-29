@@ -3,7 +3,7 @@
 # Release 1.6.2
 *[Not yet released]*
 
-## Setup
+## Improved User-Settings for XSLT
 - 'Out of the box' editor user-settings defaults for the XSLT language are now optimised for the extension
 
 ## Bugfixes
