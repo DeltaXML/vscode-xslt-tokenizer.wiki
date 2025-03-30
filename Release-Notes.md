@@ -1,7 +1,13 @@
 [XSLT/XPath extension for VS Code](https://marketplace.visualstudio.com/items?itemName=deltaxml.xslt-xpath)
 
+# Release 1.6.3
+
+## Bugfixes
+- [Issue #143](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/143) -
+  XML namespace declarations with whitespace preceding the '=' character were not recognised - causing false reporting of namespace errors
+
 # Release 1.6.2
-*[Not yet released]*
+*30 March 2025*
 
 ## Improved User-Settings for XSLT
 - 'Out of the box' editor user-settings defaults for the XSLT language are now optimised for the extension
@@ -9,7 +15,8 @@
 ## Bugfixes
 - Linter: A false-positive 'missing context' error was reported for `?` lookup operator if it followed a function call with no args
 - Linter: No error was reported if the conditional for an 'if-else' expression was not properly closed with a ')' character
- before the `then` keyword
+  before the `then` keyword
+- Auto-completion: the completion-list with the cursor following the '[' token was only populated with XPath locations
 
 # Release 1.6.1
 *8 February 2025*
