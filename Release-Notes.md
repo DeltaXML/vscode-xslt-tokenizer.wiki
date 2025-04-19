@@ -1,5 +1,14 @@
 [XSLT/XPath extension for VS Code](https://marketplace.visualstudio.com/items?itemName=deltaxml.xslt-xpath)
 
+# Release 1.6.4
+** To be released **
+
+## Bugfixes
+- Auto-completion: The auto-complete list for the 'as' attribute was re-triggered immediately after selecting an
+  auto-complete item in the attribute
+- Linter: When referencing types in XPath expressions, the occurrence indicators `*` and `?` were incorrectly marked as
+  errors when found inside an `array()` or `map()` type specifier: e.g. `$a instance of array(xs:integer?)`
+
 # Release 1.6.3
 
 ## Bugfixes
