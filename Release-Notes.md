@@ -10,6 +10,7 @@
   errors when found inside an `array()` or `map()` type specifier: e.g. `$a instance of array(xs:integer?)`
 
 # Release 1.6.3
+*30 March 2025*
 
 ## Bugfixes
 - [Issue #143](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/143) -
