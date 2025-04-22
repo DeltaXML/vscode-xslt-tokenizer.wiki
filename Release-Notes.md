@@ -1,7 +1,12 @@
 [XSLT/XPath extension for VS Code](https://marketplace.visualstudio.com/items?itemName=deltaxml.xslt-xpath)
 
+# Release 1.6.5
+
+## Improvements
+- Auto-completion: `xsl:map-entry` completion snippet includes the `key` attribute
+
 # Release 1.6.4
-** To be released **
+** 19 April 2025 **
 
 ## Bugfixes
 - Auto-completion: The auto-complete list for the 'as' attribute was re-triggered immediately after selecting an
