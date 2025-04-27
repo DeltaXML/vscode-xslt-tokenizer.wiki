@@ -1,5 +1,12 @@
 [XSLT/XPath extension for VS Code](https://marketplace.visualstudio.com/items?itemName=deltaxml.xslt-xpath)
 
+# Release 1.6.6
+** Not yet released **
+
+## Bugfixes
+- The '?' `ArgumentPlaceholder` token for a Partial Function was erroneously reported as an error with a 'context item missing' message - 
+  as if it were a lookup operator.
+
 # Release 1.6.5
 ** 22 April 2025 **
 
