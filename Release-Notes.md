@@ -1,7 +1,7 @@
 [XSLT/XPath extension for VS Code](https://marketplace.visualstudio.com/items?itemName=deltaxml.xslt-xpath)
 
 # Release 1.6.6
-** 27 April 2025 **
+*27 April 2025*
 
 ## Bugfixes
 - Linter: The '?' `ArgumentPlaceholder` token for a Partial Function was erroneously reported as an error with a 'context item missing' message - 
@@ -9,13 +9,13 @@
 - Linter: Spurious 'unexpected' errors were reported in XPath expressions within CDATA sections with more than one text-value-template.
 
 # Release 1.6.5
-** 22 April 2025 **
+*22 April 2025*
 
 ## Improvements
 - Auto-completion: `xsl:map-entry` completion snippet now includes the `key` attribute and is an empty-element snippet
 
 # Release 1.6.4
-** 19 April 2025 **
+*19 April 2025*
 
 ## Bugfixes
 - Auto-completion: The auto-complete list for the 'as' attribute was re-triggered immediately after selecting an
