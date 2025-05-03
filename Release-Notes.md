@@ -5,8 +5,12 @@
 
 ## Improvements
 - [Issue #144](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/144) 
-Checking added for all XPath Data Model types declared within `as` attributes on XSLT instructions
-  - [Linter](https://deltaxml.github.io/vscode-xslt-xpath/editing-xslt.html#checking): problem tokens within the `as` attribute are highlighted as errors
+Checking has been added for all XPath Data Model types declared within `as` attributes on XSLT instructions.
+  - The [linter](https://deltaxml.github.io/vscode-xslt-xpath/editing-xslt.html#checking) highlights problem tokens within the `as` attribute as errors
+  - Robustness of the lexer associated with checking type names has been improved
+    - Function types using the `function` keyword are now distinguished from anonymous function declarations
+    - The type `xs:anyAtomicType` is now recognised
+    - Occurence indicators `*`, `+` and `*` on function types are now recognised
   - [Syntax highlighting](https://deltaxml.github.io/vscode-xslt-xpath/editing-xslt.html#highlighting): `simpleType` and `nodeType` semantic tokens within the `as` attribute value use similar colours to generic attribute-value tokens to minimise clutter
   - [XSLT Dark Themes](https://marketplace.visualstudio.com/items?itemName=deltaxml.xslt-dark-themes): all themes defined in this extension have updated colours for `simpleType` and `nodeType` tokens
 
