@@ -1,5 +1,16 @@
 [XSLT/XPath extension for VS Code](https://marketplace.visualstudio.com/items?itemName=deltaxml.xslt-xpath)
 
+## Release 1.7
+*Not yet released*
+
+## Improvements
+- [Issue #144](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/144) 
+Checking added for all XPath Data Model types declared within `as` attributes on XSLT instructions
+  - [Linter](https://deltaxml.github.io/vscode-xslt-xpath/editing-xslt.html#checking): problem tokens within the `as` attribute are highlighted as errors
+  - [Syntax highlighting](https://deltaxml.github.io/vscode-xslt-xpath/editing-xslt.html#highlighting): `simpleType` and `nodeType` semantic tokens within the `as` attribute value use similar colours to generic attribute-value tokens to minimise clutter
+  - [XSLT Dark Themes](https://marketplace.visualstudio.com/items?itemName=deltaxml.xslt-dark-themes): all themes defined in this extension have updated colours for `simpleType` and `nodeType` tokens
+
+
 # Release 1.6.6
 *27 April 2025*
 
