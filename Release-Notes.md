@@ -14,6 +14,11 @@ Checking has been added for all XPath Data Model types declared within `as` attr
   - [Syntax highlighting](https://deltaxml.github.io/vscode-xslt-xpath/editing-xslt.html#highlighting): `simpleType` and `nodeType` semantic tokens within the `as` attribute value use similar colours to generic attribute-value tokens to minimise clutter
   - [XSLT Dark Themes](https://marketplace.visualstudio.com/items?itemName=deltaxml.xslt-dark-themes): all themes defined in this extension have updated colours for `simpleType` and `nodeType` tokens
 
+## Bugfixes
+
+- [Issue #146](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/146): A 'missing context-item' error was reported spuriously on the `?` map lookup operator if it occurred within a function and followed another map lookup
+
+
 
 # Release 1.6.6
 *27 April 2025*
