@@ -5,7 +5,7 @@
 
 ## Improvements
 
-<img alt="Screenshot showing linting of `as` attribute" src="images/linting-of-the-as-attribute.png" width="750px">
+<img alt="Screenshot showing linting of `as` attribute" src="images/linting-of-the-as-attribute.png" width="750px" style="border: 1px solid grey;>
 
 > *The `as` attribute now has linting and subtle syntax-highlighting*
 
