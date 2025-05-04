@@ -12,8 +12,8 @@ Checking has been added for all XPath Data Model types declared within `as` attr
     - Function types using the `function` keyword are now distinguished from anonymous function declarations
     - The type `xs:anyAtomicType` is now recognised
     - Occurence indicators `*`, `+` and `*` on function types are now recognised
-  - [Syntax highlighting](https://deltaxml.github.io/vscode-xslt-xpath/editing-xslt.html#highlighting): `simpleType` and `nodeType` semantic tokens within the `as` attribute value use, by default, minimise visual clutter by using similar colours to generic attribute-value tokens
-  - The `as` keyword for declaring return types for a function type, uses the `operator` semantic token, providing contrast with other token types
+  - [Syntax highlighting](https://deltaxml.github.io/vscode-xslt-xpath/editing-xslt.html#highlighting): `simpleType` and `nodeType` semantic tokens within the `as` attribute by default minimise visual clutter, using similar colours to generic attribute-value tokens
+  - The `as` keyword for declaring return types for a function type, uses the `operator` semantic token, token highlight colour deliberately contrasts with the `simpleType` and `nodeType` token types
   - [XSLT Dark Themes](https://marketplace.visualstudio.com/items?itemName=deltaxml.xslt-dark-themes): all themes defined in this extension have updated colours for `simpleType` and `nodeType` tokens
 
 ## Bugfixes
