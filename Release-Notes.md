@@ -20,10 +20,12 @@ Checking has been added for all XPath Data Model types declared within `as` attr
 
 - [Issue #146](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/146): A 'missing context-item' error was reported spuriously on the `?` map lookup operator if it occurred within a function and followed another map lookup
 
+## Code maintenance
+- [Pull Request #145](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/145): Code comments in `languageConfiguration.ts` referenced 'XProc' within exported classes where this was not the correct language name.
 
 
-# Release 1.6.6
-*27 April 2025*
+
+# Release 1.6.6*27 April 2025*
 
 ## Bugfixes
 - Linter: The '?' `ArgumentPlaceholder` token for a Partial Function was erroneously reported as an error with a 'context item missing' message - 
