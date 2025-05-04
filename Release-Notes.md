@@ -19,6 +19,7 @@ Checking has been added for all XPath Data Model types declared within `as` attr
 ## Bugfixes
 
 - [Issue #146](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/146): A 'missing context-item' error was reported spuriously on the `?` map lookup operator if it occurred within a function and followed another map lookup
+- [Issue #146](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/146): For auto-completion, the type name `xs:anyAtomicType` was not included in the auto-complete list
 
 ## Code maintenance
 - [Pull Request #145](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/145): Code comments in `languageConfiguration.ts` referenced 'XProc' within exported classes where this was not the correct language name.
