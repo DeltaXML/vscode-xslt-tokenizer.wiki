@@ -4,6 +4,11 @@
 *Not yet released*
 
 ## Improvements
+
+<img alt="Screenshot showing linting of `as` attribute" src="../images/linting-of-the-as-attribute.png" width="750px">
+
+> *The `as` attribute now has linting and subtle syntax-highlighting*
+
 - [Issue #144](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/144) 
 Checking has been added for all XPath Data Model types declared within `as` attributes on XSLT instructions.
   - The [linter](https://deltaxml.github.io/vscode-xslt-xpath/editing-xslt.html#checking) highlights problem tokens within the `as` attribute as errors
