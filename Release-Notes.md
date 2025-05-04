@@ -13,6 +13,7 @@
 Checking has been added for all XPath Data Model types declared within `as` attributes on XSLT instructions.
   - The [linter](https://deltaxml.github.io/vscode-xslt-xpath/editing-xslt.html#checking) highlights problem tokens within the `as` attribute as errors
   - Types from imported schemas: namespace prefixes are verified but type names are not checked by the linter
+  - CodeAction for Github Copilot ('star' icon in margin) suggests, for example, a fix for an incorrect type name
   - Robustness of the lexer associated with checking type names has been improved
     - Function types using the `function` keyword are now distinguished from anonymous function declarations
     - The type `xs:anyAtomicType` is now recognised
