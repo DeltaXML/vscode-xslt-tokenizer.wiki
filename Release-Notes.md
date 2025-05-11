@@ -31,6 +31,12 @@ Checking has been added for all XPath Data Model types declared within `as` attr
 ## Code maintenance
 - [Pull Request #145](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/145): Code comments in `languageConfiguration.ts` referenced 'XProc' within exported classes where this was not the correct language name.
 
+# Release 1.6.7 and Release 1.6.8
+*11 May 2025*
+
+*Release 1.6.8 is a rollback release*
+
+*Release 1.6.7 published prematurely*
 
 # Release 1.6.6
 *27 April 2025*
