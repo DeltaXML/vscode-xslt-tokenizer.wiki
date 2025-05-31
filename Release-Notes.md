@@ -1,5 +1,16 @@
 [XSLT/XPath extension for VS Code](https://marketplace.visualstudio.com/items?itemName=deltaxml.xslt-xpath)
 
+## Release 1.7.1
+*Not yet released*
+
+## Maintenance
+- New test infrastructure
+- Added tests for tokeniser
+
+## Bugfixes
+- [#153](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/153) - syntax-highlighting corrupted and linter problem reported when a line-break followed a character or entity reference 
+- [#154](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/154) - linter now reports invalid numeric literals
+
 ## Release 1.7
 *May 23 2025*
 
