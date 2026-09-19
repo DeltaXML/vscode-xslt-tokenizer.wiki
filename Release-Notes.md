@@ -13,7 +13,8 @@
 ### Bugfixes
 - [#153](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/153) - syntax-highlighting corrupted and linter problem reported when a line-break followed a character or entity reference 
 - [#154](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/154) - linter now reports invalid numeric literals
-- General linter - focussed on reporting errors on types
+- General linter improvements - focussed on reporting errors on types
+- Auto-completion was inconsistent due to timing issues and race conditions, now fixed
 
 ## Release 1.7
 *May 23 2025*
