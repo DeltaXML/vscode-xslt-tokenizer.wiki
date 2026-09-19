@@ -3,14 +3,14 @@
 ## Release 1.7.3
 *Not yet released*
 
-## Maintenance
+### Maintenance
 - New test infrastructure
 - Added tests for tokeniser
 
-## Features
+### Features
 - XSLT print-debugging uses new `xdm:debug` function - simpler to user and improved debug output
 
-## Bugfixes
+### Bugfixes
 - [#153](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/153) - syntax-highlighting corrupted and linter problem reported when a line-break followed a character or entity reference 
 - [#154](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/154) - linter now reports invalid numeric literals
 - General linter - focussed on reporting errors on types
