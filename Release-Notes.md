@@ -3,6 +3,16 @@
 ## Release 1.7.1
 *Not yet released*
 
+The headline addition is **Quick Run**: run the active stylesheet with Saxon straight from a shortcut or toolbar button, with no task to configure first - it creates one for you with XSLT params pre-populated with any defaults.
+
+This is backed up by signature help for built-in functions, hover help for user-defined ones, a rethought `xdm:debug()` output for xsl:message diagnostics, and fixes for a couple of long-standing auto-completion bugs.
+
+## Features
+- New signature help (parameter hints) for built-in XPath/XSLT functions while typing arguments, in addition to existing hover help
+- Hover help now also shows the signature of user-defined `xsl:function`s, including those declared in imported/included stylesheets - not just built-in functions
+- New Quick Run command (`⌘⌥R` / `Ctrl+Alt+R`, or the editor toolbar button) runs the active stylesheet with Saxon without configuring a task first - the first run creates a task you can edit, and later runs reuse it
+- Debugging: the `xdm:debug()` auto-complete for `xsl:message` replaces multiple `ext:print()` calls with a single function covering all in-scope variables, with better-formatted output including more detail on types, node content and node-paths
+
 ## Maintenance
 - New test infrastructure
 - Added tests for tokeniser
@@ -10,6 +20,8 @@
 ## Bugfixes
 - [#153](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/153) - syntax-highlighting corrupted and linter problem reported when a line-break followed a character or entity reference 
 - [#154](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/154) - linter now reports invalid numeric literals
+- Auto-completion: fixed a race condition where fast typing could queue overlapping completion requests, causing suggestions to sometimes go missing or show stale results from an earlier keystroke
+- Auto-completion: node-path completions (e.g. `$var/`) now resolve correctly for a variable reference when the variable's `as` attribute appears before its `select` attribute, and within `xsl:for-each`
 
 ## Release 1.7
 *May 23 2025*
