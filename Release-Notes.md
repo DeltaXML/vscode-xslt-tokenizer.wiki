@@ -5,7 +5,7 @@
 
 The headline addition is **Quick Run**: run the active stylesheet with Saxon straight from a shortcut or toolbar button, with no task to configure first - it creates one for you with XSLT params pre-populated with any defaults.
 
-This is backed up by signature help for built-in functions, hover help for user-defined ones, a rethought `xdm:debug()` output for xsl:message diagnostics, and fixes for a couple of long-standing auto-completion bugs.
+This is backed up by signature help for built-in functions, hover help for user-defined ones, a rethought `xdm:debug()` output for xsl:message diagnostics, improvements to the linter, and fixes for a couple of long-standing auto-completion bugs.
 
 ## Features
 - New signature help (parameter hints) for built-in XPath/XSLT functions while typing arguments, in addition to existing hover help
