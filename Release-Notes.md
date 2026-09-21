@@ -1,6 +1,6 @@
 [XSLT/XPath extension for VS Code](https://marketplace.visualstudio.com/items?itemName=deltaxml.xslt-xpath)
 
-## Release 1.7.1
+## Release 1.7.3
 *Not yet released*
 
 The headline addition is **Quick Run**: run the active stylesheet with Saxon straight from a shortcut or toolbar button, with no task to configure first - it creates one for you with XSLT params pre-populated with any defaults.
@@ -22,6 +22,7 @@ This is backed up by signature help for built-in functions, hover help for user-
 - [#154](https://github.com/DeltaXML/vscode-xslt-tokenizer/issues/154) - linter now reports invalid numeric literals
 - Auto-completion: fixed a race condition where fast typing could queue overlapping completion requests, causing suggestions to sometimes go missing or show stale results from an earlier keystroke
 - Auto-completion: node-path completions (e.g. `$var/`) now resolve correctly for a variable reference when the variable's `as` attribute appears before its `select` attribute, and within `xsl:for-each`
+- General linter improvements - focussed on reporting errors on types
 
 ## Release 1.7
 *May 23 2025*
