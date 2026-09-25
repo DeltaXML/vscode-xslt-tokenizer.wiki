@@ -12,6 +12,20 @@ This is backed up by signature help for built-in functions, hover help for user-
 - Hover help now also shows the signature of user-defined `xsl:function`s, including those declared in imported/included stylesheets - not just built-in functions
 - New Quick Run command (`⌘⌥R` / `Ctrl+Alt+R`, or the editor toolbar button) runs the active stylesheet with Saxon without configuring a task first - the first run creates a task you can edit, and later runs reuse it
 - Debugging: the `xdm:debug()` auto-complete for `xsl:message` replaces multiple `ext:print()` calls with a single function covering all in-scope variables, with better-formatted output including more detail on types, node content and node-paths
+- Accumulators: names in `use-accumulators` attributes are checked against declared accumulators, a warning is shown for an accumulator not listed in any `use-accumulators` attribute, and `use-accumulators` has auto-completion, go to definition and find references
+- Improved auto-completion of element and attribute names from the context XML file
+
+## XSLT 4.0
+Support for the XSLT 4.0 and XPath 4.0 features implemented in Saxon 13 - the linter reports XPath 4.0 syntax as an error in XSLT 3.0 stylesheets.
+- New XPath 4.0 syntax: the pipeline `->` and mapping arrow `=!>` operators, braced `if` expressions, map constructors without the `map` keyword, and the new `-or-self` axes
+- New item types in `as` attributes and XPath: choice, enum, record and `fn` types
+- User-defined types declared with `xsl:item-type`: type names are checked, duplicate and circular declarations are reported, and go to definition and find references are supported
+- Record types: map constructors are checked against the declared record type, and auto-completion lists the record's field names after the `?` lookup operator
+- Function syntax: `fn` and focus functions, keyword arguments, optional parameters and partial function application
+- JNodes: the `jnode()` type, and auto-completion of record field names in `jtree($var)/` path steps
+- Snippets for the new `xsl:switch` and `xsl:array` instructions
+- `.xpath` files are now treated as XPath 4.0
+- Saxon tasks: the `allowSyntaxExtensions40` setting has a new default value, `"auto"`, which enables XPath 4.0 syntax unless the processor is Saxon-HE
 
 ## Maintenance
 - New test infrastructure
@@ -23,6 +37,10 @@ This is backed up by signature help for built-in functions, hover help for user-
 - Auto-completion: fixed a race condition where fast typing could queue overlapping completion requests, causing suggestions to sometimes go missing or show stale results from an earlier keystroke
 - Auto-completion: node-path completions (e.g. `$var/`) now resolve correctly for a variable reference when the variable's `as` attribute appears before its `select` attribute, and within `xsl:for-each`
 - General linter improvements - focussed on reporting errors on types
+- Auto-completion: XPath suggestions no longer appear while typing within a string literal
+- Auto-completion: key and accumulator name suggestions were missing within the first argument of `key()` and `accumulator-before()`/`accumulator-after()`
+- Auto-completion: names from imported stylesheets were sometimes duplicated in `use-attribute-sets` and `xsl:call-template` suggestions
+- Auto-completion: the `xsl:key` snippet now includes the `match` and `use` attributes
 
 ## Release 1.7
 *May 23 2025*
