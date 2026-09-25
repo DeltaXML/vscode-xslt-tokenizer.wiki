@@ -10,7 +10,8 @@ This is backed up by signature help for built-in functions, hover help for user-
 ## Features
 - New signature help (parameter hints) for built-in XPath/XSLT functions while typing arguments, in addition to existing hover help
 - Hover help now also shows the signature of user-defined `xsl:function`s, including those declared in imported/included stylesheets - not just built-in functions
-- New Quick Run command (`⌘⌥R` / `Ctrl+Alt+R`, or the editor toolbar button) runs the active stylesheet with Saxon without configuring a task first - the first run creates a task you can edit, and later runs reuse it
+- **New Quick Run command** (`⌘⌥R` / `Ctrl+Alt+R`, or the editor toolbar button) runs the active stylesheet with Saxon without configuring a task first - the first run creates a task you can edit, and later runs reuse it
+- New SaxonC support: an `xslt-c` task type runs stylesheets with the SaxonC command-line `Transform` executable (set with `XSLT.tasks.saxonCPath`), and a new Quick Run with SaxonC command
 - Debugging: the `xdm:debug()` auto-complete for `xsl:message` replaces multiple `ext:print()` calls with a single function covering all in-scope variables, with better-formatted output including more detail on types, node content and node-paths
 - Accumulators: names in `use-accumulators` attributes are checked against declared accumulators, a warning is shown for an accumulator not listed in any `use-accumulators` attribute, and `use-accumulators` has auto-completion, go to definition and find references
 - Improved auto-completion of element and attribute names from the context XML file
