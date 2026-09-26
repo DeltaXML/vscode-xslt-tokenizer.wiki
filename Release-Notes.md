@@ -1,13 +1,16 @@
 [XSLT/XPath extension for VS Code](https://marketplace.visualstudio.com/items?itemName=deltaxml.xslt-xpath)
 
-## Release 1.7.3
+## Release 2.0.0
 *Not yet released*
+
+**This is a significant new release with important new features and bugfixes.**
 
 The headline addition is **Quick Run**: run the active stylesheet with Saxon straight from a shortcut or toolbar button, with no task to configure first - it creates one for you with XSLT params pre-populated with any defaults.
 
 This is backed up by signature help for built-in functions, hover help for user-defined ones, a rethought `xdm:debug()` output for xsl:message diagnostics, improvements to the linter, and fixes for a couple of long-standing auto-completion bugs.
 
 ## Features
+- Updated and extended XSLT/XPath 4.0 support (see below)
 - New signature help (parameter hints) for built-in XPath/XSLT functions while typing arguments, in addition to existing hover help
 - Hover help now also shows the signature of user-defined `xsl:function`s, including those declared in imported/included stylesheets - not just built-in functions
 - **New Quick Run command** (`⌘⌥R` / `Ctrl+Alt+R`, or the editor toolbar button) runs the active stylesheet with Saxon without configuring a task first - the first run creates a task you can edit, and later runs reuse it
@@ -18,8 +21,9 @@ This is backed up by signature help for built-in functions, hover help for user-
 
 ## XSLT 4.0
 Support for the XSLT 4.0 and XPath 4.0 features implemented in Saxon 13 - the linter reports XPath 4.0 syntax as an error in XSLT 3.0 stylesheets.
+- New linter, auto-completion, hover-help, references and refactor support for `record` and `enum` types
 - New XPath 4.0 syntax: the pipeline `->` and mapping arrow `=!>` operators, braced `if` expressions, map constructors without the `map` keyword, and the new `-or-self` axes
-- New item types in `as` attributes and XPath: choice, enum, record and `fn` types
+- New item types in `as` attributes and XPath: choice, `enum`, `record` and `fn` types
 - User-defined types declared with `xsl:item-type`: type names are checked, duplicate and circular declarations are reported, and go to definition and find references are supported
 - Record types: map constructors are checked against the declared record type, and auto-completion lists the record's field names after the `?` lookup operator
 - Function syntax: `fn` and focus functions, keyword arguments, optional parameters and partial function application
