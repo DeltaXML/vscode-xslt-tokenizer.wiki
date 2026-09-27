@@ -11,24 +11,27 @@ This is backed up by signature help for built-in functions, hover help for user-
 
 ## Features
 - Updated and extended XSLT/XPath 4.0 support (see below)
-- New signature help (parameter hints) for built-in XPath/XSLT functions while typing arguments, in addition to existing hover help
-- Hover help now also shows the signature of user-defined `xsl:function`s, including those declared in imported/included stylesheets - not just built-in functions
+- New signature help (parameter hints) while typing arguments, for built-in XPath/XSLT functions, user-defined `xsl:function`s and named templates in `xsl:call-template` - including those in imported/included stylesheets
+- Hover help now also shows the signature of user-defined `xsl:function`s, including those declared in imported/included stylesheets - not just built-in functions - and hover help for built-in functions links to their definition in the W3C specification
 - **New Quick Run command** (`⌘⌥R` / `Ctrl+Alt+R`, or the editor toolbar button) runs the active stylesheet with Saxon without configuring a task first - the first run creates a task you can edit, and later runs reuse it
 - New SaxonC support: an `xslt-c` task type runs stylesheets with the SaxonC command-line `Transform` executable (set with `XSLT.tasks.saxonCPath`), and a new Quick Run with SaxonC command
 - Debugging: the `xdm:debug()` auto-complete for `xsl:message` replaces multiple `ext:print()` calls with a single function covering all in-scope variables, with better-formatted output including more detail on types, node content and node-paths
 - Accumulators: names in `use-accumulators` attributes are checked against declared accumulators, a warning is shown for an accumulator not listed in any `use-accumulators` attribute, and `use-accumulators` has auto-completion, go to definition and find references
 - Improved auto-completion of element and attribute names from the context XML file
+- Auto-completion: an `xsl:with-param` element for each parameter not yet passed, within `xsl:call-template` and `xsl:next-iteration`
+- Auto-completion: snippets for `for`, `let`, `some`, `every`, `if`, `map` and `array` expressions, and after an operand only keyword operators such as `cast as` and `instance of` are suggested
+- New linter checks: `or`, `and`, `eq` and `,` in patterns, duplicate keys in map constructors and `xsl:map`, invalid braced URI literals, and the order of `xsl:param`, `xsl:on-completion` and `xsl:next-iteration` within `xsl:iterate`
 
 ## XSLT 4.0
 Support for the XSLT 4.0 and XPath 4.0 features implemented in Saxon 13 - the linter reports XPath 4.0 syntax as an error in XSLT 3.0 stylesheets.
-- New linter, auto-completion, hover-help, references and refactor support for `record` and `enum` types
-- New XPath 4.0 syntax: the pipeline `->` and mapping arrow `=!>` operators, braced `if` expressions, map constructors without the `map` keyword, and the new `-or-self` axes
-- New item types in `as` attributes and XPath: choice, `enum`, `record` and `fn` types
+- New linter, auto-completion, hover-help, references and refactor support for `record` and `enum` types - including checks for duplicate field names and enum values
+- New XPath 4.0 syntax: the pipeline `->` and mapping arrow `=!>` operators, braced `if` expressions, map constructors without the `map` keyword, the new `-or-self` axes, and choice, `enum`, `record` and `fn` item types
 - User-defined types declared with `xsl:item-type`: type names are checked, duplicate and circular declarations are reported, and go to definition and find references are supported
 - Record types: map constructors are checked against the declared record type, and auto-completion lists the record's field names after the `?` lookup operator
 - Function syntax: `fn` and focus functions, keyword arguments, optional parameters and partial function application
-- JNodes: the `jnode()` type, and auto-completion of record field names in `jtree($var)/` path steps
-- Snippets for the new `xsl:switch` and `xsl:array` instructions
+- JNodes: the `jnode()` type, and checks and auto-completion of record field names in path steps on `jtree($var)/`, or on a variable declared as a JNode for a record type, e.g. `jnode(*, person)`
+- Snippets for the new `xsl:switch` and `xsl:array` instructions - for an `xsl:switch` on an `enum` type, the linter reports values not tested, with a quick fix that adds an `xsl:when` for each
+- Documentation notes: an `xsl:note format="xdoc-md"` (Markdown with `@param`, `@return` and other tags) for a function or template is highlighted, shown in hover and signature help, and checked against the declared parameters
 - `.xpath` files are now treated as XPath 4.0
 - Saxon tasks: the `allowSyntaxExtensions40` setting has a new default value, `"auto"`, which enables XPath 4.0 syntax unless the processor is Saxon-HE
 
@@ -46,6 +49,8 @@ Support for the XSLT 4.0 and XPath 4.0 features implemented in Saxon 13 - the li
 - Auto-completion: key and accumulator name suggestions were missing within the first argument of `key()` and `accumulator-before()`/`accumulator-after()`
 - Auto-completion: names from imported stylesheets were sometimes duplicated in `use-attribute-sets` and `xsl:call-template` suggestions
 - Auto-completion: the `xsl:key` snippet now includes the `match` and `use` attributes
+- Auto-completion: parameter, template and mode names were missing within `name` and `mode` attributes in XSLT 4.0 stylesheets
+- Linter: no longer reports a missing context item for `collection()` within an `xsl:function`, or an error for a `function(*)` return type on an inline function
 
 ## Release 1.7
 *May 23 2025*
