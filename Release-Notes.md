@@ -19,6 +19,7 @@ This is backed up by signature help for built-in functions, hover help for user-
 - Debugging: the `xdm:debug()` auto-complete for `xsl:message` replaces multiple `ext:print()` calls with a single function covering all in-scope variables, with better-formatted output including more detail on types, node content and node-paths
 - Accumulators: names in `use-accumulators` attributes are checked against declared accumulators, a warning is shown for an accumulator not listed in any `use-accumulators` attribute, and `use-accumulators` has auto-completion, go to definition and find references
 - Improved auto-completion of element and attribute names from the context XML file
+- When an XSLT task completes, the notification has an **Open** button for the result file - and for an HTML result, **Open in Browser**, to view it in VS Code's integrated browser
 - XML selection commands (select current, parent, first child, preceding or following element, and Goto XPath) are now in an **XML Selection** submenu of the editor's context menu, and in a new **XML: Select Element...** quick pick (`⇧⌘2` / `Ctrl+Shift+2`)
 - Auto-completion: an `xsl:with-param` element for each parameter not yet passed, within `xsl:call-template` and `xsl:next-iteration`
 - Auto-completion: snippets for `for`, `let`, `some`, `every`, `if`, `map` and `array` expressions, and after an operand only keyword operators such as `cast as` and `instance of` are suggested
