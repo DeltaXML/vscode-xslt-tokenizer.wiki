@@ -12,14 +12,21 @@ This is backed up by signature help for built-in functions, hover help for user-
 ## Features
 - Updated and extended XSLT/XPath 4.0 support (see below)
 - New signature help (parameter hints) while typing arguments, for built-in XPath/XSLT functions, user-defined `xsl:function`s and named templates in `xsl:call-template` - including those in imported/included stylesheets
+- Hover help and signature help for user-defined functions and named templates show the defaults of optional parameters, e.g. `$scale as xs:double := 1`
 - Hover help now also shows the signature of user-defined `xsl:function`s, including those declared in imported/included stylesheets - not just built-in functions - and hover help for built-in functions links to their definition in the W3C specification
 - **New Quick Run command** (`⌘⌥R` / `Ctrl+Alt+R`, or the editor toolbar button) runs the active stylesheet with Saxon without configuring a task first - the first run creates a task you can edit, and later runs reuse it
 - New SaxonC support: an `xslt-c` task type runs stylesheets with the SaxonC command-line `Transform` executable (set with `XSLT.tasks.saxonCPath`), and a new Quick Run with SaxonC command
 - Debugging: the `xdm:debug()` auto-complete for `xsl:message` replaces multiple `ext:print()` calls with a single function covering all in-scope variables, with better-formatted output including more detail on types, node content and node-paths
 - Accumulators: names in `use-accumulators` attributes are checked against declared accumulators, a warning is shown for an accumulator not listed in any `use-accumulators` attribute, and `use-accumulators` has auto-completion, go to definition and find references
 - Improved auto-completion of element and attribute names from the context XML file
+- XML selection commands (select current, parent, first child, preceding or following element, and Goto XPath) are now in an **XML Selection** submenu of the editor's context menu, and in a new **XML: Select Element...** quick pick (`⇧⌘2` / `Ctrl+Shift+2`)
 - Auto-completion: an `xsl:with-param` element for each parameter not yet passed, within `xsl:call-template` and `xsl:next-iteration`
 - Auto-completion: snippets for `for`, `let`, `some`, `every`, `if`, `map` and `array` expressions, and after an operand only keyword operators such as `cast as` and `instance of` are suggested
+- Rename Symbol and Find All References for a parameter of a function or template now include its `@param` in a documentation note, and keyword arguments for it in calls of the function, e.g. `scale := 2`
+- New **Wrap with...** refactoring (`⌥⇧W` / `Alt+Shift+W`): wraps the selected instructions, or the element at the cursor, in an instruction such as `xsl:if`, `xsl:choose` or `xsl:for-each`, or a literal result element - chosen from a list of the instructions allowed at that point, with the recently used ones first
+- Inferred imports: for an XSLT module that another stylesheet imports or includes, the top-level stylesheet is now found by scanning the workspace's XSLT files in the background, so references to its declarations resolve without it being opened first (setting: `XSLT.resources.inferParentFromWorkspace`) - where there's more than one, **XSLT: Choose Top-Level Stylesheet...** chooses the one to use, saved for the workspace
+- New **XSLT Imports** view in the Explorer: for the XSLT module in the active editor, its top-level stylesheet - including one inferred from the workspace - with the tree of imports and includes, expanded down to the module, and a Quick Run button for the top-level stylesheet
+- Quick Run: for a module that depends on declarations in the top-level stylesheet that imports it, so it can't be run on its own, you're offered the choice of running that stylesheet instead
 - New linter checks: `or`, `and`, `eq` and `,` in patterns, duplicate keys in map constructors and `xsl:map`, invalid braced URI literals, and the order of `xsl:param`, `xsl:on-completion` and `xsl:next-iteration` within `xsl:iterate`
 
 ## XSLT 4.0
@@ -28,7 +35,7 @@ Support for the XSLT 4.0 and XPath 4.0 features implemented in Saxon 13 - the li
 - New XPath 4.0 syntax: the pipeline `->` and mapping arrow `=!>` operators, braced `if` expressions, map constructors without the `map` keyword, the new `-or-self` axes, and choice, `enum`, `record` and `fn` item types
 - User-defined types declared with `xsl:item-type`: type names are checked, duplicate and circular declarations are reported, and go to definition and find references are supported
 - Record types: map constructors are checked against the declared record type, and auto-completion lists the record's field names after the `?` lookup operator
-- Function syntax: `fn` and focus functions, keyword arguments, optional parameters and partial function application
+- Function syntax: `fn` and focus functions, keyword arguments (with auto-completion of the called function's parameter names), optional parameters and partial function application
 - JNodes: the `jnode()` type, and checks and auto-completion of record field names in path steps on `jtree($var)/`, or on a variable declared as a JNode for a record type, e.g. `jnode(*, person)`
 - Snippets for the new `xsl:switch` and `xsl:array` instructions - for an `xsl:switch` on an `enum` type, the linter reports values not tested, with a quick fix that adds an `xsl:when` for each
 - Documentation notes: an `xsl:note format="xdoc-md"` (Markdown with `@param`, `@return` and other tags) for a function or template is highlighted, shown in hover and signature help, and checked against the declared parameters
@@ -50,6 +57,11 @@ Support for the XSLT 4.0 and XPath 4.0 features implemented in Saxon 13 - the li
 - Auto-completion: names from imported stylesheets were sometimes duplicated in `use-attribute-sets` and `xsl:call-template` suggestions
 - Auto-completion: the `xsl:key` snippet now includes the `match` and `use` attributes
 - Auto-completion: parameter, template and mode names were missing within `name` and `mode` attributes in XSLT 4.0 stylesheets
+- XML selection commands: the keyboard shortcuts now work on Windows and Linux (`Ctrl+Shift+0` etc.), and only apply in XML, XSLT and other XML-based editors
+- Auto-completion: XPath suggestions were missing, or only listed variables, within empty braces - for the enclosed expression of a string template, and for attribute and text value templates, e.g. `{}` - and are no longer offered within the text of a string template
+- Formatting: blank lines are no longer given trailing whitespace, the Markdown content of an `xsl:note` keeps its relative indentation (for nested lists and code blocks) when it's re-indented, and the continuation lines of multi-line string literals and string templates are no longer re-indented, as that changed the string's value
+- Problems panel: when a module's last problem was fixed, the problems listed for other open modules were cleared too
+- Linter: a predicate on a string literal, e.g. `'a'[$show]`, is no longer reported as an error
 - Linter: no longer reports a missing context item for `collection()` within an `xsl:function`, or an error for a `function(*)` return type on an inline function
 
 ## Release 1.7
