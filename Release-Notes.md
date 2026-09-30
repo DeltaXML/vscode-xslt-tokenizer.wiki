@@ -3,7 +3,7 @@
 ## Release 2.0.0
 *Not yet released*
 
-**This is a significant new release with important new features and bugfixes.**
+**This is a significant new release with important new features, improved and updated XSLT 4.0 support and bugfixes.**
 
 The headline addition is **Quick Run**: run the active stylesheet with Saxon straight from a shortcut or toolbar button, with no task to configure first - it creates one for you with XSLT params pre-populated with any defaults.
 
@@ -39,7 +39,7 @@ Support for the XSLT 4.0 and XPath 4.0 features implemented in Saxon 13 - the li
 - Function syntax: `fn` and focus functions, keyword arguments (with auto-completion of the called function's parameter names), optional parameters and partial function application
 - JNodes: the `jnode()` type, and checks and auto-completion of record field names in path steps on `jtree($var)/`, or on a variable declared as a JNode for a record type, e.g. `jnode(*, person)`
 - Snippets for the new `xsl:switch` and `xsl:array` instructions - for an `xsl:switch` on an `enum` type, the linter reports values not tested, with a quick fix that adds an `xsl:when` for each
-- Documentation notes: an `xsl:note format="xdoc-md"` (Markdown with `@param`, `@return` and other tags) for a function or template is highlighted, shown in hover and signature help, and checked against the declared parameters
+- **Documentation notes:** an `xsl:note format="xdoc-md"` (Markdown with `@param`, `@return` and other tags) for a function or template is highlighted, shown in hover and signature help, and checked against the declared parameters
 - `.xpath` files are now treated as XPath 4.0
 - Saxon tasks: the `allowSyntaxExtensions40` setting has a new default value, `"auto"`, which enables XPath 4.0 syntax unless the processor is Saxon-HE
 
