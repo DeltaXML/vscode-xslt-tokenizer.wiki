@@ -28,6 +28,7 @@ This is backed up by signature help for built-in functions, hover help for user-
 - Inferred imports: for an XSLT module that another stylesheet imports or includes, the top-level stylesheet is now found by scanning the workspace's XSLT files in the background, so references to its declarations resolve without it being opened first (setting: `XSLT.resources.inferParentFromWorkspace`) - where there's more than one, **XSLT: Choose Top-Level Stylesheet...** chooses the one to use, saved for the workspace
 - New **XSLT Imports** view in the Explorer: for the XSLT module in the active editor, its top-level stylesheet - including one inferred from the workspace - with the tree of imports and includes, expanded down to the module, and a Quick Run button for the top-level stylesheet
 - Quick Run: for a module that depends on declarations in the top-level stylesheet that imports it, so it can't be run on its own, you're offered the choice of running that stylesheet instead
+- **XML Catalog support:** a new `XSLT.resources.catalog` setting names an OASIS XML catalog file, used to resolve the `href` of `xsl:import` and `xsl:include` and the URIs of `fixed-namespaces` - e.g. mapping `http://example.com/lib.xsl` to a local file, so its declarations are available to the linter, auto-completion and go to definition, and its document link opens the local file. The catalog's `uri`, `rewriteURI`, `uriSuffix` and `nextCatalog` entries are used, and changes to the catalog files are picked up automatically. The catalog is also passed to Saxon (the `-catalog` option) by `xslt` and `xslt-c` tasks, including Quick Run tasks, that don't set their own `catalogFilenames`
 - New linter checks: `or`, `and`, `eq` and `,` in patterns, duplicate keys in map constructors and `xsl:map`, invalid braced URI literals, and the order of `xsl:param`, `xsl:on-completion` and `xsl:next-iteration` within `xsl:iterate`
 
 ## XSLT 4.0
@@ -64,6 +65,10 @@ Support for the XSLT 4.0 and XPath 4.0 features implemented in Saxon 13 - the li
 - Problems panel: when a module's last problem was fixed, the problems listed for other open modules were cleared too
 - Linter: a predicate on a string literal, e.g. `'a'[$show]`, is no longer reported as an error
 - Linter: no longer reports a missing context item for `collection()` within an `xsl:function`, or an error for a `function(*)` return type on an inline function
+- Imports on Windows: an `xsl:import` or `xsl:include` with an absolute path, e.g. `C:\lib\a.xsl`, or a `file:` URI with a drive letter, e.g. `file:///C:/lib/a.xsl`, now resolves - previously the module's declarations weren't found, and it was missing from the XSLT Imports view
+- Imports: an `href` with a character or entity reference, e.g. `a&amp;b.xsl`, or percent-encoding, e.g. `my%20file.xsl`, now resolves to the right file - also for the URIs of `fixed-namespaces`
+- Imports: a `file:` URI with a host, e.g. `file://folder/a.xsl` (two slashes) instead of `file:///folder/a.xsl`, is now reported on the `xsl:import` or `xsl:include`, with the reason - Saxon can't resolve it either - while `file://localhost/...` now resolves
+- Document links: the link for an `xsl:import` or `xsl:include` now covers just its quoted `href`, not the characters after it
 
 ## Release 1.7
 *May 23 2025*
