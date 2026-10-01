@@ -11,7 +11,7 @@ This is backed up by signature help for built-in functions, hover help for user-
 
 ## Features
 - Updated and extended XSLT/XPath 4.0 support (see below)
-- New signature help (parameter hints) while typing arguments, for built-in XPath/XSLT functions, user-defined `xsl:function`s and named templates in `xsl:call-template` - including those in imported/included stylesheets
+- New signature help (parameter hints) while typing arguments, for built-in XPath/XSLT functions, user-defined `xsl:function`s and named templates in `xsl:call-template` - including those in imported/included stylesheets 
 - Hover help and signature help for user-defined functions and named templates show the defaults of optional parameters, e.g. `$scale as xs:double := 1`
 - Hover help now also shows the signature of user-defined `xsl:function`s, including those declared in imported/included stylesheets - not just built-in functions - and hover help for built-in functions links to their definition in the W3C specification
 - **New Quick Run command** (`⌘⌥R` / `Ctrl+Alt+R`, or the editor toolbar button) runs the active stylesheet with Saxon without configuring a task first - the first run creates a task you can edit, and later runs reuse it
