@@ -1,7 +1,7 @@
 [XSLT/XPath extension for VS Code](https://marketplace.visualstudio.com/items?itemName=deltaxml.xslt-xpath)
 
 ## Release 2.0.0
-*Not yet released*
+*Oct 02 2026*
 
 **This is a significant new release with important new features, improved and updated XSLT 4.0 support and bugfixes.**
 
