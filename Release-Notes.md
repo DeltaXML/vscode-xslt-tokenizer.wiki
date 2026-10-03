@@ -1,4 +1,15 @@
 [XSLT/XPath extension for VS Code](https://marketplace.visualstudio.com/items?itemName=deltaxml.xslt-xpath)
+## Release 2.0.1
+*Not yet released*
+
+## Bugfixes
+- Added support for symbol-rename for enum values
+- Icon now added for the XSLT imports view
+- Support the `xsl:catch` variables: $err:additional, $err:stack-trace and $err:map
+- The XSLT 4.0 functions `apply-templates`, `character-map` and `current-merge-key-array` are now recognised in XSLT 4.0 stylesheets
+- A global variable can now refer to itself within an inline function, e.g. for a recursive function, as XSLT 4.0 allows
+- A duplicate `xsl:map-entry` key in an `xsl:map` with a `duplicates` attribute is now a warning that says the attribute handles it
+- `xsl:evaluate/@trusted` and `xsl:stylesheet/@main-module` are now reported as invalid attributes, as Saxon 13 doesn't implement them
 
 ## Release 2.0.0
 *Oct 02 2026*
