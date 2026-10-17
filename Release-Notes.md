@@ -2,8 +2,16 @@
 ## Release 2.0.1
 *Not yet released*
 
+## Features
+- Debugging: `xdm:debug()` output now shows the path of a JNode, e.g. `/lines/*[2]/sku`, above its value - as it does for an XML node
+
 ## Bugfixes
-- Added support for symbol-rename for enum values
+- Added support for symbol-rename for enum values - including values with a doubled quote, e.g. `'it''s'`, where a rename writes the new value in the form each literal uses (`''` or `&quot;`)
+- `xdm:debug()` no longer fails with error FOTY0013 for a JNode, e.g. a variable declared `as="jnode(*, customer)"`
+- Quick Run: an `xsl:param` default is no longer copied to the generated task when Saxon's command line can't evaluate it - e.g. when it refers to variables or to stylesheet functions - so the stylesheet's own default applies
+- An `as` attribute on a literal result element, e.g. an aliased `<axsl:item-type as="{$type}"/>`, is no longer checked as a type
+- Formatting: continuation lines of a multi-line XPath 4.0 string template that start with an enclosed expression are no longer re-indented
+- Hover help and signature help no longer show indentation or excess whitespace from declarations that span several lines
 - Icon now added for the XSLT imports view
 - Support the `xsl:catch` variables: $err:additional, $err:stack-trace and $err:map
 - The XSLT 4.0 functions `apply-templates`, `character-map` and `current-merge-key-array` are now recognised in XSLT 4.0 stylesheets
