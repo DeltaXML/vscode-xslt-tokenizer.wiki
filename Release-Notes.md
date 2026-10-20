@@ -3,6 +3,9 @@
 *Not yet released*
 
 **This release adds a step-through XSLT debugger for SaxonJ.**
+<p align="center">
+<img alt="Screenshot showing linting of `as` attribute" src="images/debugger-xpath-step.jpg" width="850px">
+</p>
 
 Set breakpoints in a stylesheet, then debug it as Quick Run runs it - stepping through templates, functions and even multi-line XPath expressions, and inspecting variables as you go. It works with Saxon 12 or later, any edition, including Saxon-HE. See [XSLT Debugger](https://deltaxml.github.io/vscode-xslt-xpath/debugger.html) in the User Guide.
 
