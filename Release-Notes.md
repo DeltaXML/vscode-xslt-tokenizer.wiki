@@ -1,6 +1,23 @@
 [XSLT/XPath extension for VS Code](https://marketplace.visualstudio.com/items?itemName=deltaxml.xslt-xpath)
-## Release 2.0.1
+## Release 2.1.0
 *Not yet released*
+
+**This release adds a step-through XSLT debugger for SaxonJ.**
+
+Set breakpoints in a stylesheet, then debug it as Quick Run runs it - stepping through templates, functions and even multi-line XPath expressions, and inspecting variables as you go. It works with Saxon 12 or later, any edition, including Saxon-HE. See [XSLT Debugger](https://deltaxml.github.io/vscode-xslt-xpath/debugger.html) in the User Guide.
+
+## Debugger
+- **XSLT: Debug Stylesheet with SaxonJ** (the debug button in the editor title, or `F5` with no `launch.json`) debugs the active stylesheet with its XML context file - or from `xsl:initial-template` - using its Quick Run task's settings. With no `launch.json`, the **Run and Debug** view offers it, and a configuration for each `xslt` task in `tasks.json`; `launch.json` configurations use the `xslt-saxon` debugger type
+- Breakpoints, with XPath conditions, hit counts and logpoints - checked against the stylesheet, so that one where there's nothing to stop at is shown as unverified, with the reason
+- Function breakpoints: stop when a stylesheet function, e.g. `f:total` or `f:total#2`, or a named template is called - wherever it's declared
+- Step Over, Step Into and Step Out, through template rules, named templates, functions and global variables, and `xsl:for-each`, `xsl:for-each-group` and `xsl:iterate` - including line by line through multi-line XPath expressions, and into inline functions, e.g. one passed to `fold-left()`
+- The Variables view shows the local variables and parameters in scope (including tunnel parameters), the context item, `position()` and `last()`, `current-group()`, `current-grouping-key()` and `regex-group()`, the global variables and parameters, and which result is being written to
+- Inline values: while paused, the values of the variables declared earlier in the template or function are shown at their declarations
+- XPath is evaluated in the Watch view, the Debug Console and on hover, with the in-scope variables, namespaces and the stylesheet's functions - `current()`, `current-group()`, `current-grouping-key()` and `regex-group()` give their values where execution is paused
+- Pausing on dynamic errors - including `xsl:message` with `terminate="yes"` - with the error's code and message, and optionally on errors caught by `xsl:try`. For a stylesheet with static errors, which can't run, the notification gives the first of them
+- Saxon's error messages are linked to their source in the Debug Console, and listed in the Problems view - removed for a file when it's edited
+- The output written so far - the principal result and each `xsl:result-document`, indented - opens beside the stylesheet and is updated at each pause
+- An **XSLT Debugger** log, in the Output panel, shows how each session was launched, and why one didn't start
 
 ## Features
 - Debugging: `xdm:debug()` output now shows the path of a JNode, e.g. `/lines/*[2]/sku`, above its value - as it does for an XML node
@@ -18,6 +35,10 @@
 - A global variable can now refer to itself within an inline function, e.g. for a recursive function, as XSLT 4.0 allows
 - A duplicate `xsl:map-entry` key in an `xsl:map` with a `duplicates` attribute is now a warning that says the attribute handles it
 - `xsl:evaluate/@trusted` and `xsl:stylesheet/@main-module` are now reported as invalid attributes, as Saxon 13 doesn't implement them
+- Auto-completion no longer duplicates text for a name with `-` or `:` - e.g. typing `$discount-th` and choosing `$discount-threshold` gave `$discount-$discount-threshold`, and `map:ke` gave `map:map:keys`. These names are now whole words, also for highlighting their other occurrences, Find and `⌘D` / `Ctrl+D`
+- Auto-completion after a lone `$` or `@` no longer inserts a second one, e.g. `$$total`, and the `{` of an attribute or text value template in an XSLT 4.0 stylesheet now has the full list of completions
+- The paths in settings - the Saxon jar, the HTML parser jar, the SaxonC path, licence file and library paths, and the XML catalog - can now have quotes around them, as Windows Explorer's **Copy as path** gives
+- The linter no longer reports an occurrence indicator on a kind test - e.g. `instance of element()*`, `treat as node()+`, or an inline function's parameter type such as `function($m as map(*)*)` - or multiplication after a kind test, e.g. `text() * 2`
 
 ## Release 2.0.0
 *Oct 02 2026*
