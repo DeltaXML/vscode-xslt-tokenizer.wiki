@@ -11,7 +11,7 @@ Set breakpoints in a stylesheet, then debug it as Quick Run runs it - stepping t
 
 ## Debugger
 - **XSLT: Debug Stylesheet with SaxonJ** (the debug button in the editor title, or `F5` with no `launch.json`) debugs the active stylesheet with its XML context file - or from `xsl:initial-template` - using its Quick Run task's settings. With no `launch.json`, the **Run and Debug** view offers it, and a configuration for each `xslt` task in `tasks.json`; `launch.json` configurations use the `xslt-saxon` debugger type
-- Breakpoints, with XPath conditions, hit counts and logpoints - checked against the stylesheet, so that one where there's nothing to stop at is shown as unverified, with the reason
+- Breakpoints, with XPath conditions, hit counts and logpoints - `{xpath}` in a logpoint's message is replaced by its value, and `{$*}` by the local variables in scope - checked against the stylesheet, so that one where there's nothing to stop at is shown as unverified, with the reason
 - Function breakpoints: stop when a stylesheet function, e.g. `f:total` or `f:total#2`, or a named template is called - wherever it's declared
 - Step Over, Step Into and Step Out, through template rules, named templates, functions and global variables, and `xsl:for-each`, `xsl:for-each-group` and `xsl:iterate` - including line by line through multi-line XPath expressions, and into inline functions, e.g. one passed to `fold-left()`
 - The Variables view shows the local variables and parameters in scope (including tunnel parameters), the context item, `position()` and `last()`, `current-group()`, `current-grouping-key()` and `regex-group()`, the global variables and parameters, and which result is being written to
