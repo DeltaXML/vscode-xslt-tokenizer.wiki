@@ -23,6 +23,19 @@ Set breakpoints in a stylesheet, then debug it as Quick Run runs it - stepping t
 - An **XSLT Debugger** log, in the Output panel, shows how each session was launched, and why one didn't start
 
 ## Features
+- **XSLT packages**: packages in the workspace are found by their `xsl:package` name and version - no setting needed - and passed to Saxon when a stylesheet is run or debugged. A stylesheet sees a package's components as Saxon does, by their visibility, `xsl:expose` and `xsl:accept`, and problems with `xsl:use-package`, `xsl:accept`, `xsl:override` and package modes are reported as you edit, most with quick fixes. Package names are auto-completed, and packages are shown in the **XSLT Imports** view. See [XSLT Packages](https://deltaxml.github.io/vscode-xslt-xpath/xslt-packages.html)
+- **Overriding package components**: the **Override Package Components...** refactoring, auto-completion and quick fixes write each overriding declaration from the package's signature; abstract components that aren't overridden are reported; Go to Implementations, Go to Declaration, Find All References and a CodeLens move between components and their overrides
+- **Analyse as Package...** reports what would have to change for an imported library to become an `xsl:package`, and **Convert to Package...** makes the changes across the workspace, shown in the Refactor Preview first
+- **`xdm:trace()`** traces a value anywhere within an XPath expression, formatted as `xdm:debug()` does, with **Wrap with xdm:trace()** and **Remove xdm:trace()** refactorings
+- **Find Nodes with XPath** runs XPath expressions on an XML file from a query file, with the nodes found listed to step through - replacing Goto XPath
+- Problems are kept up to date for every stylesheet open in a tab, not only the active one - so an AI assistant sees the problems of the stylesheets it changes
+- The XML context file is now remembered for each stylesheet, and a new **XSLT: Edit Quick Run Task** command opens a stylesheet's Quick Run task
+- Call Hierarchy (`⌥⇧H` / `Shift+Alt+H`) for stylesheet functions and named templates
+- Hover over a mode shows where it's applied from, and a warning is shown for an `xsl:apply-templates` without a mode in a template rule with a mode
+- Stylesheets that use a prefix other than `xsl` for the XSLT namespace, and modules that use different prefixes for the same namespace, are now supported throughout
+- Character maps: `use-character-maps` names are checked, with auto-completion and go to definition. Entity references have auto-completion, hover help and highlighting
+- New `XSLT.validation.externalFunctionPrefixes` setting: calls of functions with these prefixes, e.g. Java extension functions, aren't checked - the quick fix for a function that isn't found adds its prefix
+- The linter supports forwards compatible mode: unknown XSLT elements and attributes from a later version are accepted where the specification allows
 - Debugging: `xdm:debug()` output now shows the path of a JNode, e.g. `/lines/*[2]/sku`, above its value - as it does for an XML node
 
 ## Bugfixes
@@ -41,6 +54,24 @@ Set breakpoints in a stylesheet, then debug it as Quick Run runs it - stepping t
 - Auto-completion no longer duplicates text for a name with `-` or `:` - e.g. typing `$discount-th` and choosing `$discount-threshold` gave `$discount-$discount-threshold`, and `map:ke` gave `map:map:keys`. These names are now whole words, also for highlighting their other occurrences, Find and `⌘D` / `Ctrl+D`
 - Auto-completion after a lone `$` or `@` no longer inserts a second one, e.g. `$$total`, and the `{` of an attribute or text value template in an XSLT 4.0 stylesheet now has the full list of completions
 - The paths in settings - the Saxon jar, the HTML parser jar, the SaxonC path, licence file and library paths, and the XML catalog - can now have quotes around them, as Windows Explorer's **Copy as path** gives
+- A missing, stray or misspelt end tag now gives one problem rather than a cascade, the outline stays correct, and a problem for an element left unclosed names it
+- Well-formedness problems in `.xml` files are no longer reported twice when the Red Hat XML extension is validating them
+- Formatting: indentation follows the same recovery from nesting errors as the linter, and Format Unchecked still splits one-line malformed XML
+- Pressing `Enter` re-indents the line just finished, e.g. an `else` after `then`, and VS Code's auto-indent no longer adds extra blank lines or 20-space indents. Format-on-save with `modifications` no longer reformats whole one-line documents
+- `Tab` on an empty line now indents it to the correct level
+- Checking two stylesheets at once no longer gives false errors, e.g. lost global variables or the wrong XSLT version
+- Extract Function uses the stylesheet's own imported declarations for its parameters
+- Import precedence: a declaration in a later `xsl:import` now takes precedence over the same one in an earlier import, as in Saxon
+- Problems with the `href` of `xsl:include`, `xsl:import` and the name of `xsl:use-package` are shown on the element name, so the squiggle isn't hidden by the link underline
+- A missing `name` on XSLT instructions that require one, and a missing `href` on `xsl:include` and `xsl:import`, are now reported
+- The linter no longer reports these, found with the W3C XSLT test suites:
+  - a close tag with whitespace before `>`, e.g. `</xsl:stylesheet >`
+  - a type whose prefix is declared after it in the same start tag, e.g. `as="xs:integer*" xmlns:xs="…"`
+  - unprefixed XML Schema types, e.g. `string`, where `xpath-default-namespace` is the XML Schema namespace - also with `xsl:xpath-default-namespace` on a literal result element
+  - shadow attributes for any attribute of an XSLT element, e.g. `_use-accumulators`
+  - `xsl:original` with another prefix for the XSLT namespace, e.g. `t:original`
+  - comments within an `as` type, `function() as xs:string`, a nillable element test such as `element(item, xs:untyped?)`, and `1&#60;=2`
+  - multiplication by the context item after a constructor call, e.g. `(xs:dayTimeDuration('P1D')*.)`
 - The linter no longer reports an occurrence indicator on a kind test - e.g. `instance of element()*`, `treat as node()+`, or an inline function's parameter type such as `function($m as map(*)*)` - or multiplication after a kind test, e.g. `text() * 2`
 
 ## Release 2.0.0
