@@ -2,12 +2,14 @@
 ## Release 2.1.0
 *Not yet released*
 
-**This release adds a step-through XSLT debugger for SaxonJ.**
+**This release adds a step-through XSLT debugger for SaxonJ, and XSpec testing.**
 <p align="center">
 <img alt="Screenshot showing linting of `as` attribute" src="images/debugger-xpath-step.jpg" width="850px">
 </p>
 
 Set breakpoints in a stylesheet, then debug it as Quick Run runs it - stepping through templates, functions and even multi-line XPath expressions, and inspecting variables as you go. It works with Saxon 12 or later, any edition, including Saxon-HE. See [XSLT Debugger](https://deltaxml.github.io/vscode-xslt-xpath/debugger.html) in the User Guide.
+
+Run, debug and measure the coverage of XSpec tests from VS Code's Test Explorer, with XSpec files checked as you edit them. XSpec 4.1.2 is included, so there's nothing else to install. See [XSpec Tests](https://deltaxml.github.io/vscode-xslt-xpath/xspec.html) in the User Guide.
 
 ## Debugger
 - **XSLT: Debug Stylesheet with SaxonJ** (the debug button in the editor title, or `F5` with no `launch.json`) debugs the active stylesheet with its XML context file - or from `xsl:initial-template` - using its Quick Run task's settings. With no `launch.json`, the **Run and Debug** view offers it, and a configuration for each `xslt` task in `tasks.json`; `launch.json` configurations use the `xslt-saxon` debugger type
@@ -22,7 +24,22 @@ Set breakpoints in a stylesheet, then debug it as Quick Run runs it - stepping t
 - The output written so far - the principal result and each `xsl:result-document`, indented - opens beside the stylesheet and is updated at each pause
 - An **XSLT Debugger** log, in the Output panel, shows how each session was launched, and why one didn't start
 
+## XSpec
+- **Running tests**: the Test Explorer lists the XSpec files in the workspace, with their scenarios and expectations - run a file, or one scenario on its own with XSpec's `force-focus`. Each Saxon command and its messages are shown in the **XSpec** output channel, and **XSpec: Open Report** opens XSpec's HTML report
+- **Failed expectations**: the expected and actual results are shown side by side as a diff, as XSpec compares them - without namespace declarations, with attributes in name order and maps in the expected order, and with what an expected `...` matches shown as `...`
+- **Debugging tests**: debug a test with the XSLT debugger, with breakpoints in the stylesheet under test, or on an `x:scenario`, `x:call`, `x:context` or `x:expect` in the XSpec file - with `$x:result` in the Variables view at `x:expect`
+- **Coverage**: **Run with Coverage** shows the lines of the stylesheet, and the modules it imports or includes, that the tests ran - with the coverage of each function and template
+- **Schematron**: XSpec tests of a Schematron with an XSLT query binding are run as XSpec's command line runs them, with SchXslt2
+- **Editing XSpec files**: checked as you type, against XSpec's schema and the stylesheet they test - its functions, templates, modes and parameters, and the XPath in `select` and `test` attributes - with auto-completion, hover help and links for the files they refer to
+- **Creating tests**: the code action **Create XSpec scenario for …** on a function, named template or template rule adds a scenario testing it, and one on `xsl:stylesheet` or `xsl:package` creates a test file with a scenario for each. Auto-completion in an XSpec file offers the functions and templates that have no scenario yet
+- **Navigation**: Go to Definition from `x:call`, `x:param` and `x:context` to the stylesheet; Find All References and Rename Symbol on a function or named template include its uses in the XSpec files that test it
+- Tests are run with the Saxon jar of the `XSLT.tasks.saxonJar` setting, and with the Saxon settings of the stylesheet's task, if it has one - e.g. its classpath for extension functions, or its configuration file
+- **XSpec: Delete Generated Files** deletes the files a run leaves in the `xspec` folders
+- The new `XSLT.xspec.legacyCompatibility` setting runs tests written for XSpec before 1.0 as that ran them, and `XSLT.xspec.allowSyntaxExtensions` sets when Saxon's syntax extensions are on for the tests
+
 ## Features
+- **MCP server for AI assistants** (experimental, off by default - the `XSLT.mcp.enabled` setting): tools that an assistant such as Claude Code or GitHub Copilot can call to check stylesheets that aren't open, find declarations and references, show a module's imports, and describe item types and built-in functions. **XSLT: Set Up MCP Server for Claude Code** adds the server to Claude Code. See [AI assistants](https://deltaxml.github.io/vscode-xslt-xpath/ai-assistants.html#mcp)
+- The extension can run in Visual Studio Code's Agents window, with the `extensions.supportAgentsWindow` setting - see [AI assistants](https://deltaxml.github.io/vscode-xslt-xpath/ai-assistants.html#agents-window)
 - **XSLT packages**: packages in the workspace are found by their `xsl:package` name and version - no setting needed - and passed to Saxon when a stylesheet is run or debugged. A stylesheet sees a package's components as Saxon does, by their visibility, `xsl:expose` and `xsl:accept`, and problems with `xsl:use-package`, `xsl:accept`, `xsl:override` and package modes are reported as you edit, most with quick fixes. Package names are auto-completed, and packages are shown in the **XSLT Imports** view. See [XSLT Packages](https://deltaxml.github.io/vscode-xslt-xpath/xslt-packages.html)
 - **Overriding package components**: the **Override Package Components...** refactoring, auto-completion and quick fixes write each overriding declaration from the package's signature; abstract components that aren't overridden are reported; Go to Implementations, Go to Declaration, Find All References and a CodeLens move between components and their overrides
 - **Analyse as Package...** reports what would have to change for an imported library to become an `xsl:package`, and **Convert to Package...** makes the changes across the workspace, shown in the Refactor Preview first
@@ -36,6 +53,9 @@ Set breakpoints in a stylesheet, then debug it as Quick Run runs it - stepping t
 - Character maps: `use-character-maps` names are checked, with auto-completion and go to definition. Entity references have auto-completion, hover help and highlighting
 - New `XSLT.validation.externalFunctionPrefixes` setting: calls of functions with these prefixes, e.g. Java extension functions, aren't checked - the quick fix for a function that isn't found adds its prefix
 - The linter supports forwards compatible mode: unknown XSLT elements and attributes from a later version are accepted where the specification allows
+- New check: an empty attribute value where Saxon reports a static error - e.g. `href=""` on `xsl:import` or `xsl:include`, which imports the module itself, an empty `mode` or `priority`, or an empty `order` on `xsl:sort` - but not where an empty value is allowed
+- New warning: a template rule whose union pattern has branches with different default priorities, where XSLT 4.0 gives the rule one priority, the highest (Saxon's SXWN9052) - so another rule may be chosen. Reported for XSLT 4.0 stylesheets, and for those run with Saxon's syntax extensions - or for every stylesheet, with the new `XSLT.validation.xslt40UnionPriorities` setting
+- `allowSyntaxExtensions40` set to `auto` (the default) in a Saxon task now turns on Saxon's syntax extensions only for a stylesheet that needs them - XSLT 4.0, or using item types or notes, in any module - as with them on, Saxon 13 runs a stylesheet before XSLT 4.0 with some of 4.0's rules
 - Debugging: `xdm:debug()` output now shows the path of a JNode, e.g. `/lines/*[2]/sku`, above its value - as it does for an XML node
 
 ## Bugfixes
@@ -72,6 +92,11 @@ Set breakpoints in a stylesheet, then debug it as Quick Run runs it - stepping t
   - `xsl:original` with another prefix for the XSLT namespace, e.g. `t:original`
   - comments within an `as` type, `function() as xs:string`, a nillable element test such as `element(item, xs:untyped?)`, and `1&#60;=2`
   - multiplication by the context item after a constructor call, e.g. `(xs:dayTimeDuration('P1D')*.)`
+- An XPath file (`.xpath`) whose expression is only `.` or `/` no longer causes an internal error in the linter
+- An EQName function after an arrow operator, e.g. `$m => Q{http://www.w3.org/2005/xpath-functions/map}find('a')`, is no longer reported
+- An occurrence indicator after a prefixed type in a record type, e.g. `record(ids as my:id*)`, is no longer reported as an extensible record type
+- A missing quote in an XPath string literal, e.g. `map { 'id': 'A1, 'lines': 2 }`, is now reported once, at the literal, with where the quote may be missing - not as a cascade of 'unexpected token' errors and an unmatched bracket
+- Schematron (`.sch`) and DCP files now use the XML editing settings, as XSLT files do: a quote typed in an attribute value is closed, **Toggle Block Comment** gives `<!-- -->`, and `<?region?>` folding works
 - The linter no longer reports an occurrence indicator on a kind test - e.g. `instance of element()*`, `treat as node()+`, or an inline function's parameter type such as `function($m as map(*)*)` - or multiplication after a kind test, e.g. `text() * 2`
 
 ## Release 2.0.0
