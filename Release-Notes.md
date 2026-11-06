@@ -1,6 +1,25 @@
 [XSLT/XPath extension for VS Code](https://marketplace.visualstudio.com/items?itemName=deltaxml.xslt-xpath)
-## Release 2.1.0
+## Release 2.1.1
 *Not yet released*
+
+**This patch release improves XSpec editing - shared scenarios, file references and helper packages - and fixes false problems reported by the linter.**
+
+## Features
+- **XSpec shared scenarios**: the `label` of `x:like` has auto-completion of the scenario labels (shared scenarios first), Go to Definition, hover showing what the scenario brings in, Find All References and Rename - across the XSpec files imported, and those importing the file. A label no scenario has, or more than one has, or that of the scenario the `x:like` is in, is reported, as XSpec stops the run for it
+- **XSpec variables** are now checked as XSpec scopes them: a scenario's `x:variable` and `x:param` are in scope after the declaration, in its scenario and the scenarios within it - and through `x:like`, in both directions, including across imported files
+- **Path completion in `href`s**: `xsl:import` and `xsl:include`, and the files an XSpec file refers to - e.g. `x:import`, `stylesheet`, `schematron` and `x:context` - list the folders and the files of the right kind, relative to the base URI that `xml:base` sets
+- **XSpec `x:import`**: an imported file that isn't an XSpec file, or an `href` that's a folder, is reported; Go to Definition on any XSpec `href` opens the file, and hover over an `x:import` shows its scenarios and shared scenarios
+- **XSpec helper packages**: `x:helper` `package-name` and `package-version` have auto-completion, hover and Go to Definition, as `xsl:use-package` does, and a package that isn't found is reported. Find All References and Rename for a package's functions include their uses in XSpec files with the package as a helper
+- XSpec files with `xslt-version="4.0"` on `x:description` are checked as XPath 4.0, as XSpec runs them
+- The functions and variables of XSpec's runtime utilities, which every XSpec test runner includes, e.g. `x:UQName()` and `$x:apos`, are now known in XSpec files
+
+## Bugfixes
+- `processing-instruction(name)` in an `as` attribute, e.g. `as="processing-instruction(pi)"`, is no longer reported as an invalid type
+- XSpec: a variable referred to with another prefix for its namespace, or as an EQName, is no longer reported as unresolved
+- XSpec: elements in test data whose prefix is bound to another namespace, e.g. SpreadsheetML's `x:`, or named `x:...` in a file with another prefix for XSpec, are no longer reported as XSpec elements that aren't allowed
+
+## Release 2.1.0
+*Nov 05 2026*
 
 **This release adds a step-through XSLT debugger for SaxonJ, and XSpec testing.**
 <p align="center">
