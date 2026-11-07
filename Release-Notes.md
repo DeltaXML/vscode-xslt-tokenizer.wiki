@@ -2,7 +2,7 @@
 ## Release 2.1.1
 *Not yet released*
 
-**This patch release improves XSpec editing - shared scenarios, file references and helper packages - and fixes false problems reported by the linter.**
+**This patch release improves XSpec editing - shared scenarios, file references and helper packages - and Find Nodes with XPath, which can now check and run expressions as XPath 3.1 or 4.0, and fixes false problems reported by the linter.**
 
 ## Features
 - **XSpec shared scenarios**: the `label` of `x:like` has auto-completion of the scenario labels (shared scenarios first), Go to Definition, hover showing what the scenario brings in, Find All References and Rename - across the XSpec files imported, and those importing the file. A label no scenario has, or more than one has, or that of the scenario the `x:like` is in, is reported, as XSpec stops the run for it
@@ -12,11 +12,26 @@
 - **XSpec helper packages**: `x:helper` `package-name` and `package-version` have auto-completion, hover and Go to Definition, as `xsl:use-package` does, and a package that isn't found is reported. Find All References and Rename for a package's functions include their uses in XSpec files with the package as a helper
 - XSpec files with `xslt-version="4.0"` on `x:description` are checked as XPath 4.0, as XSpec runs them
 - The functions and variables of XSpec's runtime utilities, which every XSpec test runner includes, e.g. `x:UQName()` and `$x:apos`, are now known in XSpec files
+- **Find Nodes with XPath - XPath version**: the status bar shows the query file's XPath version, 4.0 or 3.1 (as in XSLT 3.0), and clicking it switches between them. Expressions are checked, auto-completed and run as that version - so you can check that an expression works with Saxon-HE, or in an XSLT 3.0 stylesheet. See [Find Nodes with XPath](https://deltaxml.github.io/vscode-xslt-xpath/xpath-queries.html#version)
+- **Find Nodes with XPath - results**: the whole result is shown in the **XPath Query** output panel, formatted as `xdm:debug()` does, with each item, map entry and array member on a line of its own - for any type of value, not only nodes. The panel is cleared for each run, and queries run faster after the first, as Saxon is kept running between them
+- **Imports with a `_href` shadow attribute**: when each expression in an `xsl:import` or `xsl:include` `_href` is a static parameter or variable with a string literal value, e.g. `_href="{$dir}/common.xsl"` with `<xsl:param name="dir" static="yes" select="'lib'"/>`, the module is used as for `href` - by the linter, auto-completion, navigation and the **XSLT Imports** view. For any other `_href`, which can't be resolved, templates, functions and other declarations not found are reported as warnings, as they may be in that module. See [Imports with a _href shadow attribute](https://deltaxml.github.io/vscode-xslt-xpath/editing-xslt.html#shadow-href)
+- New check: a map constructor entry that's only a string or number with no `:`, e.g. `map {'a', 'one'}` with a `,` typed for `:`, as Saxon reports error XPTY0004 - not in match patterns, where it's an XSLT 4.0 type pattern
 
 ## Bugfixes
 - `processing-instruction(name)` in an `as` attribute, e.g. `as="processing-instruction(pi)"`, is no longer reported as an invalid type
 - XSpec: a variable referred to with another prefix for its namespace, or as an EQName, is no longer reported as unresolved
 - XSpec: elements in test data whose prefix is bound to another namespace, e.g. SpreadsheetML's `x:`, or named `x:...` in a file with another prefix for XSpec, are no longer reported as XSpec elements that aren't allowed
+- The linter no longer reports these, found with the W3C XSLT test suites:
+  - with `use-when`: two declarations with the same name, when either has `use-when` or `_use-when`, as only one may be compiled; and anything within an element whose `use-when` is always false, e.g. `false()` or `element-available()` of an element that isn't an XSLT instruction
+  - names written with different prefixes for the same namespace, or with a namespace declared on an inner element - they're now matched by namespace, as Saxon does, for called templates, attribute sets, character maps, accumulators, modes, keys in `key()`, `xsl:with-param` names and variable references
+  - `$err:code` and the other error variables in the `select` attribute of `xsl:catch`
+  - an `xsl:with-param` that the template doesn't declare, in an XSLT 1.0 stylesheet, where it's ignored
+  - `.()`, a dynamic call of the context item; `@ *`, with whitespace after `@`; and `@*-5`
+  - whitespace around a type, e.g. `as=" xs:integer "`, which was also highlighted as a node name
+  - a comment or processing instruction in a text value template, e.g. `{$p <!--old--> + 1}`
+- Code actions in a new untitled XSLT file no longer use the declarations of a closed one with the same name, e.g. `Untitled-1`
+- Debugger: a local variable with a single item, e.g. `as="xs:decimal"`, is now shown with its value in the Variables view and as an inline value once the stylesheet has used it - it stayed *not evaluated yet*
+- Debugger: the output written so far is no longer checked as a stylesheet, so its problems aren't listed in the Problems view
 
 ## Release 2.1.0
 *Nov 05 2026*
@@ -111,6 +126,8 @@ Run, debug and measure the coverage of XSpec tests from VS Code's Test Explorer,
   - `xsl:original` with another prefix for the XSLT namespace, e.g. `t:original`
   - comments within an `as` type, `function() as xs:string`, a nillable element test such as `element(item, xs:untyped?)`, and `1&#60;=2`
   - multiplication by the context item after a constructor call, e.g. `(xs:dayTimeDuration('P1D')*.)`
+- Arrow operators written with character references, e.g. `=&gt;`, `=!&gt;` and `-&gt;`, are no longer reported as invalid names or as calls of functions that aren't found; `&lt; =`, with a space, is now reported, as Saxon does
+- EQNames with a `/` in the namespace URI, e.g. `Q{http://example.com/ns}main`, are no longer cut at the last `/` - this gave false problems for named templates, parameters and functions, e.g. for every scenario call in an XSpec compiled stylesheet, and broke Go to Definition and Find All References for them. The outline now shows a package's whole name
 - An XPath file (`.xpath`) whose expression is only `.` or `/` no longer causes an internal error in the linter
 - An EQName function after an arrow operator, e.g. `$m => Q{http://www.w3.org/2005/xpath-functions/map}find('a')`, is no longer reported
 - An occurrence indicator after a prefixed type in a record type, e.g. `record(ids as my:id*)`, is no longer reported as an extensible record type
