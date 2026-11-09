@@ -69,6 +69,7 @@ Run, debug and measure the coverage of XSpec tests from VS Code's Test Explorer,
 - **Navigation**: Go to Definition from `x:call`, `x:param` and `x:context` to the stylesheet; Find All References and Rename Symbol on a function or named template include its uses in the XSpec files that test it
 - Tests are run with the Saxon jar of the `XSLT.tasks.saxonJar` setting, and with the Saxon settings of the stylesheet's task, if it has one - e.g. its classpath for extension functions, or its configuration file
 - **XSpec: Delete Generated Files** deletes the files a run leaves in the `xspec` folders
+- **Run history**: each XSpec run is listed in the **Timeline** view, with its pass and fail counts - hover over a run to see the tests that failed (VS Code 1.145 or later)
 - The new `XSLT.xspec.legacyCompatibility` setting runs tests written for XSpec before 1.0 as that ran them, and `XSLT.xspec.allowSyntaxExtensions` sets when Saxon's syntax extensions are on for the tests
 
 ## Features
@@ -90,6 +91,8 @@ Run, debug and measure the coverage of XSpec tests from VS Code's Test Explorer,
 - New check: an empty attribute value where Saxon reports a static error - e.g. `href=""` on `xsl:import` or `xsl:include`, which imports the module itself, an empty `mode` or `priority`, or an empty `order` on `xsl:sort` - but not where an empty value is allowed
 - New warning: a template rule whose union pattern has branches with different default priorities, where XSLT 4.0 gives the rule one priority, the highest (Saxon's SXWN9052) - so another rule may be chosen. Reported for XSLT 4.0 stylesheets, and for those run with Saxon's syntax extensions - or for every stylesheet, with the new `XSLT.validation.xslt40UnionPriorities` setting
 - `allowSyntaxExtensions40` set to `auto` (the default) in a Saxon task now turns on Saxon's syntax extensions only for a stylesheet that needs them - XSLT 4.0, or using item types or notes, in any module - as with them on, Saxon 13 runs a stylesheet before XSLT 4.0 with some of 4.0's rules
+- A **Set Up XSLT For SaxonJ** walkthrough, on VS Code's Welcome page, takes you through installing Java and SaxonJ, setting the Saxon jar path, and running or debugging a first stylesheet
+- New file icons for XSLT, XPath, XSpec and Schematron files, shown when no file icon theme is installed
 - Debugging: `xdm:debug()` output now shows the path of a JNode, e.g. `/lines/*[2]/sku`, above its value - as it does for an XML node
 
 ## Bugfixes
