@@ -46,6 +46,7 @@
   - a comment or processing instruction in a text value template, e.g. `{$p <!--old--> + 1}`
 - Code actions in a new untitled XSLT file no longer use the declarations of a closed one with the same name, e.g. `Untitled-1`
 - A stylesheet no longer reports its XSpec file - e.g. one the **Create XSpec scenario** code action created - as an included or imported file not found once the XSpec file is deleted. The same applies to a deleted stylesheet that imported or included it
+- The **Timeline** view no longer stays at *Loading...* for a stylesheet - it could when the extension had no XSpec runs to show for the file (a VS Code 1.145 issue, worked around)
 - XSpec: the files of a deleted folder are removed from the Test Explorer - they stayed listed
 - XSpec: a failed expectation's expected and actual results that are XML are highlighted as XML in the Test Results diff, and aren't checked, so no problems are listed for them
 - XSpec: debugging a test, the Debug Console shows the stylesheet's `xsl:message` output, not the test runner's own messages, e.g. *PENDING* for each scenario not run
