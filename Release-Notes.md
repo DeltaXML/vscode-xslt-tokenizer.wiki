@@ -1,6 +1,6 @@
 [XSLT/XPath extension for VS Code](https://marketplace.visualstudio.com/items?itemName=deltaxml.xslt-xpath)
 ## Release 2.2.0
-*Not yet released*
+*Nov 24 2026*
 
 **This release adds a profiler, XSpec test times and checking and debugging of Schematron files as SchXslt2 runs them, mapping from an input file to the templates that processed it, improves XSpec editing - shared scenarios, file references and helper packages - and Find Nodes with XPath, which can now check and run expressions as XPath 3.1 or 4.0, and fixes false problems reported by the linter.**
 
