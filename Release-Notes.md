@@ -2,6 +2,10 @@
 ## Release 2.2.1
 *Not yet released*
 
+## Features
+- **Options of built-in functions**: the options map of a built-in function, e.g. `parse-json($json, map { 'liberal': true() })`, is checked against the options the function has, as Saxon 13 implements them - for `parse-json`, `json-doc`, `json-to-xml`, `xml-to-json`, `serialize`, `transform`, `load-xquery-module` and `map:merge`, and in XSLT 4.0 `map:build`, `deep-equal`, `doc`, `doc-available`, `parse-xml`, `parse-xml-fragment`, the `unparsed-text` functions, `path` and `apply-templates`. An option the function doesn't have is reported, with quick fixes for the closest names - a warning, as Saxon ignores it, or an error when the stylesheet is run with Saxon's syntax extensions (XSLT 4.0, or item types), as Saxon then raises XPTY0004. A value of the wrong type is reported, e.g. `'indent': 'yes'`, or `'initial-template': 'main'` for a QName, and a value that isn't allowed, e.g. `'duplicates': 'retain'` for `parse-json`. `transform`'s `serialization-params` is checked as `serialize`'s options. Auto-completion within the map offers the options not yet used, and the values of each, and hover over an option shows its type, purpose and default. The `xpath_function` MCP tool lists a function's options too. See [Options of built-in functions](https://deltaxml.github.io/vscode-xslt-xpath/editing-xslt.html#function-options)
+- **`system-property()` names**: auto-completion and hover for the system properties in the XSLT namespace, e.g. `xsl:supports-streaming`, with the stylesheet's prefix for it - and a warning for a name in the XSLT namespace that isn't a system property, as the function returns an empty string for it
+
 ## Bugfixes
 - `--` inside an XML comment, which XML doesn't allow, is now reported where it is - also `--->` at a comment's end. Before, the rest of the file was taken as part of the comment, and the only problem reported was *Start tag 'xsl:stylesheet' has no matching close tag* on the first line
 - New checks for problems that Saxon otherwise reports only when it parses or runs the stylesheet:
