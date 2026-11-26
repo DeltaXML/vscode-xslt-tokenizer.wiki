@@ -1,4 +1,15 @@
 [XSLT/XPath extension for VS Code](https://marketplace.visualstudio.com/items?itemName=deltaxml.xslt-xpath)
+## Release 2.2.1
+*Not yet released*
+
+## Bugfixes
+- `--` inside an XML comment, which XML doesn't allow, is now reported where it is - also `--->` at a comment's end. Before, the rest of the file was taken as part of the comment, and the only problem reported was *Start tag 'xsl:stylesheet' has no matching close tag* on the first line
+- New checks for problems that Saxon otherwise reports only when it parses or runs the stylesheet:
+  - a character reference to a character XML doesn't allow, e.g. `&#x1;` or `&#0;` - in text, an attribute value or XPath. A document with an XML 1.1 declaration may refer to control characters, other than `&#0;`
+  - `char()` or `codepoints-to-string()` with an integer that isn't an XML character, e.g. `char(0x1F)` or `codepoints-to-string(31)`, which fail with FOCH0001 - a warning, as a processor set up for XML 1.1 allows control characters
+  - with `expand-text` off, text that looks like a text value template - a variable reference or a lookup, e.g. `{$name}` or `{?value}` - which is output as written: shown as information, suggesting `expand-text="yes"`, or `xsl:expand-text="yes"` on a literal result element
+- The `xslt-xpath` skill for AI assistants now tells them to check a function with `xpath_function` whenever they aren't sure of it, to try an expression on literal strings - e.g. a regular expression - with `evaluate_xpath`, and to check a declared record type with `describe_type`. It also covers how XPath regular expressions differ from those of other languages when porting code: in XPath, `\w` matches symbols such as `+` and `$` but not `_`
+
 ## Release 2.2.0
 *Nov 24 2026*
 
