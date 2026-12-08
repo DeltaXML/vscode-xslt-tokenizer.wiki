@@ -1,6 +1,6 @@
 [XSLT/XPath extension for VS Code](https://marketplace.visualstudio.com/items?itemName=deltaxml.xslt-xpath)
 ## Release 2.3.0
-*Not yet released*
+*Dec 08 2026*
 
 **This release adds Invisible XML support - editing, checking and navigating `.ixml` grammars, and a grammar builder that parses a sample input as you type - auto-completion from the document for XML files and literal result elements, checks of built-in functions' options maps, XSLT match patterns and chained queries in Find Nodes with XPath, and XSpec runs in the tested stylesheet's timeline, and fixes `invisible-xml()` when run from VS Code.**
 
