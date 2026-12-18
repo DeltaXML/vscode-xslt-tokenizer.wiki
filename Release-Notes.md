@@ -1,4 +1,13 @@
 [XSLT/XPath extension for VS Code](https://marketplace.visualstudio.com/items?itemName=deltaxml.xslt-xpath)
+## Release 2.4.0
+*Not yet released*
+
+## Features
+- **`@value` tags for enumeration types**: in the `xdoc-md` documentation note of an `xsl:item-type` with an enumeration type, `@value` documents each value, as `@field` does each field of a record type - e.g. `@value red for warnings`, or `@value 'dark red'` for a value that isn't an NCName. A value's text is shown in hover help on a string literal that's a value of the type, e.g. `'red'` in `select="'red'"`, with each value in the hover help on the type - or a variable, parameter or record field with it - and with the values in auto-completion; for a type declared as another, or as a choice of types, the text comes from the type declaring the value. Rename Symbol (F2) on a value renames its `@value` tags too, and works from a tag; Find All References lists them. Within a note, `@` offers `@value` for an enumeration type, and `@value` the values not yet documented; **Add documentation note** adds an `@value` for each value; and an unknown or duplicate `@value`, or one where there's no enumeration type, is a warning - once a note has `@value` tags, the values without one are reported, with an **Add missing @value** quick fix. The `describe_type` MCP tool gives each value's documentation too. See [Code Documentation](https://deltaxml.github.io/vscode-xslt-xpath/xslt40-notes.html)
+
+## Bugfixes
+- In a CDATA section, `]]` not followed by `>` - e.g. the end of nested predicates in `<![CDATA[a[b[1]] < 2]]>` - was taken as the end of the section, so a `<` after it was read as the start of a tag: false problems were reported, e.g. a start tag with no matching close tag, and the rest of the file was highlighted wrongly. Only `]]>` now ends a CDATA section, also after more `]` characters, e.g. `]]]>`
+
 ## Release 2.3.0
 *Dec 08 2026*
 
